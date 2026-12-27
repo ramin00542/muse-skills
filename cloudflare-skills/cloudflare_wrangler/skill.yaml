@@ -1,0 +1,5 @@
+name: "cloudflare_wrangler"
+title: "Cloudflare Wrangler"
+description: "Run and troubleshoot Wrangler CLI in existing Cloudflare Workers projects: local dev, previews, deployment, bindings, secrets and resource management."
+category: "Work and knowledge"
+include_in_prompt: false

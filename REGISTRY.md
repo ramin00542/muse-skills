@@ -28,6 +28,7 @@
 | https://github.com/Panniantong/Agent-Reach | agent_reach | پست DavidChina2027 در X | 2026-12-27 |
 | https://github.com/remotion-dev/skills | remotion_best_practices | پست DavidChina2027 و AylaHusnah در X | 2026-12-27 |
 | https://github.com/aicodedecode/awesome-muse-skills | awesome_muse_skills و شش اسکیل منتخب کاتالوگ | پست ai_ba_reza در X | 2026-12-27 |
+| https://github.com/cloudflare/skills | cloudflare_wrangler، cloudflare_workers_best_practices، web_perf_audit (زیرمجموعه‌ی رسمی، Apache-2.0، کامیت 632f781؛ بدون MCP و بدون جریان ارسال بازخورد) | جستجوی X در 2026-12-27 | 2026-12-27 |
 
 اسکیل‌های منتخب نصب‌شده از کاتالوگ awesome-muse-skills: github_actions_pro، cloudflare_pro، go_pro، cron_monitoring، threejs_for_the_web، seo_site_auditor.
 
@@ -36,7 +37,6 @@
 | مخزن | چرا نگه داشته شده | منبع | تاریخ |
 |---|---|---|---|
 | https://github.com/aicodedecode/awesome-muse-skills | کاتالوگ هزاران اسکیل؛ تک‌تک و هنگام نیاز بررسی و نصب می‌شود، نه یکجا | پست ai_ba_reza در X | 2026-12-27 |
-| https://github.com/cloudflare/skills | اولویت بالا: اسکیل‌های رسمی Cloudflare، Apache-2.0؛ زیرمجموعه‌ی Workers و Wrangler و web-perf پس از خواندن کامل نصب شود، نه کل مجموعه و نه MCP آن | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/rinke-zk/muse-doctor | اولویت بالا: اسکن امنیتی فضای کاری و اسکیل‌ها، MIT، پایتون بدون وابستگی؛ اسکریپتش قبل از هر اجرا کامل خوانده شود | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/OatruDev/muse-hard-lessons-skills | قواعد برگرفته از خطاهای واقعی ایجنت؛ هم‌پوشانی با muse_active_learning بررسی شود | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/HUANG-J-J/muse-skill-scout | جستجو و اسکن امنیتی اسکیل در X، فقط گزارش؛ هم‌پوشانی با همین کار زمان‌بندی‌شده بررسی شود | جستجوی X در 2026-12-27 | 2026-12-27 |
@@ -63,6 +63,55 @@
 | https://github.com/sansan0/TrendRadar | رصد روندها؛ هنگام نیاز به پایش موضوعی | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/blader/humanizer | انسانی‌تر کردن متن؛ هنگام ویرایش متن انگلیسی | جستجوی X در 2026-12-27 | 2026-12-27 |
 
+| https://github.com/relai-ai/agent-eval-loop | ارزیابی اثر اسکیل‌های کدنویسی روی باگ‌های واقعی؛ هنگام سنجش کیفیت اسکیل‌ها | پست FeiziSoheil در X | 2026-12-27 |
+| https://github.com/janestreet/agent_skills | مربی سقراطی Jane Street؛ برای کار فعلی کاربر اولویت ندارد | پست RoundtableSpace در X | 2026-12-27 |
+| https://github.com/obsidianmd/obsidian-skills | اسکیل‌های رسمی Obsidian؛ هنگام کار با یادداشت‌های Obsidian | پست thegreatest_sv در X | 2026-12-27 |
+| https://github.com/eho/agent-skills | مجموعه‌ی اسکیل ایجنت؛ فقط تک‌تک و هنگام نیاز | پست thegreatest_sv در X | 2026-12-27 |
+| https://github.com/NVlabs/Skill2Env | پژوهش NVIDIA برای تبدیل اسکیل به محیط آموزش RL؛ مرجع پژوهشی، نه نصب | پست akshay_pachaar در X | 2026-12-27 |
+| https://github.com/agentskills/agentskills | مشخصات فرمت باز Agent Skills و SKILL.md؛ مرجع فرمت | پست chenzeling4 در X | 2026-12-27 |
+| https://github.com/MengTo/Skills | اسکیل‌های طراحی Meng To برای لندینگ، بازی و صحنه‌های سه‌بعدی؛ هنگام طراحی سایت و Space بررسی شود | پست ll685998568638 در X | 2026-12-27 |
+| https://github.com/Leonxlnx/taste-skill | ضد هم‌شکل‌شدن طراحی AI؛ هم‌پوشانی با frontend_design بررسی شود | پست bruc3van در X | 2026-12-27 |
+| https://github.com/oil-oil/oil-ui | اسکیل طراحی UI؛ هنگام طراحی سایت بررسی شود | پست bruc3van در X | 2026-12-27 |
+| https://github.com/QingYunA/answer-me-with-html | پاسخ HTML تعاملی؛ هم‌پوشانی با Space و ویجت داخلی بررسی شود | پست bruc3van در X | 2026-12-27 |
+| https://github.com/JuliusBrussee/caveman | کاهش مصرف توکن با پاسخ فشرده؛ اثرش بر کیفیت پاسخ فارسی بررسی شود | پست bruc3van در X | 2026-12-27 |
+| https://github.com/youdotcom-oss/agent-skills | اسکیل‌های رسمی You.com برای جستجو و استخراج؛ نیاز احتمالی به حساب و کلید بررسی شود | پست cheery9998 در X | 2026-12-27 |
+| https://github.com/ducdg88/ducpt-skills | مجموعه‌ی اسکیل محتوا و بازاریابی؛ هنگام نیاز مشخص | پست cheery9998 در X | 2026-12-27 |
+| https://github.com/nymelly/content-strategist-ominichannel-writer | استراتژی محتوا و بازنویسی چندکاناله؛ هنگام پروژه‌ی محتوایی | پست cheery9998 در X | 2026-12-27 |
+| https://github.com/adarsh0044321/core-agent-skills | بسته‌ی ۳۲ اسکیل پرسش‌گری پیش از کدنویسی؛ هم‌پوشانی با اسکیل‌های موجود بررسی شود | پست onchainnotes_ در X | 2026-12-27 |
+| https://github.com/typesafe-ai/skills | اسکیل‌های رسمی TypeSafe برای طراحی سیستم تصمیم؛ هنگام نیاز مشخص | پست shao__meng در X | 2026-12-27 |
+| https://github.com/K-Dense-AI/scientific-agent-skills | اسکیل‌های علمی؛ برای کار فعلی اولویت ندارد | پست achxvi در X | 2026-12-27 |
+| https://github.com/openai/skills | اسکیل‌های رسمی OpenAI؛ کاتالوگ، فقط تک‌تک و هنگام نیاز | پست achxvi در X | 2026-12-27 |
+| https://github.com/huggingface/skills | اسکیل‌های رسمی Hugging Face؛ هنگام کار ML بررسی شود | پست achxvi در X | 2026-12-27 |
+| https://github.com/win4r/MuseAI-Skills | مجموعه‌ی ۶۸ اسکیل Muse از جمله skill-creator؛ فقط تک‌تک و هنگام نیاز | پست hodu382759 در X | 2026-12-27 |
+| https://github.com/sonlovinbot-team/Muse-animated-short-film | تولید فیلم کوتاه انیمیشنی با Muse؛ هنگام پروژه‌ی ویدیویی | پست Linfengveo در X | 2026-12-27 |
+| https://github.com/CryptoYuyyy02/stickman-video-director | کارگردانی ویدیوی استیک‌من؛ هنگام پروژه‌ی ویدیویی | پست Linfengveo در X | 2026-12-27 |
+| https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills | کاتالوگ پرامپت و اسکیل ویدیوی Muse؛ فقط مرجع | پست Linfengveo در X | 2026-12-27 |
+| https://github.com/lottiefiles/motion-design-skill | اسکیل رسمی موشن‌دیزاین Lottie؛ هنگام کار انیمیشن وب | پست Linfengveo در X | 2026-12-27 |
+| https://github.com/annnguyentt/anatomy-reveal-skill | اسکیل نمایش آناتومی؛ برای کار فعلی اولویت ندارد | پست Linfengveo در X | 2026-12-27 |
+| https://github.com/ScrapeCreators/social-media-research-skills | تحقیق شبکه‌های اجتماعی؛ نیاز احتمالی به حساب و پرداخت بررسی شود | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/kgmkm/muse-grok-x-search | جستجوی X با Grok برای Muse؛ هم‌پوشانی با muse_xkit و نیاز به حساب بررسی شود | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/alchaincyf/nuwa-skill | اسکیل چینی؛ هنگام نیاز مشخص و پس از خواندن کامل | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/mvanhorn/last30days-skill | تحقیق موضوع در ۳۰ روز اخیر؛ هنگام تحقیق روندی بررسی شود | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/Jesseovo/last30days-skill-cn | نسخه‌ی چینی last30days؛ فقط اگر نسخه‌ی اصلی نصب شد مقایسه شود | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/jakubkrehel/skills | مجموعه‌ی اسکیل توسعه و طراحی؛ هنگام نیاز مشخص | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/Israelmusondaayliffe/muse-skills | مجموعه‌ی اسکیل Muse؛ فقط تک‌تک و هنگام نیاز | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/Anil-matcha/awesome-muse-connectors | کاتالوگ کانکتورهای Muse؛ فقط مرجع جستجو | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/Atlas-Agents-Hub/muse-hub | هاب اسکیل Muse؛ فقط مرجع جستجو | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/ezcat207/awesome-meta-muse | کاتالوگ منابع Muse؛ فقط مرجع جستجو | پست lwssfxhj در X | 2026-12-27 |
+| https://github.com/oaze-aigc/wechat-official-account-ops-skill | عملیات حساب رسمی WeChat؛ نیاز به حساب و اسکن مدیر، برای کاربر کاربرد ندارد | پست yonex_liu در X | 2026-12-27 |
+| https://github.com/zhenbai123/muse-skill-manager | منوی جستجوی اسکیل‌های نصب‌شده؛ هم‌پوشانی با muse.skill_search بررسی شود | پست qf0910qf در X | 2026-12-27 |
+| https://github.com/Frio99/muse-ugc-skills | اسکیل‌های ویدیوی UGC؛ هنگام پروژه‌ی ویدیویی | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/MuseAiBot/MuseAi-Skill-video-editing | تدوین ویدیو با Muse؛ هنگام پروژه‌ی ویدیویی | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/bungrahman/muse-video-skills | اسکیل‌های ویدیوی Muse؛ هنگام پروژه‌ی ویدیویی | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/Pluviobyte/saas-growth-agents | ایجنت‌های رشد SaaS؛ برای کار فعلی اولویت ندارد | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/WenyuChiou/academic-writing-skills | نگارش دانشگاهی؛ برای کار فعلی اولویت ندارد | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/doloopz94/doloopz-muse-skills | مجموعه‌ی اسکیل Muse؛ فقط تک‌تک و هنگام نیاز | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/Chisiki1/muse-agent-operations-kit | کیت عملیات ایجنت Muse؛ هم‌پوشانی با muse_active_learning بررسی شود | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/erick-hj010/muse-self-guide | راهنمای خودشناسی Muse؛ هنگام نیاز مشخص | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/x-half/voice-clone-tts | کلون صدا و TTS برای روایت ویدیو بدون کلید API؛ اسکریپت و مدلش پیش از هر نصب کامل بررسی شود | پست xuxiaoxiao666 در X | 2026-12-27 |
+| https://github.com/tradermonty/claude-trading-skills | اسکیل‌های معامله‌گری؛ برای کار فعلی اولویت ندارد و نصب خودکار نمی‌شود | پست Mrzxy91 در X | 2026-12-27 |
+| https://github.com/obra/muse-skills | پشتیبان روزانه‌ی کاتالوگ اسکیل‌های داخلی Muse؛ مرجع تشخیص تکراری بودن پیش از نصب | پست XINDR365 در X | 2026-12-27 |
+
 ## ردشده‌ها
 
 | مخزن | دلیل رد نصب خودکار | منبع | تاریخ |
@@ -76,3 +125,4 @@
 |---|---|
 | 2026-12-27 | راه‌اندازی فهرست و جستجوی هر ۶ ساعت. پست AylaHusnah بررسی شد؛ هر ۶ اسکیلش قبلاً نصب شده بودند و مورد جدیدی نداشت. |
 | 2026-12-27 15:50 | جستجوی اولیه‌ی X انجام شد؛ ۲۶ نامزد و ۲ مورد ردشده برای نصب خودکار ثبت شد. cloudflare/skills رسمی و muse-doctor اولویت بررسی بعدی‌اند و هنوز نصب نشده‌اند. |
+| 2026-12-27 19:47 | شش جستجو (muse skill github، agent skills SKILL.md github، muse اسکیل گیت‌هاب، github actions skill، cloudflare worker skill، golang agent skill). جستجوی golang به خطای 503 و چند مسیر به سقف نرخ 429 خوردند و همان مسیرها متوقف شدند. ۴۸ نامزد تازه ثبت شد؛ کتابخانه‌های غیراسکیلی و نتایج نامرتبط فارسی ثبت نشدند. سه اسکیل رسمی cloudflare/skills پس از خواندن کامل و بررسی امنیتی نصب شدند. |

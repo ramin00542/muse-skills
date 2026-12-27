@@ -1,0 +1,5 @@
+name: "cloudflare_workers_best_practices"
+title: "Cloudflare Workers Best Practices"
+description: "Write, review and configure production Cloudflare Workers: compatibility dates, bindings, observability, streaming, promise lifetime and runtime anti-patterns."
+category: "Work and knowledge"
+include_in_prompt: false

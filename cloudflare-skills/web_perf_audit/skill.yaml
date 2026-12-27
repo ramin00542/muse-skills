@@ -1,0 +1,5 @@
+name: "web_perf_audit"
+title: "Web Performance Audit"
+description: "Audit website loading and interaction performance, Core Web Vitals and Lighthouse scores, with quantified, prioritized fixes."
+category: "Business"
+include_in_prompt: false
