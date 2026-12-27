@@ -1,0 +1,28 @@
+# لینک‌های ذخیره‌شده
+
+لینک‌هایی که رامین گفته ذخیره شوند چون شاید بعداً لازم شوند.
+
+## 2026-12-27 — مهم‌ترین اسکیل‌های Muse در هر حوزه (x0u)
+
+- لینک پست: https://x.com/x0u/status/2137049864986829018
+- نویسنده: سيف سلمان (@x0u)، ۲۷ دسامبر ۲۰۲۶
+- خلاصه: فهرست ۳۰ اسکیل و ابزار در ۱۰ دسته؛ پیام اصلی پست این است که صدها اسکیل لازم نیست، یکی متناسب با کارت انتخاب کن، اول بخوان چه می‌کند و چه دسترسی می‌خواهد، روی کار کم‌اهمیت تستش کن و اگر مفید بود نگهش دار.
+- ویدیو و محتوا: [Remotion](https://github.com/remotion-dev/remotion)، [FFmpeg](https://github.com/FFmpeg/FFmpeg)، [WhisperX](https://github.com/m-bain/whisperX)
+- نوشتن: [غلط‌گیری متن](https://matheusceltic.com/muse/skills/corretor-ortografico-com-ia/)، [نوشتن مقاله](https://matheusceltic.com/muse/skills/escrever-artigo-com-ia/)، [PDF](https://github.com/openai/skills/tree/main/skills/.curated/pdf)
+- مارکتینگ و فروش: [استراتژی محتوا](https://matheusceltic.com/muse/skills/estrategia-de-conteudo-com-ia/)، [کپی‌رایتینگ تبلیغات](https://matheusceltic.com/muse/skills/copywriter-com-ia/)، [لندینگ‌پیج](https://matheusceltic.com/muse/skills/landing-page-com-ia/)
+- تحقیق و دیده‌شدن در AI: [ممیزی سئو](https://matheusceltic.com/muse/skills/auditoria-de-seo-com-ia/)، [دیده‌شدن در ابزارهای AI](https://matheusceltic.com/muse/skills/seo-e-visibilidade-nas-ias/)، [تحقیق ۳۰ روز اخیر](https://github.com/mvanhorn/last30days-skill)
+- کسب‌وکار: [طرح کسب‌وکار](https://matheusceltic.com/muse/skills/plano-de-negocios-com-ia/)، [تحقیق بازار](https://matheusceltic.com/muse/skills/pesquisa-de-mercado-com-ia/)، [جریان نقدی](https://matheusceltic.com/muse/skills/fluxo-de-caixa-com-ia/)
+- طراحی: [ویرایش عکس](https://matheusceltic.com/muse/skills/editar-foto-com-ia/)، [اینفوگرافیک](https://matheusceltic.com/muse/skills/infografico-com-ia/)، [Figma به کد](https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design)
+- بهره‌وری: [مدیریت کارها](https://matheusceltic.com/muse/skills/gerenciador-de-tarefas-com-ia/)، [مغز دوم](https://matheusceltic.com/muse/skills/segundo-cerebro-com-ia/)، [صفحه‌گسترده](https://github.com/openai/skills/tree/main/skills/.curated/spreadsheet)
+- شغل: [رزومه](https://matheusceltic.com/muse/skills/curriculo-com-ia/)، [تمرین مصاحبه](https://matheusceltic.com/muse/skills/entrevista-de-emprego-com-ia/)، [لینکدین](https://matheusceltic.com/muse/skills/linkedin-com-ia/)
+- زندگی و یادگیری: [تحقیق و مقایسه‌ی منابع](https://matheusceltic.com/muse/skills/como-pesquisar-com-ia/)، [ساختن عادت](https://matheusceltic.com/muse/skills/criar-habitos-com-ia/)، [بودجه‌ی ماهانه](https://matheusceltic.com/muse/skills/orcamento-mensal-com-ia/)
+- برنامه‌نویسی و انتشار: [ساخت وب‌اپ](https://github.com/openai/plugins/tree/main/plugins/build-web-apps)، [رفع تست‌های گیت‌هاب](https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci)، [انتشار روی Vercel](https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy)
+
+## 2026-12-27 — کتابخانه‌ی اسکیل‌های طراحی Stringers (halfxai)
+
+- لینک پست: https://x.com/halfxai/status/2137033342046629995
+- نویسنده: half (@halfxai)، ۲۷ دسامبر ۲۰۲۶
+- سایت معرفی‌شده: https://stringers.io/skills/
+- خلاصه‌ی ادعای پست: کتابخانه‌ای از اسکیل‌های طراحی متن‌باز برای وب، پوستر، ارائه، سه‌بعدی و موشن، با پیش‌نمایش و آموزش، فهرست پروژه‌های مشکل‌دار و فیلتر مجوز تجاری.
+- بررسی: عنوان سایت عدد ۱۰۷۰ اسکیل را می‌گوید، اما توضیح خودش عدد ۸۰۷+ را ذکر می‌کند؛ پس عدد دقیق تأیید نشده است. ادعاهای «تست‌شده» و برتری نسبت به مدل‌های دیگر هم ادعای تبلیغاتی پست است و مستقل بررسی نشده‌اند.
+- هشدار امنیتی: سایت متن آماده‌ای برای نصب خودکار توسط ایجنت نشان می‌دهد و بررسی امنیتی آن را رد کرد؛ هیچ دستور نصبش اجرا نشد. قبل از استفاده از هر اسکیل این سایت، همان اسکیل جداگانه بررسی شود.
