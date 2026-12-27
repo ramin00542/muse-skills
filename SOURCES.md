@@ -2,7 +2,7 @@
 
 | منبع | نشانی | آخرین کامیت بررسی‌شده | آخرین بررسی | اسکیل‌های ذخیره‌شده |
 |---|---|---|---|---|
-| aicodedecode/awesome-muse-skills | https://github.com/aicodedecode/awesome-muse-skills | `d310d4cffd4f43364f571e6278c44da8cbca43bb` | 2026-12-28 | telegram-pro, social-media-manager, social-media-designer, news-batch-publish, packaging-designer, ai-image-prompting, thumbnail-maker, video-editor |
+| aicodedecode/awesome-muse-skills | https://github.com/aicodedecode/awesome-muse-skills | `d310d4cffd4f43364f571e6278c44da8cbca43bb` | 2026-12-28 | telegram-pro, social-media-manager, social-media-designer, news-batch-publish, packaging-designer, ai-image-prompting, thumbnail-maker, video-editor, rss-reader-pro, content-strategist, copywriter, video-content-strategist, ai-video-prompts, video-pro, short-form-video, skill-first-router, frontend-design, web-design-guidelines; سندهای X-GROWTH-STACK.md و CREATOR-VIDEO-STACK.md |
 | ali2000hos/persian-writing | https://github.com/ali2000hos/persian-writing | `960d70a3cb3eff2a16f26bcdcc835bdcd2ea3c9f` | 2026-12-28 | persian-writing |
 | Instagram reels | https://www.instagram.com/reel/DhctnpJR77e/ | `-` | 2026-12-27 | realistic-game-graphics |
 | shuo4476-ship-it/muse-active-learning | https://github.com/shuo4476-ship-it/muse-active-learning | `368da72` | 2026-12-27 | muse-active-learning |

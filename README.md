@@ -6,7 +6,7 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 
 ## [aicodedecode/awesome-muse-skills](aicodedecode-awesome-muse-skills/)
 
-نسخه‌های سازگار و بررسی‌شده‌ی اسکیل‌های نصب‌شده از این مخزن. کاتالوگ کامل هر ۳٬۴۸۵ اسکیل با نام، توضیح و لینک در [CATALOG.md](aicodedecode-awesome-muse-skills/CATALOG.md) است؛ ۸ اسکیل نصب‌شده هم در همین پوشه ذخیره شده‌اند.
+نسخه‌های سازگار و بررسی‌شده‌ی اسکیل‌های نصب‌شده از این مخزن. کاتالوگ کامل هر ۳٬۴۸۵ اسکیل با نام، توضیح و لینک در [CATALOG.md](aicodedecode-awesome-muse-skills/CATALOG.md) است؛ اسکیل‌های نصب‌شده هم در همین پوشه ذخیره شده‌اند. سند فارسی دو باندل تازه‌ی مخزن: [X Growth Stack](aicodedecode-awesome-muse-skills/X-GROWTH-STACK.md) و [Creator Video Stack](aicodedecode-awesome-muse-skills/CREATOR-VIDEO-STACK.md).
 
 - [telegram-pro](aicodedecode-awesome-muse-skills/telegram-pro/SKILL.md) — Use Telegram professionally — channels, groups, bots, broadcasts, and secure team communication. Adapted for the user's Persian AI-news group.
 - [social-media-manager](aicodedecode-awesome-muse-skills/social-media-manager/SKILL.md) — Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and performance reporting.
@@ -23,6 +23,16 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 - [cron-monitoring](aicodedecode-awesome-muse-skills/cron-monitoring/SKILL.md) — پایش زمان‌بندی و تازگی خروجی‌ها.
 - [threejs-for-the-web](aicodedecode-awesome-muse-skills/threejs-for-the-web/SKILL.md) — Three.js برای اتاق سه‌بعدی و کارهای وب سه‌بعدی.
 - [seo-site-auditor](aicodedecode-awesome-muse-skills/seo-site-auditor/SKILL.md) — ممیزی SEO سایت، با بررسی فارسی و راست‌به‌چپ.
+- [rss-reader-pro](aicodedecode-awesome-muse-skills/rss-reader-pro/SKILL.md) — غربال RSS و خبر و بریف سیگنال روزانه، بدون اسکرپینگ و عدد ساختگی.
+- [content-strategist](aicodedecode-awesome-muse-skills/content-strategist/SKILL.md) — ستون‌های محتوا، قیف، تقویم سردبیری و سنجش.
+- [copywriter](aicodedecode-awesome-muse-skills/copywriter/SKILL.md) — هوک، تیتر، کپشن، عنوان و CTA صادقانه.
+- [video-content-strategist](aicodedecode-awesome-muse-skills/video-content-strategist/SKILL.md) — استراتژی کانال، سناریوی ویدیوی بلند و کوتاه و بازنشر.
+- [ai-video-prompts](aicodedecode-awesome-muse-skills/ai-video-prompts/SKILL.md) — روش پرامپت ویدیوی AI و انیمیشن کدی؛ پیکره‌ی پرامپت سازندگان کپی نشده است.
+- [video-pro](aicodedecode-awesome-muse-skills/video-pro/SKILL.md) — کدک، فشرده‌سازی، بیت‌ریت، بلندی صدا و کنترل کیفیت خروجی.
+- [short-form-video](aicodedecode-awesome-muse-skills/short-form-video/SKILL.md) — ناحیه‌ی امن، هوک ثانیه‌ی اول، ریتم و زیرنویس ریل و شورت.
+- [skill-first-router](aicodedecode-awesome-muse-skills/skill-first-router/SKILL.md) — مسیریابی هر کار به اسکیل نصب‌شده و بررسی امنیتی اسکیل کاتالوگ.
+- [frontend-design](aicodedecode-awesome-muse-skills/frontend-design/SKILL.md) — طراحی رابط متمایز و غیرقالب؛ بدون ایموجی، فقط آیکن SVG.
+- [web-design-guidelines](aicodedecode-awesome-muse-skills/web-design-guidelines/SKILL.md) — ممیزی رابط کاربری: دسترسی‌پذیری، فوکوس، فرم، انیمیشن و عملکرد.
 
 ## اسکیل‌های پست DavidChina2027 در X
 
