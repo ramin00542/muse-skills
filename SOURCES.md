@@ -12,5 +12,4 @@
 | masonmosen/muse-video-prompt-skill | https://github.com/masonmosen/muse-video-prompt-skill | `fa97259` | 2026-12-27 | muse-video-prompt |
 | Panniantong/Agent-Reach | https://github.com/Panniantong/Agent-Reach | `af15a76` | 2026-12-27 | agent-reach |
 | remotion-dev/skills | https://github.com/remotion-dev/skills | `2d81424` | 2026-12-27 | remotion-best-practices |
-| anthropics/skills | https://github.com/anthropics/skills | `-` | 2026-12-27 | frontend-design |
-| morinohikari/telegram-muse-bridge | https://github.com/morinohikari/telegram-muse-bridge | `0c0f63d49dc686fc786964c96e93f0e8918f2af0` | 2026-12-28 | پل تلگرام (ابزار، نه اسکیل) |
+| anthropics/skills | https://github.com/anthropics/skills | `719bc4d77075` | 2026-12-28 | frontend-design |
