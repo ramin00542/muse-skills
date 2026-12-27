@@ -1,0 +1,5 @@
+name: "remotion_best_practices"
+title: "Remotion Best Practices"
+description: "Create, edit, preview and render programmatic videos with Remotion and React, including markup, captions, maps, elements, Studio and rendering."
+category: "Media"
+include_in_prompt: false

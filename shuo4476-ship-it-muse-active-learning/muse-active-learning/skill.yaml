@@ -1,0 +1,5 @@
+name: "muse_active_learning"
+title: "Muse Active Learning"
+description: "When a task is stuck or a result does not match, check memory first, research a proven method, confirm with the user before using a new approach, and save methods that worked for reuse."
+category: "Learning and customization"
+include_in_prompt: true

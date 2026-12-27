@@ -1,0 +1,5 @@
+name: "lieflat_less_ai_tone"
+title: "Lieflat Less AI Tone"
+description: "Check a finished Chinese draft for research-backed signs of AI writing, report the evidence and proposed edits, and rewrite only after the user approves."
+category: "Writing"
+include_in_prompt: false

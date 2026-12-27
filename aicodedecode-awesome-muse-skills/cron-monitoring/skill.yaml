@@ -1,0 +1,5 @@
+name: "cron_monitoring"
+title: "Cron Monitoring"
+description: "Monitor scheduled jobs for missed, late and failing runs with heartbeat checks, grace periods, duration tracking and freshness alerts."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "agent_reach"
+title: "Agent Reach"
+description: "Read-only search and reading across platforms such as YouTube, Reddit, Bilibili, Xiaohongshu, GitHub and the web through the local agent-reach CLI when built-in tools miss the content."
+category: "Work and knowledge"
+include_in_prompt: false

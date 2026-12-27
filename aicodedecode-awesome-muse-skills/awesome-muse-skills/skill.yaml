@@ -1,0 +1,5 @@
+name: "awesome_muse_skills"
+title: "Awesome Muse Skills Catalog"
+description: "Search the Awesome Muse Skills catalog on GitHub for a ready-made skill for a task, then vet and install individual skills from it on request."
+category: "Learning and customization"
+include_in_prompt: false

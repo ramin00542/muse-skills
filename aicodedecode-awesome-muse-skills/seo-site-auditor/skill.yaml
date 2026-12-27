@@ -1,0 +1,5 @@
+name: "seo_site_auditor"
+title: "SEO Site Auditor"
+description: "Audit a website for search visibility with crawlability, indexability, metadata, structured data, Core Web Vitals and prioritized fixes."
+category: "Business"
+include_in_prompt: false

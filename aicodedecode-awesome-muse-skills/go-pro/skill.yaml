@@ -1,0 +1,5 @@
+name: "go_pro"
+title: "Go Pro"
+description: "Write, review and structure idiomatic Go programs with explicit errors, context, bounded concurrency, testing and tooling."
+category: "Work and knowledge"
+include_in_prompt: false

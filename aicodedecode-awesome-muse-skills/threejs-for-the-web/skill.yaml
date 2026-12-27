@@ -1,0 +1,5 @@
+name: "threejs_for_the_web"
+title: "Three.js for the Web"
+description: "Build, debug and optimize Three.js and WebGL experiences for web products, including scenes, lighting, assets, interaction, mobile fallbacks and accessibility."
+category: "Media"
+include_in_prompt: false

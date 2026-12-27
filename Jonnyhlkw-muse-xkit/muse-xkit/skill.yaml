@@ -1,0 +1,5 @@
+name: "muse_xkit"
+title: "Muse XKit"
+description: "Read public X posts, comments, timelines, search results and trends without an X API key or account cookies, using the bundled read-only xkit script."
+category: "Communication"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "cloudflare_pro"
+title: "Cloudflare Pro"
+description: "Build and debug Cloudflare Workers, Pages, DNS, caching, WAF and Zero Trust setups, including cron triggers and secret handling."
+category: "Work and knowledge"
+include_in_prompt: false

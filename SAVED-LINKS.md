@@ -34,3 +34,26 @@
 - خلاصه: سایت‌های ساخته‌شده با AI شبیه هم می‌شوند چون مرجع طراحی ضعیف است؛ با مرجع خوب، چیدمان، پالت رنگ، تایپوگرافی و انیمیشن را بازطراحی کن، از ظاهر قالب آماده‌ی AI دوری کن و قبل از ساخت سه سبک متفاوت پیشنهاد بده.
 - مرجع‌ها: [ناوبری و سایت سه‌بعدی](https://design.recordmee.com)، [افکت اسکرول سه‌بعدی](https://3d.recordmee.com)، [سیستم سبک و DESIGN.md](https://lounchpad.com)، [دکمه‌های CTA](https://cta.gallery)، [لندینگ‌پیج](https://landingfolio.com)، [انیمیشن React](https://reactbits.dev)، [کامپوننت React](https://affectui.com)
 - برای Muse هم اسکیل شد: web-design-references
+
+## 2026-12-27 — هفت اسکیل Muse (DavidChina2027)
+
+- لینک پست: https://x.com/DavidChina2027/status/2136909211615498293
+- رامین گفت همه نصب شوند. لینک‌های گیت‌هاب داخل پست بریده و 404 بودند؛ مخزن‌های واقعی پیدا و بررسی شدند.
+- اسکیل‌ها: muse-active-learning، lieflat-less-ai-tone، muse-xkit، find-skills، muse-video-prompt، agent-reach و remotion-best-practices. همه در پوشه‌ی منبعشان در همین مخزن ذخیره شده‌اند.
+
+## 2026-12-27 — کاتالوگ Awesome Muse Skills (ai_ba_reza)
+
+- لینک پست: https://x.com/ai_ba_reza/status/2136815291082346621
+- مخزن: https://github.com/aicodedecode/awesome-muse-skills
+- کل کاتالوگ یکجا نصب نشد؛ اسکیل مسیریاب و چند اسکیل انتخابی مفید برای کارهای رامین نصب و ذخیره شدند.
+
+## 2026-12-27 — شش اسکیل Muse (AylaHusnah)
+
+- لینک پست: https://x.com/AylaHusnah/status/2136804480738041904
+- هر شش اسکیلش قبلاً نصب شده بودند و مورد جدیدی نداشت.
+
+## 2026-12-27 — اتاق سه‌بعدی Muse (Juzi6869 و mochi)
+
+- لینک ساخت اتاق: https://x.com/Juzi6869/status/2136749727202922758
+- لینک درست کردن شخصیت اتاق: https://x.com/___mochi_mlife/status/2137054666085265808
+- نکته‌ها و روش اصلاح شخصیت در NOTES.md ذخیره شده است.

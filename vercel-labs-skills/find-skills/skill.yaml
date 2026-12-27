@@ -1,0 +1,5 @@
+name: "find_skills"
+title: "Find Skills"
+description: "Discover and vet installable agent skills when the user asks to find or install a skill or asks whether one exists for a task."
+category: "Learning and customization"
+include_in_prompt: true

@@ -16,6 +16,29 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 - [ai-image-prompting](aicodedecode-awesome-muse-skills/ai-image-prompting/SKILL.md) — Craft effective AI image prompts with structured syntax, style control, and iterative refinement.
 - [thumbnail-maker](aicodedecode-awesome-muse-skills/thumbnail-maker/SKILL.md) — Design high-CTR video thumbnails and covers with composition, text, emotion, and platform optimization.
 - [video-editor](aicodedecode-awesome-muse-skills/video-editor/SKILL.md) — Edit compelling videos with narrative structure, pacing, cuts, sound design, and color workflow.
+- [awesome-muse-skills](aicodedecode-awesome-muse-skills/awesome-muse-skills/SKILL.md) — مسیریاب کاتالوگ؛ اسکیل‌ها تک‌تک و هنگام نیاز بررسی و نصب می‌شوند، نه کل کاتالوگ یکجا.
+- [github-actions-pro](aicodedecode-awesome-muse-skills/github-actions-pro/SKILL.md) — GitHub Actions حرفه‌ای، با درس تجربه‌ی رامین: کرون گیت‌هاب قابل اعتماد نیست و تازگی داده تریگر خارجی و نگهبان می‌خواهد.
+- [cloudflare-pro](aicodedecode-awesome-muse-skills/cloudflare-pro/SKILL.md) — Cloudflare Workers و Pages و DNS؛ سایت عمومی و Worker دارای Secret جدا نگه داشته می‌شوند.
+- [go-pro](aicodedecode-awesome-muse-skills/go-pro/SKILL.md) — Go حرفه‌ای برای پروژه‌ی جمع‌آوری کانفیگ.
+- [cron-monitoring](aicodedecode-awesome-muse-skills/cron-monitoring/SKILL.md) — پایش زمان‌بندی و تازگی خروجی‌ها.
+- [threejs-for-the-web](aicodedecode-awesome-muse-skills/threejs-for-the-web/SKILL.md) — Three.js برای اتاق سه‌بعدی و کارهای وب سه‌بعدی.
+- [seo-site-auditor](aicodedecode-awesome-muse-skills/seo-site-auditor/SKILL.md) — ممیزی SEO سایت، با بررسی فارسی و راست‌به‌چپ.
+
+## اسکیل‌های پست DavidChina2027 در X
+
+هفت اسکیلی که رامین گفت همه نصب شوند؛ لینک‌های داخل پست بریده و 404 بودند و مخزن‌های واقعی پیدا و بررسی شدند.
+
+- [muse-active-learning](shuo4476-ship-it-muse-active-learning/muse-active-learning/SKILL.md) — وقتی کاری گیر کند، اول حافظه و روش‌های ذخیره‌شده، بعد روش اثبات‌شده و تأیید رامین.
+- [lieflat-less-ai-tone](larashero3-dotcom-lieflat-less-ai-tone/lieflat-less-ai-tone/SKILL.md) — کم کردن لحن هوش مصنوعی از متن چینی؛ مجوز CC BY-NC و غیرتجاری.
+- [muse-xkit](Jonnyhlkw-muse-xkit/muse-xkit/SKILL.md) — خواندن عمومی X بدون کلید API و بدون کوکی؛ فقط خواندنی.
+- [find-skills](vercel-labs-skills/find-skills/SKILL.md) — پیدا کردن و بررسی امنیتی اسکیل‌ها قبل از نصب.
+- [muse-video-prompt](masonmosen-muse-video-prompt-skill/muse-video-prompt/SKILL.md) — پرامپت زمان‌بندی‌شده‌ی ویدیوی Muse و بررسی با استخراج فریم.
+- [agent-reach](Panniantong-Agent-Reach/agent-reach/SKILL.md) — جستجو و خواندن چند پلتفرم؛ فقط هسته نصب شده و ورود و کوکی فعال نیست.
+- [remotion-best-practices](remotion-dev-skills/remotion-best-practices/SKILL.md) — اسکیل رسمی Remotion برای ساخت ویدیو با React.
+
+## [anthropics/skills](anthropics-skills/)
+
+- [frontend-design](anthropics-skills/frontend-design/SKILL.md) — طراحی حرفه‌ای و غیرتکراری سایت؛ قانون رامین: بدون ایموجی، فقط آیکن SVG.
 
 ## [ali2000hos/persian-writing](ali2000hos-persian-writing/)
 
@@ -33,8 +56,16 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 
 - [web-design-references](x-posts/web-design-references/SKILL.md) — مرجع‌های طراحی سایت برای خروجی متمایز و حرفه‌ای، ساخته‌شده از پست Ethan در ایکس.
 
+## فهرست و نکته‌ها
+
+- [REGISTRY.md](REGISTRY.md) — فهرست همه‌ی مخزن‌های اسکیل پیدا شده با وضعیت نصب‌شده، نامزد یا ردشده.
+- [NOTES.md](NOTES.md) — نکته‌های رامین، قانون امنیتی نصب و تصمیم‌های هر اسکیل.
+- [SAVED-LINKS.md](SAVED-LINKS.md) — لینک پست‌هایی که رامین گفته ذخیره شوند.
+- [SOURCES.md](SOURCES.md) — منبع هر اسکیل و آخرین بررسی آن.
+
 ## قانون ذخیره‌سازی
 
+- هر اسکیلی که رامین از این به بعد بفرستد، اول در همین مخزن ذخیره می‌شود و وقتی لازم شد از آن استفاده می‌شود.
 - هر مخزن اسکیل یک پوشه‌ی جدا دارد.
 - قبل از نصب، همه‌ی اسکیل‌های مخزن بررسی و در پوشه‌ی همان مخزن ذخیره می‌شوند؛ نصب فقط چندتای انتخابی بدون ذخیره‌ی بقیه انجام نمی‌شود، مگر کاربر خلافش را بگوید.
 - هر هفته مخزن‌های منبع برای آپدیت بررسی می‌شوند و نسخه‌ی ذخیره‌شده و نصب‌شده به‌روز می‌شود.

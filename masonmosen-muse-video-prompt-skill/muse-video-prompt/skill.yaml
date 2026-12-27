@@ -1,0 +1,5 @@
+name: "muse_video_prompt"
+title: "Muse Video Prompt"
+description: "Plan, generate, stitch and frame-check videos with Muse built-in video generation using a timed six-part prompt workflow."
+category: "Media"
+include_in_prompt: false
