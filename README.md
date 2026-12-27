@@ -29,6 +29,10 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 
 - [realistic-game-graphics](instagram-reels/realistic-game-graphics/SKILL.md) — Make a 3D game look realistic step by step with named graphics techniques covering procedural textures, normal and roughness maps, ambient occlusion, HDRI sky and environment lighting, soft shadows, detailed meshes, clear coat paint, reflections, subsurface scattering, particles, volumetric fog and light, motion blur, emissive bloom, ACES tone mapping and colour grading. Use when building or improving a game, especially racing and driving games, or when the user asks to make game graphics more realistic.
 
+## [X posts](x-posts/)
+
+- [web-design-references](x-posts/web-design-references/SKILL.md) — مرجع‌های طراحی سایت برای خروجی متمایز و حرفه‌ای، ساخته‌شده از پست Ethan در ایکس.
+
 ## قانون ذخیره‌سازی
 
 - هر مخزن اسکیل یک پوشه‌ی جدا دارد.
