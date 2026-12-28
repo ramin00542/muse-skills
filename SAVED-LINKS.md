@@ -140,3 +140,55 @@
 - **۱۲. @Aly12138 — ۲۰ پرامپت عملی برای تبدیل Muse به کارمند AI**
   - لینک پست: https://x.com/Aly12138/status/2137216686537449925
   - نکته‌ی کاربردی: الگوی واگذاری کار تکراری به Muse؛ بدون لینک بیرونی. کاربرد مستقیم: کنار hard-lessons-quality-guard و روش چک‌پوینت کار طولانی، هر پرامپت هنگام نیاز از خود پست خوانده شود و کورکورانه کپی نشود.
+
+## 2026-12-28 — ۹ پست X تازه (دور دوم ذخیره)
+
+شمارش: ۹ پست ورودی، ۹ مدخل ذخیره‌شده. هیچ اسکریپت یا نصبی اجرا نشد؛ همه برای وقتی لازم شد ذخیره‌اند و هر مورد هنگام استفاده جداگانه بررسی می‌شود.
+
+### طراحی UI و ضد ظاهر تکراری AI
+
+- **۱. @guanmo_ai — حذف «بوی AI» از داشبورد مالی**
+  - لینک پست: https://x.com/guanmo_ai/status/2137353085395886301
+  - نکته‌ی کاربردی: ویدیوی بازطراحی بصری داشبورد مالی برای حذف ظاهر تکراری AI؛ لینک بیرونی ندارد، نکته‌ها از خود ویدیو هنگام بازطراحی داشبورد خوانده شود.
+- **۴. @Ethanm876 — سایت‌های مرجع طراحی**
+  - لینک پست: https://x.com/Ethanm876/status/2137275659538026919
+  - نکته‌ی کاربردی: پست گفته ۱۵ سایت ولی ۱۰ لینک دارد: recordmee.com، 3d.recordmee.com، lounchpad.com، affectui.com، hugeicons.com، jitter.video، lummi.ai، backgrounds.supply/freebies، component.gallery و refs.video. نامزد به‌روزرسانی اسکیل web-design-references است؛ خود اسکیل بدون بررسی جداگانه تغییر نکرد.
+- **۷. @brunosolenne — ۱۰ مخزن ضد ظاهر تکراری سایت AI**
+  - لینک پست: https://x.com/brunosolenne/status/2137243204080619988
+  - مخزن‌ها: flohoeller/affectui، prathameshagrawal/design-anti-slop، pbakaus/impeccable، nextlevelbuilder/ui-ux-pro-max-skill، Leonxlnx/taste-skill، LeoStehlik/no-slop-ui، anthropics/skills، agshinrajabov/no-slop-design، Nutlope/hallmark و emilkowalski/skills.
+  - نکته‌ی کاربردی: توصیه‌ی خود پست نصب نکردن هر ۱۰ تا هم‌زمان است؛ نامزد به‌روزرسانی اسکیل web-design-references، ولی هر مخزن هنگام نیاز جداگانه خوانده و بررسی شود و خود اسکیل بدون بررسی جداگانه تغییر نکرد.
+
+### تحقیق خودکار و ایجنت
+
+- **۲. @elisamacro — ۱۲ مخزن تیم تحقیق خودکار**
+  - لینک پست: https://x.com/elisamacro/status/2137228744192323739
+  - مخزن‌ها: openai/codex، crewAIInc/crewAI، msitarzewski/agency-agents، assafelovic/gpt-researcher، browser-use/browser-use، mem0ai/mem0، run-llama/llama_index، anthropics/skills، modelcontextprotocol/servers، n8n-io/n8n، confident-ai/deepeval و langfuse/langfuse.
+  - نکته‌ی کاربردی: اجزای ساخت تیم تحقیق خودکار (ایجنت، حافظه، مرورگر، ارزیابی)؛ هنگام ساخت چنین سیستمی هر مخزن جداگانه بررسی شود، نه نصب یکجا.
+- **۳. @natsume_aurlia — ابزار agent-browser از Vercel**
+  - لینک پست: https://x.com/natsume_aurlia/status/2137486501810430418
+  - نکته‌ی کاربردی: CLI برای رانندگی مرورگر با خروجی سبک و حالت --observe. هشدار: ادعای مصرف توکن و فراخوانی کمتر تأیید مستقل نشده است.
+
+### سه‌بعدی و بازی
+
+- **۵. @Tanghulu188 — دارایی سه‌بعدی رایگان NVIDIA SimReady**
+  - لینک پست: https://x.com/Tanghulu188/status/2137394357275676761
+  - لینک دیتاست: https://huggingface.co/datasets/nvidia/simready-assets
+  - نکته‌ی کاربردی: برای بازی سه‌بعدی مهم است. هشدار: ادعای ۵۰۶ گیگابایت، ۳٬۲۸۵ مدل و اجازه‌ی استفاده‌ی تجاری از خود پست است و مستقل تأیید نشده؛ قبل از دانلود یا استفاده، مجوز و حجم واقعی در صفحه‌ی دیتاست بررسی شود.
+- **۹. @FumiShingai — Handcraft، حرکت واقعی دست برای شخصیت سه‌بعدی**
+  - لینک پست: https://x.com/FumiShingai/status/2137335021874937997
+  - مخزن: https://github.com/kevintngo/handcraft
+  - دموی زنده: https://kevintngo.github.io/handcraft/
+  - نکته‌ی کاربردی: ۶۴ حرکت واقعی دست برای شخصیت سه‌بعدی؛ برای بازی و انیمیشن شخصیت کاربرد دارد.
+
+### منابع vibe coding
+
+- **۶. @ahmedscen — ۲۵ منبع vibe coding**
+  - لینک پست: https://x.com/ahmedscen/status/2137383056566841414
+  - منابع: promptbase، skills.sh، v0، lovable، bolt، replit، cursor، windsurf، claude، chatgpt، gemini، perplexity، midjourney، runway، elevenlabs، figma، framer، webflow، spline، rive، lottiefiles، hugeicons، lucide، unsplash و pexels.
+  - نکته‌ی کاربردی: فهرست مرجع ابزار ساخت سریع محصول؛ هنگام نیاز هر ابزار جداگانه بررسی شود.
+
+### ویدیو با Muse
+
+- **۸. @iskunzhenbai — گردش‌کار ویدیو با Muse در سه مرحله**
+  - لینک پست: https://x.com/iskunzhenbai/status/2137203853011378476
+  - نکته‌ی کاربردی: سه مرحله‌ی تحلیل مرجع، تولید و کنترل کیفیت؛ نام‌ها: muse-video-replica، GPT-code-video-skills و awesome-muse-prompts. هشدار: ادعای ۶۶۲ اسکیل و ۱۱۷ پرامپت تأیید مستقل نشده و لینک دقیق مخزن‌ها در گزارش خواندن نیامد؛ قبل از استفاده منبع اصلی پیدا و بررسی شود.
