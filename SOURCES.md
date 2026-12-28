@@ -13,3 +13,4 @@
 | Panniantong/Agent-Reach | https://github.com/Panniantong/Agent-Reach | `af15a76` | 2026-12-27 | agent-reach |
 | remotion-dev/skills | https://github.com/remotion-dev/skills | `2d81424` | 2026-12-27 | remotion-best-practices |
 | anthropics/skills | https://github.com/anthropics/skills | `719bc4d77075` | 2026-12-28 | frontend-design |
+| OatruDev/muse-hard-lessons-skills | https://github.com/OatruDev/muse-hard-lessons-skills | `aeaf331deb55dcdf9287ceaf0d826d9f53b79dfe` | 2026-12-28 | کاتالوگ کامل هر ۹ اسکیل و hard-lessons-quality-guard |

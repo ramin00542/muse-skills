@@ -66,6 +66,10 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 
 - [web-design-references](x-posts/web-design-references/SKILL.md) — مرجع‌های طراحی سایت برای خروجی متمایز و حرفه‌ای، ساخته‌شده از پست Ethan در ایکس.
 
+## [OatruDev/muse-hard-lessons-skills](oatrudev-muse-hard-lessons-skills/)
+
+۹ اسکیل متنی از خطاهای واقعی ایجنت، با مجوز MIT و بدون اسکریپت. کاتالوگ کامل هر ۹ اسکیل در [CATALOG.md](oatrudev-muse-hard-lessons-skills/CATALOG.md) است و نسخه‌ی شخصی‌سازی‌شده‌ی شش قانون پست Lynn در X با نام [hard-lessons-quality-guard](oatrudev-muse-hard-lessons-skills/hard-lessons-quality-guard/SKILL.md) نصب شده است.
+
 ## فهرست و نکته‌ها
 
 - [REGISTRY.md](REGISTRY.md) — فهرست همه‌ی مخزن‌های اسکیل پیدا شده با وضعیت نصب‌شده، نامزد یا ردشده.
