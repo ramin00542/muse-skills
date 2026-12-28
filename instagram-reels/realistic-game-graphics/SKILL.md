@@ -101,3 +101,12 @@ Adapted from a Persian reel by arminsaneeii (Armin Saneei): https://www.instagra
 - Reserve planar reflection for one hero flat surface: the frozen lake segment mirrors the car and mountains, then the drive leaves it. A short mirror segment sells more than a whole reflective world and keeps the mobile budget survivable.
 - Add motion last: particles under every wheel and volumetric headlight beams come before motion blur, and motion blur is the step that finally sells speed. Colour grade closes the sequence.
 - Treat the reel as a CGI showcase, not proof of a playable game: it is synthetic footage with a comment-for-prompts call to action, so frame rate, controls and collision are unverified. Copy the technique order, not the marketing claim.
+
+## Game UI reference resources
+
+Checked 2026-12-29 at the user's request:
+
+- OpenGame Game UI Database: https://opengame.io/gui (catalogue repo: https://github.com/opengamehq/game-ui-database). A free, no-account reference library of 15,112 AI-generated interface screens in 1,574 complete sets (title, menu, HUD, inventory, map, settings, results), each set in the style of one released game, all 1920×1080, tagged by screen type, art style, genre, platform, era and point of view, with a six-second AI gameplay clip per set. Licence per the site: free to use as reference, mood boards, prompts and in shipped products; the pictures themselves may not be resold or repackaged as an asset pack or dataset.
+- Use it as layout and style reference for menus and HUDs, not as ready assets: screens are flat AI pictures with no code, no components and no Persian or right-to-left text, and the 16:9 landscape framing must be redesigned for portrait phone play and large touch targets. Check AI text and numbers in any screen before copying a layout.
+- Trademark caution: sets are original pictures inspired by named released games, not screenshots, and the site is not affiliated with those games. Borrow structure and readability, not a named game's identity, characters or branding.
+- Do not install its MCP server or CLI, or paste its agent-setup prompt, without a separate security review and the user's explicit approval for that specific item; browsing the site needs no account or key.
