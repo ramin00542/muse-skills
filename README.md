@@ -4,6 +4,10 @@
 
 Custom Muse skills grouped by source repository, one folder per repository and one folder per skill.
 
+## وب‌سایت مدیریت اسکیل‌ها
+
+**[ramin00542.github.io/muse-skills](https://ramin00542.github.io/muse-skills/)** — فهرست زنده‌ی هر ۲۷ اسکیل نصب‌شده، ۱۷ فقط‌ذخیره‌شده، ۱۸۰ نامزد و ۳۳ ردشده، با جستجو و فیلتر وضعیت و دسته و چکاپ سلامت کتابخانه. سورس سایت در [`docs/index.html`](docs/index.html) است و داده‌اش را زنده از `REGISTRY.md` و `CATEGORIES.md` همین مخزن می‌خواند؛ هر اسکیل تازه‌ای که به فهرست اضافه شود، بدون بازسازی دستی در سایت دیده می‌شود. اگر خواندن زنده ممکن نباشد، از نسخه‌ی همگام‌شده‌ی [`docs/data.json`](docs/data.json) استفاده می‌کند که با `python3 tools/build_site_data.py` از همان دو فایل ساخته می‌شود.
+
 ## [aicodedecode/awesome-muse-skills](aicodedecode-awesome-muse-skills/)
 
 نسخه‌های سازگار و بررسی‌شده‌ی اسکیل‌های این مخزن. کاتالوگ کامل هر ۳٬۴۸۵ اسکیل با نام، توضیح و لینک در [CATALOG.md](aicodedecode-awesome-muse-skills/CATALOG.md) است. از فهرست زیر فقط ۷ اسکیل در محیط Muse نصب‌اند (awesome-muse-skills و github-actions-pro و cloudflare-pro و go-pro و cron-monitoring و threejs-for-the-web و seo-site-auditor) و بقیه فقط در همین مخزن ذخیره شده‌اند و نصب محلی نیستند. سند فارسی دو باندل تازه‌ی مخزن: [X Growth Stack](aicodedecode-awesome-muse-skills/X-GROWTH-STACK.md) و [Creator Video Stack](aicodedecode-awesome-muse-skills/CREATOR-VIDEO-STACK.md).

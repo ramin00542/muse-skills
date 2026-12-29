@@ -1,0 +1,2351 @@
+{
+ "generated_at": "2026-12-29T15:25:44+00:00",
+ "counts": {
+  "installed": 27,
+  "saved": 17,
+  "candidate": 180,
+  "rejected": 33
+ },
+ "health": {
+  "always": [
+   "find_skills",
+   "guided_manual_setup",
+   "live_visual_verification",
+   "muse_active_learning",
+   "muse_xkit"
+  ],
+  "overlaps": [
+   "دو frontend-design: نسخه‌ی نصب‌شده از anthropics/skills با قانون‌های کاربر و نسخه‌ی فقط‌ذخیره‌شده‌ی کاتالوگ aicodedecode؛ نصب دومی تکراری است.",
+   "سه اسکیل Cloudflare: cloudflare_pro کاتالوگی با دو اسکیل رسمی cloudflare_workers_best_practices و cloudflare_wrangler؛ رسمی‌ها دقیق‌ترند و مرز کاربردشان باید روشن بماند.",
+   "خوشه‌ی ویدیو: دو نصب‌شده و ۹ فقط‌ذخیره‌شده و نامزدهای زیاد؛ ai-video-prompts نزدیک‌ترین هم‌پوشانی را با muse_video_prompt دارد و قبل از نصب هرکدام مقایسه لازم است.",
+   "خوشه‌ی مدیریت اسکیل: find_skills و awesome_muse_skills نصب‌شده و skill-first-router فقط‌ذخیره‌شده و کاتالوگ‌های نامزد متعدد؛ لایه‌ی سوم مسیریابی فقط با دلیل مشخص.",
+   "یادگیری و کیفیت: muse_active_learning نصب‌شده با hard-lessons-quality-guard فقط‌ذخیره‌شده هم‌پوشانی مفهومی دارد.",
+   "خواندن X و وب: muse_xkit و agent_reach نصب‌شده؛ نامزدهای حساب‌دار همان کار را می‌کنند و اولویت ندارند.",
+   "طراحی ضدقالبی: frontend_design نصب‌شده و نامزدهای taste-skill و ui-ux-pro-max و impeccable و no-slop-ui و ده‌ها مرجع تازه‌ی 2026-12-29؛ نصب چندتایی‌شان دستور متناقض می‌سازد و هرکدام هنگام نیاز جدا بررسی می‌شود.",
+   "نوشتن: lieflat_less_ai_tone فقط چینی است و جای اسکیل فارسی را نمی‌گیرد؛ persian_writing در 2026-12-29 نصب شد و خلأ واقعی را پر کرد.",
+   "کاتالوگ‌های نامزد با هم: ارزششان جستجوی موردی است، نه نصب یکجا."
+  ],
+  "gaps": [
+   "تلگرام و اخبار و فارسی: خلأشان در 2026-12-29 با نصب telegram_pro و news_batch_publish و rss_reader_pro و persian_writing پر شد.",
+   "امنیت خود اسکیل‌ها: اسکیل اسکن نصب‌شده‌ای نیست و rinke-zk/muse-doctor در انتظار تصمیم کاربر است.",
+   "Next.js و React و Docker برای رادار جهان: اسکیل اختصاصی نصب‌شده‌ای نیست.",
+   "اندروید و APK: برای تست اپ اندروید کاربر اسکیلی در هیچ منبعی نیست.",
+   "Cloudflare و اتوماسیون نامزد تازه‌ای ندارند، چون پوشش نصب‌شده‌شان برای کار فعلی کافی است."
+  ]
+ },
+ "items": [
+  {
+   "name": "go_pro",
+   "category": "توسعه و گیت‌هاب",
+   "status": "installed",
+   "desc": "Write, review and structure idiomatic Go programs with explicit errors, context, bounded concurrency, testing and tooling.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "github_actions_pro",
+   "category": "توسعه و گیت‌هاب",
+   "status": "installed",
+   "desc": "Design, secure, speed up and debug GitHub Actions workflows, including triggers, permissions, caching, matrices, scheduled runs and deployments.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "cloudflare_pro",
+   "category": "Cloudflare و زیرساخت",
+   "status": "installed",
+   "desc": "Build and debug Cloudflare Workers, Pages, DNS, caching, WAF and Zero Trust setups, including cron triggers and secret handling.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "cloudflare_workers_best_practices",
+   "category": "Cloudflare و زیرساخت",
+   "status": "installed",
+   "desc": "Write, review and configure production Cloudflare Workers: compatibility dates, bindings, observability, streaming, promise lifetime and runtime anti-patterns.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "cloudflare_wrangler",
+   "category": "Cloudflare و زیرساخت",
+   "status": "installed",
+   "desc": "Run and troubleshoot Wrangler CLI in existing Cloudflare Workers projects: local dev, previews, deployment, bindings, secrets and resource management.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "frontend_design",
+   "category": "طراحی و سایت",
+   "status": "installed",
+   "desc": "Distinctive, intentional visual design for building or reshaping UI: aesthetic direction, typography, layout, and avoiding templated AI-looking defaults. No emoji; SVG icons.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "seo_site_auditor",
+   "category": "طراحی و سایت",
+   "status": "installed",
+   "desc": "Audit a website for search visibility with crawlability, indexability, metadata, structured data, Core Web Vitals and prioritized fixes.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "web_perf_audit",
+   "category": "طراحی و سایت",
+   "status": "installed",
+   "desc": "Audit website loading and interaction performance, Core Web Vitals and Lighthouse scores, with quantified, prioritized fixes.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "live_visual_verification",
+   "category": "طراحی و سایت",
+   "status": "installed",
+   "desc": "Verify a website, page or visual artifact by looking at the rendered result on phone and desktop sizes before calling it done, whenever layout, controls, maps, charts or a shared link changed.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "web_design_guidelines",
+   "category": "طراحی و سایت",
+   "status": "installed",
+   "desc": "Review UI code against web interface guidelines: accessibility, focus states, forms, animation, typography, performance, navigation, touch, theming and Persian RTL layout.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "frontend-design (تکراری با frontend_design نصب‌شده)",
+   "category": "طراحی و سایت",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "web-design-references",
+   "category": "طراحی و سایت",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "packaging-designer",
+   "category": "طراحی و سایت",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "muse_video_prompt",
+   "category": "ویدیو و محتوا",
+   "status": "installed",
+   "desc": "Plan, generate, stitch and frame-check videos with Muse built-in video generation using a timed six-part prompt workflow.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "remotion_best_practices",
+   "category": "ویدیو و محتوا",
+   "status": "installed",
+   "desc": "Create, edit, preview and render programmatic videos with Remotion and React, including markup, captions, maps, elements, Studio and rendering.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "social-media-manager",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "social-media-designer",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "ai-image-prompting",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "thumbnail-maker",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "video-editor",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "video-content-strategist",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "ai-video-prompts",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "video-pro",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "short-form-video",
+   "category": "ویدیو و محتوا",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "muse_xkit",
+   "category": "تحقیق و خواندن وب/X",
+   "status": "installed",
+   "desc": "Read public X posts, comments, timelines, search results and trends without an X API key or account cookies, using the bundled read-only xkit script.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "agent_reach",
+   "category": "تحقیق و خواندن وب/X",
+   "status": "installed",
+   "desc": "Read-only search and reading across platforms such as YouTube, Reddit, Bilibili, Xiaohongshu, GitHub and the web through the local agent-reach CLI when built-in tools miss the content.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "telegram_pro",
+   "category": "تلگرام و اخبار",
+   "status": "installed",
+   "desc": "Use Telegram professionally for Persian channels, groups and bots: broadcast cadence, group moderation, forwarding-friendly RTL post formatting, bot-token safety and send verification.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "news_batch_publish",
+   "category": "تلگرام و اخبار",
+   "status": "installed",
+   "desc": "Publish a daily Persian news batch cleanly: chronological ordering, per-entry source and date checks, fact sweeps across surfaces, held vs sent vs live-verified states.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "rss_reader_pro",
+   "category": "تلگرام و اخبار",
+   "status": "installed",
+   "desc": "Turn chosen RSS and news feeds into a daily signal brief with ruthless triage, folders, keyword filters and OPML portability, without scraping, cookies or invented metrics.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "persian_writing",
+   "category": "فارسی و نوشتن",
+   "status": "installed",
+   "desc": "Write, edit, translate and localize natural Persian text and lay out Persian RTL documents correctly: register, ZWNJ orthography, Persian digits and punctuation, social copy, and RTL files and UI.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "lieflat_less_ai_tone (چینی و غیرتجاری، برای فارسی کاربرد ندارد)",
+   "category": "فارسی و نوشتن",
+   "status": "installed",
+   "desc": "Check a finished Chinese draft for research-backed signs of AI writing, report the evidence and proposed edits, and rewrite only after the user approves.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "content-strategist",
+   "category": "فارسی و نوشتن",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "copywriter",
+   "category": "فارسی و نوشتن",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "go_dependency_audit",
+   "category": "امنیت و ممیزی",
+   "status": "installed",
+   "desc": "Audit Go module dependencies: govulncheck, outdated and unused deps, go.mod hygiene, transitive risk and evaluating new third-party packages.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "go_security_audit",
+   "category": "امنیت و ممیزی",
+   "status": "installed",
+   "desc": "Security-review Go applications: input validation, injection, SSRF, path traversal, auth, secrets, crypto, TLS and logging hygiene, with severity-ranked findings.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "cron_monitoring",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "installed",
+   "desc": "Monitor scheduled jobs for missed, late and failing runs with heartbeat checks, grace periods, duration tracking and freshness alerts.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "guided_manual_setup",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "installed",
+   "desc": "Guide the user through a web UI setup only they can click, one verified step at a time, when a task needs manual settings, tokens, uploads or dashboard changes.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "threejs_for_the_web",
+   "category": "سه‌بعدی و Space",
+   "status": "installed",
+   "desc": "Build, debug and optimize Three.js and WebGL experiences for web products, including scenes, lighting, assets, interaction, mobile fallbacks and accessibility.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "realistic-game-graphics",
+   "category": "سه‌بعدی و Space",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "find_skills",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "installed",
+   "desc": "Discover and vet installable agent skills when the user asks to find or install a skill or asks whether one exists for a task.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "awesome_muse_skills",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "installed",
+   "desc": "Search the Awesome Muse Skills catalog on GitHub for a ready-made skill for a task, then vet and install individual skills from it on request.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "muse_active_learning",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "installed",
+   "desc": "When a task is stuck or a result does not match, check memory first, research a proven method, confirm with the user before using a new approach, and save methods that worked for reuse.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "skill-first-router",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "hard-lessons-quality-guard",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "saved",
+   "desc": "",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "aicodedecode/awesome-muse-skills",
+   "url": "https://github.com/aicodedecode/awesome-muse-skills",
+   "desc": "کاتالوگ هزاران اسکیل؛ تک‌تک و هنگام نیاز بررسی و نصب می‌شود، نه یکجا؛ بخشی از آن نصب‌شده (۷ اسکیل) و بخشی فقط در گیت‌هاب ذخیره شده است (۱۸ اسکیل)",
+   "source": "پست ai_ba_reza در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "rinke-zk/muse-doctor",
+   "url": "https://github.com/rinke-zk/muse-doctor",
+   "desc": "اولویت بالا: اسکن امنیتی فضای کاری و اسکیل‌ها، MIT، پایتون بدون وابستگی؛ اسکریپتش قبل از هر اجرا کامل خوانده شود",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "OatruDev/muse-hard-lessons-skills",
+   "url": "https://github.com/OatruDev/muse-hard-lessons-skills",
+   "desc": "قواعد برگرفته از خطاهای واقعی ایجنت؛ هم‌پوشانی با muse_active_learning بررسی شود؛ کاتالوگ و hard-lessons-quality-guard فقط در گیت‌هاب ذخیره شده‌اند و نصب محلی نیستند",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "HUANG-J-J/muse-skill-scout",
+   "url": "https://github.com/HUANG-J-J/muse-skill-scout",
+   "desc": "جستجو و اسکن امنیتی اسکیل در X، فقط گزارش؛ هم‌پوشانی با همین کار زمان‌بندی‌شده بررسی شود",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "LuoJiangYong/muse-video-skill",
+   "url": "https://github.com/LuoJiangYong/muse-video-skill",
+   "desc": "برنامه‌ریزی ویدیو، فیلمنامه و استوری‌برد؛ هنگام پروژه‌ی ویدیویی بررسی شود",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "lcx040210-create/muse-skills-catalog",
+   "url": "https://github.com/lcx040210-create/muse-skills-catalog",
+   "desc": "کاتالوگ ۹۰۸ اسکیل با توضیح چینی؛ فقط مرجع جستجو",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "jadysfoo/jadys-ai-radar-skills",
+   "url": "https://github.com/jadysfoo/jadys-ai-radar-skills",
+   "desc": "رادار اسکیل و پروژه‌های جدید از چند منبع؛ هنگام نیاز به کشف گسترده‌تر",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "4yuying/muse-partner-hub",
+   "url": "https://github.com/4yuying/muse-partner-hub",
+   "desc": "کیت‌های ماژولار Muse با نصب آزمایشی؛ فقط هنگام نیاز مشخص",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "muse-skill-collection/muse-skills-collection",
+   "url": "https://github.com/muse-skill-collection/muse-skills-collection",
+   "desc": "مجموعه‌ی ۲۹۳ اسکیل؛ فقط تک‌تک و هنگام نیاز",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "jasonbitsmith/muse-skills",
+   "url": "https://github.com/jasonbitsmith/muse-skills",
+   "desc": "مجموعه‌ی اسکیل چینی؛ فقط هنگام نیاز",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "suoha888/muse-swap",
+   "url": "https://github.com/suoha888/muse-swap",
+   "desc": "تحویل ویدیوی تعویض شخصیت؛ هنگام پروژه‌ی ویدیویی",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "inuro/muse-chat-relay",
+   "url": "https://github.com/inuro/muse-chat-relay",
+   "desc": "انتقال زمینه بین چت‌ها؛ هم‌پوشانی با حافظه‌ی داخلی بررسی شود",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "desc": "اسکیل‌های رسمی Anthropic؛ frontend_design از آن نصب شده است و بقیه هنگام نیاز به اسکیل سند و خلاقیت بررسی می‌شوند",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "vercel-labs/agent-skills",
+   "url": "https://github.com/vercel-labs/agent-skills",
+   "desc": "اسکیل‌های رسمی Vercel؛ هنگام کار React و وب",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "مجموعه‌ی اسکیل توسعه‌ی نرم‌افزار؛ هنگام نیاز مشخص",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "desc": "اسکیل‌های مهندسی نرم‌افزار؛ هنگام نیاز مشخص",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "اسکیل‌های توسعه؛ هنگام نیاز مشخص",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "desc": "اسکیل FFmpeg؛ هنگام کار ویدیو و صدا",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "AgriciDaniel/claude-seo",
+   "url": "https://github.com/AgriciDaniel/claude-seo",
+   "desc": "اسکیل SEO؛ هم‌پوشانی با seo_site_auditor بررسی شود",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "desc": "اسکیل طراحی UI و UX؛ هنگام طراحی سایت و Space",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "desc": "مجموعه‌ی بزرگ اسکیل؛ فقط تک‌تک و هنگام نیاز",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "alirezarezvani/claude-skills",
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "desc": "مجموعه‌ی اسکیل؛ فقط تک‌تک و هنگام نیاز",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "ComposioHQ/awesome-claude-skills",
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+   "desc": "کاتالوگ اسکیل؛ فقط مرجع جستجو",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "VoltAgent/awesome-agent-skills",
+   "url": "https://github.com/VoltAgent/awesome-agent-skills",
+   "desc": "کاتالوگ اسکیل ایجنت؛ فقط مرجع جستجو",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "sansan0/TrendRadar",
+   "url": "https://github.com/sansan0/TrendRadar",
+   "desc": "رصد روندها؛ هنگام نیاز به پایش موضوعی",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "desc": "انسانی‌تر کردن متن؛ هنگام ویرایش متن انگلیسی",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "relai-ai/agent-eval-loop",
+   "url": "https://github.com/relai-ai/agent-eval-loop",
+   "desc": "ارزیابی اثر اسکیل‌های کدنویسی روی باگ‌های واقعی؛ هنگام سنجش کیفیت اسکیل‌ها",
+   "source": "پست FeiziSoheil در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "janestreet/agent_skills",
+   "url": "https://github.com/janestreet/agent_skills",
+   "desc": "مربی سقراطی Jane Street؛ برای کار فعلی کاربر اولویت ندارد",
+   "source": "پست RoundtableSpace در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "obsidianmd/obsidian-skills",
+   "url": "https://github.com/obsidianmd/obsidian-skills",
+   "desc": "اسکیل‌های رسمی Obsidian؛ هنگام کار با یادداشت‌های Obsidian",
+   "source": "پست thegreatest_sv در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "eho/agent-skills",
+   "url": "https://github.com/eho/agent-skills",
+   "desc": "مجموعه‌ی اسکیل ایجنت؛ فقط تک‌تک و هنگام نیاز",
+   "source": "پست thegreatest_sv در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "NVlabs/Skill2Env",
+   "url": "https://github.com/NVlabs/Skill2Env",
+   "desc": "پژوهش NVIDIA برای تبدیل اسکیل به محیط آموزش RL؛ مرجع پژوهشی، نه نصب",
+   "source": "پست akshay_pachaar در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "agentskills/agentskills",
+   "url": "https://github.com/agentskills/agentskills",
+   "desc": "مشخصات فرمت باز Agent Skills و SKILL.md؛ مرجع فرمت",
+   "source": "پست chenzeling4 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "desc": "اسکیل‌های طراحی Meng To برای لندینگ، بازی و صحنه‌های سه‌بعدی؛ هنگام طراحی سایت و Space بررسی شود",
+   "source": "پست ll685998568638 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "desc": "ضد هم‌شکل‌شدن طراحی AI؛ هم‌پوشانی با frontend_design بررسی شود",
+   "source": "پست bruc3van در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "oil-oil/oil-ui",
+   "url": "https://github.com/oil-oil/oil-ui",
+   "desc": "اسکیل طراحی UI؛ هنگام طراحی سایت بررسی شود",
+   "source": "پست bruc3van در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "QingYunA/answer-me-with-html",
+   "url": "https://github.com/QingYunA/answer-me-with-html",
+   "desc": "پاسخ HTML تعاملی؛ هم‌پوشانی با Space و ویجت داخلی بررسی شود",
+   "source": "پست bruc3van در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "desc": "کاهش مصرف توکن با پاسخ فشرده؛ اثرش بر کیفیت پاسخ فارسی بررسی شود",
+   "source": "پست bruc3van در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "youdotcom-oss/agent-skills",
+   "url": "https://github.com/youdotcom-oss/agent-skills",
+   "desc": "اسکیل‌های رسمی You.com برای جستجو و استخراج؛ نیاز احتمالی به حساب و کلید بررسی شود",
+   "source": "پست cheery9998 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "ducdg88/ducpt-skills",
+   "url": "https://github.com/ducdg88/ducpt-skills",
+   "desc": "مجموعه‌ی اسکیل محتوا و بازاریابی؛ هنگام نیاز مشخص",
+   "source": "پست cheery9998 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "nymelly/content-strategist-ominichannel-writer",
+   "url": "https://github.com/nymelly/content-strategist-ominichannel-writer",
+   "desc": "استراتژی محتوا و بازنویسی چندکاناله؛ هنگام پروژه‌ی محتوایی",
+   "source": "پست cheery9998 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "adarsh0044321/core-agent-skills",
+   "url": "https://github.com/adarsh0044321/core-agent-skills",
+   "desc": "بسته‌ی ۳۲ اسکیل پرسش‌گری پیش از کدنویسی؛ هم‌پوشانی با اسکیل‌های موجود بررسی شود",
+   "source": "پست onchainnotes_ در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "typesafe-ai/skills",
+   "url": "https://github.com/typesafe-ai/skills",
+   "desc": "اسکیل‌های رسمی TypeSafe برای طراحی سیستم تصمیم؛ هنگام نیاز مشخص",
+   "source": "پست shao__meng در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "desc": "اسکیل‌های علمی؛ برای کار فعلی اولویت ندارد",
+   "source": "پست achxvi در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "desc": "اسکیل‌های رسمی OpenAI؛ کاتالوگ، فقط تک‌تک و هنگام نیاز",
+   "source": "پست achxvi در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "huggingface/skills",
+   "url": "https://github.com/huggingface/skills",
+   "desc": "اسکیل‌های رسمی Hugging Face؛ هنگام کار ML بررسی شود",
+   "source": "پست achxvi در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "win4r/MuseAI-Skills",
+   "url": "https://github.com/win4r/MuseAI-Skills",
+   "desc": "مجموعه‌ی ۶۸ اسکیل Muse از جمله skill-creator؛ فقط تک‌تک و هنگام نیاز",
+   "source": "پست hodu382759 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "sonlovinbot-team/Muse-animated-short-film",
+   "url": "https://github.com/sonlovinbot-team/Muse-animated-short-film",
+   "desc": "تولید فیلم کوتاه انیمیشنی با Muse؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست Linfengveo در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "CryptoYuyyy02/stickman-video-director",
+   "url": "https://github.com/CryptoYuyyy02/stickman-video-director",
+   "desc": "کارگردانی ویدیوی استیک‌من؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست Linfengveo در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "imagineVid/Awesome-muse-video-prompts-and-skills",
+   "url": "https://github.com/imagineVid/Awesome-muse-video-prompts-and-skills",
+   "desc": "کاتالوگ پرامپت و اسکیل ویدیوی Muse؛ فقط مرجع",
+   "source": "پست Linfengveo در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "lottiefiles/motion-design-skill",
+   "url": "https://github.com/lottiefiles/motion-design-skill",
+   "desc": "اسکیل رسمی موشن‌دیزاین Lottie؛ هنگام کار انیمیشن وب",
+   "source": "پست Linfengveo در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "annnguyentt/anatomy-reveal-skill",
+   "url": "https://github.com/annnguyentt/anatomy-reveal-skill",
+   "desc": "اسکیل نمایش آناتومی؛ برای کار فعلی اولویت ندارد",
+   "source": "پست Linfengveo در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "ScrapeCreators/social-media-research-skills",
+   "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+   "desc": "تحقیق شبکه‌های اجتماعی؛ نیاز احتمالی به حساب و پرداخت بررسی شود",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "kgmkm/muse-grok-x-search",
+   "url": "https://github.com/kgmkm/muse-grok-x-search",
+   "desc": "جستجوی X با Grok برای Muse؛ هم‌پوشانی با muse_xkit و نیاز به حساب بررسی شود",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "alchaincyf/nuwa-skill",
+   "url": "https://github.com/alchaincyf/nuwa-skill",
+   "desc": "اسکیل چینی؛ هنگام نیاز مشخص و پس از خواندن کامل",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "تحقیق موضوع در ۳۰ روز اخیر؛ هنگام تحقیق روندی بررسی شود",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Jesseovo/last30days-skill-cn",
+   "url": "https://github.com/Jesseovo/last30days-skill-cn",
+   "desc": "نسخه‌ی چینی last30days؛ فقط اگر نسخه‌ی اصلی نصب شد مقایسه شود",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "jakubkrehel/skills",
+   "url": "https://github.com/jakubkrehel/skills",
+   "desc": "مجموعه‌ی اسکیل توسعه و طراحی؛ هنگام نیاز مشخص",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Israelmusondaayliffe/muse-skills",
+   "url": "https://github.com/Israelmusondaayliffe/muse-skills",
+   "desc": "مجموعه‌ی اسکیل Muse؛ فقط تک‌تک و هنگام نیاز",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Anil-matcha/awesome-muse-connectors",
+   "url": "https://github.com/Anil-matcha/awesome-muse-connectors",
+   "desc": "کاتالوگ کانکتورهای Muse؛ فقط مرجع جستجو",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Atlas-Agents-Hub/muse-hub",
+   "url": "https://github.com/Atlas-Agents-Hub/muse-hub",
+   "desc": "هاب اسکیل Muse؛ فقط مرجع جستجو",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "ezcat207/awesome-meta-muse",
+   "url": "https://github.com/ezcat207/awesome-meta-muse",
+   "desc": "کاتالوگ منابع Muse؛ فقط مرجع جستجو",
+   "source": "پست lwssfxhj در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "oaze-aigc/wechat-official-account-ops-skill",
+   "url": "https://github.com/oaze-aigc/wechat-official-account-ops-skill",
+   "desc": "عملیات حساب رسمی WeChat؛ نیاز به حساب و اسکن مدیر، برای کاربر کاربرد ندارد",
+   "source": "پست yonex_liu در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "zhenbai123/muse-skill-manager",
+   "url": "https://github.com/zhenbai123/muse-skill-manager",
+   "desc": "منوی جستجوی اسکیل‌های نصب‌شده؛ هم‌پوشانی با muse.skill_search بررسی شود",
+   "source": "پست qf0910qf در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Frio99/muse-ugc-skills",
+   "url": "https://github.com/Frio99/muse-ugc-skills",
+   "desc": "اسکیل‌های ویدیوی UGC؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "MuseAiBot/MuseAi-Skill-video-editing",
+   "url": "https://github.com/MuseAiBot/MuseAi-Skill-video-editing",
+   "desc": "تدوین ویدیو با Muse؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "bungrahman/muse-video-skills",
+   "url": "https://github.com/bungrahman/muse-video-skills",
+   "desc": "اسکیل‌های ویدیوی Muse؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Pluviobyte/saas-growth-agents",
+   "url": "https://github.com/Pluviobyte/saas-growth-agents",
+   "desc": "ایجنت‌های رشد SaaS؛ برای کار فعلی اولویت ندارد",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "WenyuChiou/academic-writing-skills",
+   "url": "https://github.com/WenyuChiou/academic-writing-skills",
+   "desc": "نگارش دانشگاهی؛ برای کار فعلی اولویت ندارد",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "doloopz94/doloopz-muse-skills",
+   "url": "https://github.com/doloopz94/doloopz-muse-skills",
+   "desc": "مجموعه‌ی اسکیل Muse؛ فقط تک‌تک و هنگام نیاز",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Chisiki1/muse-agent-operations-kit",
+   "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+   "desc": "کیت عملیات ایجنت Muse؛ هم‌پوشانی با muse_active_learning بررسی شود",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "erick-hj010/muse-self-guide",
+   "url": "https://github.com/erick-hj010/muse-self-guide",
+   "desc": "راهنمای خودشناسی Muse؛ هنگام نیاز مشخص",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "x-half/voice-clone-tts",
+   "url": "https://github.com/x-half/voice-clone-tts",
+   "desc": "کلون صدا و TTS برای روایت ویدیو بدون کلید API؛ اسکریپت و مدلش پیش از هر نصب کامل بررسی شود",
+   "source": "پست xuxiaoxiao666 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "tradermonty/claude-trading-skills",
+   "url": "https://github.com/tradermonty/claude-trading-skills",
+   "desc": "اسکیل‌های معامله‌گری؛ برای کار فعلی اولویت ندارد و نصب خودکار نمی‌شود",
+   "source": "پست Mrzxy91 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "obra/muse-skills",
+   "url": "https://github.com/obra/muse-skills",
+   "desc": "پشتیبان روزانه‌ی کاتالوگ اسکیل‌های داخلی Muse؛ مرجع تشخیص تکراری بودن پیش از نصب",
+   "source": "پست XINDR365 در X",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "warpdotdev/common-skills",
+   "url": "https://github.com/warpdotdev/common-skills",
+   "desc": "اسکیل pr-walkthrough برای مرور تعاملی PR؛ هنگام نیاز به بازبینی PR بررسی شود، نصب‌کننده‌ی npx آن اجرا نمی‌شود",
+   "source": "پست zachlloydtweets در X",
+   "date": "2026-12-28",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "lonely-dance-lab/muse-real-person-skill",
+   "url": "https://github.com/lonely-dance-lab/muse-real-person-skill",
+   "desc": "دستور ویدیوی واقع‌نمای آدم‌ها با حس فیلم‌برداری موبایل و ۹۰ پرامپت آماده؛ هنگام پروژه‌ی ویدیویی و پس از بررسی هم‌پوشانی با muse_video_prompt",
+   "source": "پست DadWhoBuilds در X",
+   "date": "2026-12-28",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "jacobwell/muse-skills",
+   "url": "https://github.com/jacobwell/muse-skills",
+   "desc": "فهرست ۷۲ اسکیل داخلی Muse؛ مرجع تشخیص توان داخلی و تکراری بودن، نه نصب یکجا",
+   "source": "پست jackxiongtzos در X",
+   "date": "2026-12-28",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "jdtimothy/muse-charm-apps-demo",
+   "url": "https://github.com/jdtimothy/muse-charm-apps-demo",
+   "desc": "راهنما و اسکیل ساخت اپ و Space برای Muse Charm با حسگر و هپتیک؛ هنگام پروژه‌ی Charm و Space بررسی شود",
+   "source": "پست _JoshuaTimothy در X",
+   "date": "2026-12-28",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "desc": "پلاگین‌ها و اسکیل‌های رسمی منتخب OpenAI برای Codex؛ کاتالوگ، فقط تک‌تک و هنگام نیاز و پس از بررسی نیاز به حساب",
+   "source": "پست LycorisX666 در X",
+   "date": "2026-12-28",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "RunSpaceSoftware/muse-telegram-relay",
+   "url": "https://github.com/RunSpaceSoftware/muse-telegram-relay",
+   "desc": "رله‌ی ربات تلگرام به‌عنوان کانال دوطرفه‌ی Muse با شنونده‌ی systemd و هوک بیدارباش، MIT؛ نصب خودکار ممنوع: توکن ربات، سرویس دائمی و کانال بیرونی به ایجنت شخصی می‌خواهد و تأیید تلگرامی را برای تأییدهای خود ایجنت معتبر می‌شمارد؛ فقط با تصمیم صریح کاربر و پس از خواندن کامل همه‌ی اسکریپت‌ها",
+   "source": "پست DadWhoBuilds در X",
+   "date": "2026-12-29",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "Jeh3no/Godot-simple-FPS-weapon-system",
+   "url": "https://github.com/Jeh3no/Godot-simple-FPS-weapon-system",
+   "desc": "سیستم سلاح FPS برای Godot؛ فقط هنگام پروژه‌ی بازی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "limbonaut/limboai",
+   "url": "https://github.com/limbonaut/limboai",
+   "desc": "هوش دشمن و behavior tree برای Godot؛ فقط هنگام پروژه‌ی بازی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "TokisanGames/Terrain3D",
+   "url": "https://github.com/TokisanGames/Terrain3D",
+   "desc": "زمین و نقشه‌ی سه‌بعدی Godot؛ فقط هنگام پروژه‌ی بازی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "TokisanGames/Sky3D",
+   "url": "https://github.com/TokisanGames/Sky3D",
+   "desc": "آسمان سه‌بعدی Godot؛ فقط هنگام پروژه‌ی بازی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "francosae/maneki-vfx",
+   "url": "https://github.com/francosae/maneki-vfx",
+   "desc": "افکت انفجار و VFX برای Godot؛ فقط هنگام پروژه‌ی بازی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "chr15m/jsfxr",
+   "url": "https://github.com/chr15m/jsfxr",
+   "desc": "ساخت افکت صوتی با کد؛ برای ویدیو و بازی هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "bitwes/Gut",
+   "url": "https://github.com/bitwes/Gut",
+   "desc": "چارچوب تست GUT برای Godot؛ فقط هنگام پروژه‌ی Godot",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "open-saas-directory/awesome-native-macosx-apps",
+   "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+   "desc": "فهرست اپ‌های نیتیو macOS؛ لینک نامرتبط در پست پرامپت ویدیو بود و اولویت ندارد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "zhenbai123/GPT-code-video-skills",
+   "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "desc": "مجموعه‌ی بزرگ اسکیل ویدیویی با ادعای ۶۶۲ اسکیل؛ فقط تک‌تک و هنگام پروژه‌ی ویدیویی، نه نصب یکجا",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "Jasper1277/muse-video-replica",
+   "url": "https://github.com/Jasper1277/muse-video-replica",
+   "desc": "بازسازی ویدیوی مرجع؛ ریسک کپی‌رایت و شباهت؛ هنگام پروژه‌ی ویدیویی و پس از بررسی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "jiajinchen211320-alt/muse-hot-dance-director",
+   "url": "https://github.com/jiajinchen211320-alt/muse-hot-dance-director",
+   "desc": "پرامپت کلیپ رقص ترند؛ اولویت پایین",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "museaigen/awesome-muse-prompts",
+   "url": "https://github.com/museaigen/awesome-muse-prompts",
+   "desc": "کاتالوگ پرامپت آماده‌ی Muse؛ فقط مرجع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "tianlaiyinge/cinematic-video-master",
+   "url": "https://github.com/tianlaiyinge/cinematic-video-master",
+   "desc": "ساخت ویدیوی سینمایی؛ هم‌پوشانی با muse_video_prompt بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "desc": "سبک‌های ویدیوی توضیحی؛ برای محتوای فارسی هنگام پروژه‌ی ویدیویی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "atharvamhaske/viral-hook-launch",
+   "url": "https://github.com/atharvamhaske/viral-hook-launch",
+   "desc": "ویدیوی معرفی کوتاه از لینک؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "ethanplusai/designtaste",
+   "url": "https://github.com/ethanplusai/designtaste",
+   "desc": "الهام و اسکیل طراحی فرانت‌اند؛ هم‌پوشانی با frontend_design بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "desc": "بازسازی صحنه‌ی فیلم‌برداری‌شده با موبایل به سه‌بعدی در Blender؛ هنگام کار سه‌بعدی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "Leonxlnx/earshot",
+   "url": "https://github.com/Leonxlnx/earshot",
+   "desc": "سنتز افکت صوتی با کد؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "کلیپ موشن تبلیغاتی محصول؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "motion-canvas/motion-canvas",
+   "url": "https://github.com/motion-canvas/motion-canvas",
+   "desc": "گرافیک و ارائه‌ی متحرک با TypeScript؛ برای ویدیو و محتوای فارسی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "mattdesl/gifenc",
+   "url": "https://github.com/mattdesl/gifenc",
+   "desc": "ساخت GIF متحرک با کد؛ هنگام نیاز محتوایی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "motiondivision/motion",
+   "url": "https://github.com/motiondivision/motion",
+   "desc": "کتابخانه‌ی انیمیشن و ترنزیشن وب؛ برای رادار جهان و سایت کانفیگ هنگام نیاز، با توجه به حجم باندل",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "CreateJS/TweenJS",
+   "url": "https://github.com/CreateJS/TweenJS",
+   "desc": "انیمیشن ویژگی‌های آبجکت در وب؛ مرجع کتابخانه‌ای",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "pmndrs/react-spring",
+   "url": "https://github.com/pmndrs/react-spring",
+   "desc": "انیمیشن فیزیک‌محور React؛ برای رادار جهان هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "theatre-js/theatre",
+   "url": "https://github.com/theatre-js/theatre",
+   "desc": "ویرایشگر تایم‌لاین بصری برای HTML و SVG و سه‌بعدی؛ هنگام کار موشن",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "jonobr1/two.js",
+   "url": "https://github.com/jonobr1/two.js",
+   "desc": "گرافیک دوبعدی با SVG و Canvas و WebGL؛ برای نمودار و نقشه‌ی تعاملی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "airbnb/lottie-web",
+   "url": "https://github.com/airbnb/lottie-web",
+   "desc": "رندر انیمیشن وکتوری Lottie در مرورگر؛ هم‌پوشانی با lottiefiles/motion-design-skill بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "franciscop/ola",
+   "url": "https://github.com/franciscop/ola",
+   "desc": "ترنزیشن نرم بین مقادیر در حال تغییر؛ مرجع کتابخانه‌ای",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "unconed/mathbox",
+   "url": "https://github.com/unconed/mathbox",
+   "desc": "نمودار ریاضی متحرک و WebGL تعاملی؛ اولویت پایین",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "konvajs/konva",
+   "url": "https://github.com/konvajs/konva",
+   "desc": "گرافیک دوبعدی تعاملی روی Canvas؛ برای نقشه و نمودار تعاملی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "mrdoob/three.js",
+   "url": "https://github.com/mrdoob/three.js",
+   "desc": "موتور سه‌بعدی وب؛ همین حالا در اتاق سه‌بعدی استفاده می‌شود و اسکیل threejs_for_the_web نصب است؛ مرجع، نه نصب تازه",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "jeremyckahn/shifty",
+   "url": "https://github.com/jeremyckahn/shifty",
+   "desc": "موتور تویین سبک جاوااسکریپت؛ مرجع کتابخانه‌ای",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "lume/lume",
+   "url": "https://github.com/lume/lume",
+   "desc": "تجربه‌ی سه‌بعدی و صحنه‌ی متحرک وب؛ هنگام کار Space",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "juliangarnier/anime",
+   "url": "https://github.com/juliangarnier/anime",
+   "desc": "انیمیشن HTML و CSS و SVG و JS؛ برای موشن سایت‌ها هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "desc": "اسکیل‌های رسمی Google Labs برای UI و DESIGN.md و کامپوننت React؛ سازگاری با Muse هنگام نیاز بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "کاتالوگ بیش از ۳۹۰۰ اسکیل؛ فقط مرجع جستجو، نصب یکجا ممنوع و وتینگ انبوه ممکن نیست",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "candidate"
+  },
+  {
+   "name": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "desc": "ابزار طراحی AI برای پروتوتایپ و سایت و اسلاید و موشن؛ هنگام طراحی بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "superdesigndev/superdesign",
+   "url": "https://github.com/superdesigndev/superdesign",
+   "desc": "ایجنت طراحی محصول متن‌باز با چند طرح هم‌زمان؛ هنگام طراحی بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "desc": "کامپوننت‌های تعاملی React؛ برای رادار جهان گزینشی و سبک",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "magicuidesign/magicui",
+   "url": "https://github.com/magicuidesign/magicui",
+   "desc": "افکت‌های انیمیشنی کپی‌پیستی برای لندینگ؛ گزینشی و با توجه به حجم باندل",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "nateherkai/scroll-craft",
+   "url": "https://github.com/nateherkai/scroll-craft",
+   "desc": "اسکیل سایت اسکرول‌محور؛ هم‌پوشانی با frontend_design بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "MengTo/threeui",
+   "url": "https://github.com/MengTo/threeui",
+   "desc": "کامپوننت‌های Three.js و WebGL با پیش‌نمایش؛ برای اتاق سه‌بعدی و Space",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "guillermolg00/morphicons",
+   "url": "https://github.com/guillermolg00/morphicons",
+   "desc": "مورف نرم بین آیکون‌های SVG با فیزیک فنر؛ مطابق قانون آیکون SVG کاربر",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "megh-bari/pattern-craft",
+   "url": "https://github.com/megh-bari/pattern-craft",
+   "desc": "پترن و گرادیان CSS برای Tailwind؛ مرجع طراحی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "kepano/flexoki",
+   "url": "https://github.com/kepano/flexoki",
+   "desc": "پالت رنگ کم‌خستگی چشم؛ مرجع طراحی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "rektdeckard/departure-mono",
+   "url": "https://github.com/rektdeckard/departure-mono",
+   "desc": "فونت مونو پیکسلی رایگان؛ مجوز و پشتیبانی فارسی قبل از استفاده بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "bernaferrari/FigmaToCode",
+   "url": "https://github.com/bernaferrari/FigmaToCode",
+   "desc": "تبدیل لایه‌ی Figma به کد؛ نیاز احتمالی به حساب Figma بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "na-bey/gait-motion",
+   "url": "https://github.com/na-bey/gait-motion",
+   "desc": "تولید خودکار راه‌رفتن و دویدن برای Blender؛ برای شخصیت اتاق سه‌بعدی هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "gokayfem/conceptual-smooth-rigging",
+   "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+   "desc": "اسکیل ریگینگ اسکلت شخصیت برای ایجنت؛ برای شخصیت سه‌بعدی هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "flohoeller/affectui",
+   "url": "https://github.com/flohoeller/affectui",
+   "desc": "کامپوننت‌های آماده‌ی UI؛ هنگام طراحی رادار جهان بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "prathameshagrawal/design-anti-slop",
+   "url": "https://github.com/prathameshagrawal/design-anti-slop",
+   "desc": "بهبود ساختار و طراحی رابط ضد قالبی؛ هم‌پوشانی با frontend_design بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "desc": "بازبینی طراحی و کشف عیب‌های رابط؛ اولویت بررسی برای ممیزی طراحی سایت‌ها",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "LeoStehlik/no-slop-ui",
+   "url": "https://github.com/LeoStehlik/no-slop-ui",
+   "desc": "بهبود طراحی داشبورد ضد قالبی؛ برای داشبورد سایت کانفیگ و رادار جهان",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "agshinrajabov/no-slop-design",
+   "url": "https://github.com/agshinrajabov/no-slop-design",
+   "desc": "شروع طراحی با مودبورد؛ هم‌پوشانی با frontend_design بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "Nutlope/hallmark",
+   "url": "https://github.com/Nutlope/hallmark",
+   "desc": "طراحی صفحات برند؛ هنگام طراحی بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "desc": "بهبود موشن و انیمیشن رابط؛ هنگام کار موشن سایت‌ها",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "EL4CTEO/blender-skills",
+   "url": "https://github.com/EL4CTEO/blender-skills",
+   "desc": "مجموعه اسکیل Blender برای اسکلت و مو و لباس و نور؛ اسکریپت‌ها قبل از نصب کامل خوانده شوند",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "makehumancommunity/mpfb2",
+   "url": "https://github.com/makehumancommunity/mpfb2",
+   "desc": "انسان آماده در Blender؛ برای شخصیت سه‌بعدی هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "desc": "ساخت صورت و مو و لباس در مرورگر بدون Blender؛ هنگام کار شخصیت",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "vibegameengine/mesh-2-hair",
+   "url": "https://github.com/vibegameengine/mesh-2-hair",
+   "desc": "تبدیل توده‌ی مو به رشته‌های قابل شانه؛ هنگام کار شخصیت سه‌بعدی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "maria-korosteleva/GarmentCode",
+   "url": "https://github.com/maria-korosteleva/GarmentCode",
+   "desc": "الگوی خیاطی با کد بر اساس اندازه‌ی کاراکتر؛ اولویت پایین",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "Arminando/GameRig",
+   "url": "https://github.com/Arminando/GameRig",
+   "desc": "اسکلت آماده‌ی موتور بازی؛ هنگام کار شخصیت",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "kevintngo/handcraft",
+   "url": "https://github.com/kevintngo/handcraft",
+   "desc": "۶۴ انیمیشن حرکت دست برای شخصیت سه‌بعدی؛ قبلاً در SAVED-LINKS هم ذخیره شده بود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "CloudAI-X/threejs-skills",
+   "url": "https://github.com/CloudAI-X/threejs-skills",
+   "desc": "اسکیل‌های AI برای Three.js؛ هم‌پوشانی با threejs_for_the_web نصب‌شده بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "pmndrs/react-three-fiber",
+   "url": "https://github.com/pmndrs/react-three-fiber",
+   "desc": "React برای صحنه‌ی سه‌بعدی وب؛ اگر اتاق سه‌بعدی به React منتقل شد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "pmndrs/drei",
+   "url": "https://github.com/pmndrs/drei",
+   "desc": "کمک‌ابزارهای react-three-fiber؛ همراه همان پروژه",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "paper-design/shaders",
+   "url": "https://github.com/paper-design/shaders",
+   "desc": "شیدرهای آماده برای وب؛ برای اتاق سه‌بعدی و پس‌زمینه‌ی سایت",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "pmndrs/postprocessing",
+   "url": "https://github.com/pmndrs/postprocessing",
+   "desc": "پس‌پردازش و گلو برای صحنه‌ی سه‌بعدی؛ با احتیاط در عملکرد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "sparkjsdev/spark",
+   "url": "https://github.com/sparkjsdev/spark",
+   "desc": "اسکن و رندر سه‌بعدی در وب؛ هنگام نیاز Space",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "google/model-viewer",
+   "url": "https://github.com/google/model-viewer",
+   "desc": "نمایشگر مدل سه‌بعدی گوگل در وب؛ برای نمایش مدل در سایت",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "dgreenheck/webgpu-claude-skill",
+   "url": "https://github.com/dgreenheck/webgpu-claude-skill",
+   "desc": "اسکیل WebGPU برای ایجنت؛ اسکریپت‌ها قبل از نصب خوانده شوند",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "shadcn-ui/ui",
+   "url": "https://github.com/shadcn-ui/ui",
+   "desc": "کتابخانه‌ی کامپوننت UI؛ برای رادار جهان هنگام نیاز، نه نصب هم‌زمان همه‌ی فهرست",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "lucide-icons/lucide",
+   "url": "https://github.com/lucide-icons/lucide",
+   "desc": "آیکون‌های متن‌باز SVG؛ مطابق قانون آیکون SVG کاربر، برای هر دو سایت",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "apache/echarts",
+   "url": "https://github.com/apache/echarts",
+   "desc": "نمودار و دیتاویز؛ برای داشبورد سایت کانفیگ و رادار جهان",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "excalidraw/excalidraw",
+   "url": "https://github.com/excalidraw/excalidraw",
+   "desc": "دیاگرام دست‌کش؛ برای دیاگرام معماری کالکتور",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "penpot/penpot",
+   "url": "https://github.com/penpot/penpot",
+   "desc": "ابزار طراحی متن‌باز؛ سلف‌هاست آن نگهداری دارد و اولویت پایین",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "codecrafters-io/build-your-own-x",
+   "url": "https://github.com/codecrafters-io/build-your-own-x",
+   "desc": "آموزش ساخت Git و Docker و دیتابیس از صفر؛ مرجع یادگیری، کد نمونه بدون خواندن اجرا نمی‌شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "public-apis/public-apis",
+   "url": "https://github.com/public-apis/public-apis",
+   "desc": "فهرست APIهای رایگان؛ ایده‌ی منبع داده برای رادار جهان، بعضی APIها کلید و پرداخت می‌خواهند",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "تحقیق و خواندن وب/X",
+   "status": "candidate"
+  },
+  {
+   "name": "practical-tutorials/project-based-learning",
+   "url": "https://github.com/practical-tutorials/project-based-learning",
+   "desc": "آموزش پروژه‌محور؛ مرجع یادگیری عمومی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "desc": "اپ‌های ایجنت و RAG؛ اجرای آن‌ها کلید API می‌خواهد و فقط الگو گرفته می‌شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "Donchitos/Claude-Code-Game-Studios",
+   "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+   "desc": "چارچوب استودیوی بازی با ایجنت؛ فقط هنگام پروژه‌ی بازی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "undreamai/LLMUnity",
+   "url": "https://github.com/undreamai/LLMUnity",
+   "desc": "NPC سخنگو در Unity؛ خارج از پروژه‌های فعلی و اولویت پایین",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "hexgrad/kokoro",
+   "url": "https://github.com/hexgrad/kokoro",
+   "desc": "TTS متن‌باز Kokoro؛ پشتیبانی فارسی و اندازه‌ی مدل قبل از هر استفاده بررسی شود، دانلود مدل خودکار انجام نمی‌شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "MirrorNetworking/Mirror",
+   "url": "https://github.com/MirrorNetworking/Mirror",
+   "desc": "مالتی‌پلیر Unity؛ خارج از پروژه‌های فعلی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "desc": "ساخت تریلر و ویدیوی معرفی با فریم‌های HTML؛ برای ویدیوی معرفی سایت‌ها هنگام نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "PixarAnimationStudios/OpenUSD",
+   "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+   "desc": "فرمت فایل صحنه‌ی سه‌بعدی USD؛ مرجع هنگام کار سه‌بعدی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "domlysz/BlenderGIS",
+   "url": "https://github.com/domlysz/BlenderGIS",
+   "desc": "وارد کردن داده‌ی GIS به Blender؛ اولویت پایین",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "EatTheFuture/camera_shakify",
+   "url": "https://github.com/EatTheFuture/camera_shakify",
+   "desc": "لرزش دوربین برای Blender؛ هنگام پروژه‌ی ویدیویی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "gregzaal/Gaffer",
+   "url": "https://github.com/gregzaal/Gaffer",
+   "desc": "نورپردازی Blender؛ هنگام کار سه‌بعدی",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "freemocap/freemocap",
+   "url": "https://github.com/freemocap/freemocap",
+   "desc": "موکپ متن‌باز؛ داده‌ی بدن و حریم خصوصی هنگام استفاده بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "اسکیل موشن uxdamini (@lucass0x)",
+   "url": "https://uxdamini-skills.pages.dev",
+   "desc": "اسکیل موشن‌دیزاین UI روی Cloudflare Pages بدون ریپوی گیت‌هاب؛ سورس و فایل‌ها قبل از هر نصب کامل خوانده شوند",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "dxstudio prompts",
+   "url": "https://dxstudio.dev/prompts/?lang=zh",
+   "desc": "کتابخانه‌ی پرامپت ویدیوهای وایرال؛ بازسازی ویدیوی آدم واقعی ریسک کپی‌رایت و شباهت دارد و اولویت پایین است",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "Motion Lab (patch.gg)",
+   "url": "https://patch.gg/blendi/motion-lab",
+   "desc": "دموی مقایسه‌ی ویدیوی AI با انیمیشن اسکلتی و خروجی Blender و Three.js؛ سایت ثالث ناشناس، فقط مرجع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "inspora.design",
+   "url": "https://inspora.design",
+   "desc": "الهام منوی گلس‌مورفیک؛ فقط مرجع بصری و با احتیاط در کنتراست و دسترس‌پذیری",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "مرجع‌های طراحی blurrhaus (orbui و awesmos و shapeof.ai و fontshare و tweakcn و realtimecolors و phosphoricons و unicorn.studio و ditther و zcut)",
+   "url": "https://phosphoricons.com",
+   "desc": "ده سایت مرجع طراحی؛ phosphoricons برای آیکون SVG و realtimecolors و tweakcn و shapeof.ai و unicorn.studio برای هر دو سایت؛ مجوز فونت و آیکون و قالب و پلن پولی قبل از استفاده بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "مرجع‌های طراحی Ethanm876 (recordmee و lounchpad و cta.gallery و landingfolio و reactbits و affectui)",
+   "url": "https://reactbits.dev",
+   "desc": "مرجع بصری ضد قالبی‌شدن سایت؛ بخشی از پرامپت‌های اسکرول پولی است و پرداخت و ورود بدون بررسی جداگانه انجام نمی‌شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "مرجع‌های طراحی edosan_ai (godly.website و neaticons و shotreel و motionin.design و modulify و wedoflow و landdding و wonderlist و theinternetdesigns و cta.gallery)",
+   "url": "https://godly.website",
+   "desc": "یازده مرجع طراحی لندینگ و آیکون و موشن؛ فقط مرجع بصری، مجوز آیکون و قالب و نیاز به ثبت‌نام و پرداخت نامشخص است",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "کتابخانه‌های UI neropursue (HorizonX و Affect و Arc UI و Boardui و Bencho و Grainient و transitions)",
+   "url": "https://transitions.dev",
+   "desc": "هفت سایت UI ضد قالبی بدون جزئیات فریم‌ورک و قیمت و مجوز؛ هرکدام قبل از استفاده جدا بررسی شود",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "ویدیوهای داشبورد Monetrix1",
+   "url": "https://x.com/Monetrix1/status/2137542937470742951",
+   "desc": "چهار ویدیوی داشبورد UI بدون نام ابزار و لینک؛ فقط الهام بصری داشبورد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "اصطلاح‌های گرافیک BeyondTheBoxCN",
+   "url": "https://x.com/BeyondTheBoxCN/status/2137420781609255211",
+   "desc": "دوازده اصطلاح گرافیک و سه‌تای کم‌هزینه‌ی contact shadows و atmospheric fog و ACES با bloom ملایم برای اتاق سه‌بعدی؛ ابزار و نصبی ندارد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "99apps-id/muse-relay-mcp",
+   "url": "https://github.com/99apps-id/muse-relay-mcp",
+   "desc": "Muse شخصی را از راه MCP و SSH یا Tailscale در معرض ایجنت‌های دیگر می‌گذارد؛ فقط با تصمیم صریح و جداگانه‌ی کاربر",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "rejected"
+  },
+  {
+   "name": "Aenvo/MuseLink",
+   "url": "https://github.com/Aenvo/MuseLink",
+   "desc": "دسترسی خواندن و نوشتن فایل‌های محلی؛ فقط با تصمیم صریح و جداگانه‌ی کاربر",
+   "source": "جستجوی X در 2026-12-27",
+   "date": "2026-12-27",
+   "category": "بدون دسته",
+   "status": "rejected"
+  },
+  {
+   "name": "tugcantopaloglu/godot-mcp",
+   "url": "https://github.com/tugcantopaloglu/godot-mcp",
+   "desc": "MCP کنترل Godot و اجرای محلی؛ نصب خودکار ممنوع، فقط با تصمیم صریح و بررسی کامل کد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "ahujasid/mcp-for-blender",
+   "url": "https://github.com/ahujasid/mcp-for-blender",
+   "desc": "MCP کنترل Blender و اجرای اسکریپت محلی؛ در ۵ پست تکرار شد؛ نصب خودکار ممنوع، فقط با تصمیم صریح و بررسی کامل کد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "googlecolab/google-colab-cli",
+   "url": "https://github.com/googlecolab/google-colab-cli",
+   "desc": "GPU رایگان Colab با ورود و OAuth گوگل؛ ریسک محدودیت حساب و ناسازگاری با شرایط Colab؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "rejected"
+  },
+  {
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "desc": "MCP رسمی Chrome برای کنترل مرورگر واقعی شامل نشست‌های واردشده؛ با مرورگر فعلی Muse هم‌پوشانی و ریسک نشست دارد؛ نصب خودکار ممنوع، فقط با تصمیم صریح",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "rejected"
+  },
+  {
+   "name": "crispens/fanqiecli",
+   "url": "https://github.com/crispens/fanqiecli",
+   "desc": "دانلود رمان Fanqie؛ ریسک کپی‌رایت و احتمال نیاز به حساب و کوکی؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "تحقیق و خواندن وب/X",
+   "status": "rejected"
+  },
+  {
+   "name": "PycKamil/skyfall",
+   "url": "https://github.com/PycKamil/skyfall",
+   "desc": "کنترل کامپیوتر محلی؛ سطح دسترسی بسیار بالا؛ نصب خودکار ممنوع، فقط با تصمیم صریح",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "rejected"
+  },
+  {
+   "name": "yetone/alma",
+   "url": "https://github.com/yetone/alma",
+   "desc": "کنترل موبایل با چند ایجنت؛ سطح دسترسی بسیار بالا؛ نصب خودکار ممنوع، فقط با تصمیم صریح",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "rejected"
+  },
+  {
+   "name": "scenario-labs/blender-plugin",
+   "url": "https://github.com/scenario-labs/blender-plugin",
+   "desc": "پلاگین Blender با حساب و کلید API و رابط MCP؛ نصب خودکار ممنوع، کلید هرگز در چت یا کد نمی‌آید",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "desc": "کلون صدا و استودیوی TTS محلی با سرویس MCP و دانلود مدل سنگین؛ بدون سازوکار رضایت صاحب صدا؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "jamiepine/voicebox",
+   "url": "https://github.com/jamiepine/voicebox",
+   "desc": "استودیوی صدای دسکتاپ با کلون صدا و MCP بومی و دانلود مدل؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "fishaudio/fish-speech",
+   "url": "https://github.com/fishaudio/fish-speech",
+   "desc": "کلون صدای چندزبانه با دانلود مدل سنگین؛ پشتیبانی فارسی نامشخص؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "resemble-ai/chatterbox",
+   "url": "https://github.com/resemble-ai/chatterbox",
+   "desc": "TTS و کلون صدا با دانلود مدل؛ پشتیبانی فارسی نامشخص؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "index-tts/index-tts",
+   "url": "https://github.com/index-tts/index-tts",
+   "desc": "کلون صدای صفرنمونه با دانلود مدل سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "FunAudioLLM/CosyVoice",
+   "url": "https://github.com/FunAudioLLM/CosyVoice",
+   "desc": "کلون صدای صفرنمونه‌ی علی‌بابا با دانلود مدل سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "عکس و ویدیو به سر سه‌بعدی با داده‌ی چهره و دانلود مدل؛ ریسک حریم خصوصی و بیومتریک؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "directed-games/charbaby",
+   "url": "https://github.com/directed-games/charbaby",
+   "desc": "عکس به کاراکتر کامل با مدل سنگین و داده‌ی چهره؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "nv-tlabs/kimodo",
+   "url": "https://github.com/nv-tlabs/kimodo",
+   "desc": "مدل NVIDIA تبدیل متن حرکت به انیمیشن با دانلود وزن مدل؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "CoplayDev/unity-mcp",
+   "url": "https://github.com/CoplayDev/unity-mcp",
+   "desc": "MCP کنترل ادیتور Unity و اجرای محلی؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "princeton-vl/infinigen",
+   "url": "https://github.com/princeton-vl/infinigen",
+   "desc": "تولید جهان سه‌بعدی سنگین با دانلود و منابع بالا؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "microsoft/TRELLIS.2",
+   "url": "https://github.com/microsoft/TRELLIS.2",
+   "desc": "عکس به سه‌بعدی مایکروسافت با دانلود وزن مدل و GPU سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "VAST-AI-Research/UniRig",
+   "url": "https://github.com/VAST-AI-Research/UniRig",
+   "desc": "ریگینگ خودکار با مدل سنگین و دانلود وزن؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "Tencent-Hunyuan/HY-Motion-1.0",
+   "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+   "desc": "مدل حرکت Tencent با دانلود وزن و GPU سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "ACE-Music/ACE-Step-1.5",
+   "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+   "desc": "مدل آهنگسازی با دانلود وزن و GPU سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "Tencent-Hunyuan/HunyuanVideo-Foley",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Foley",
+   "desc": "مدل افکت صدای ویدیو با دانلود وزن سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "ramenvr/autopilot",
+   "url": "https://github.com/ramenvr/autopilot",
+   "desc": "پلی‌تستر خودکار با اتوماسیون و کنترل ورودی؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "rejected"
+  },
+  {
+   "name": "microsoft/MoGe",
+   "url": "https://github.com/microsoft/MoGe",
+   "desc": "مدل هندسه و زاویه‌ی دوربین با دانلود وزن؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "facebookresearch/sam-3d-objects",
+   "url": "https://github.com/facebookresearch/sam-3d-objects",
+   "desc": "مدل پژوهشی ساخت اشیای سه‌بعدی با دانلود وزن و محدودیت مجوز احتمالی؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "سه‌بعدی و Space",
+   "status": "rejected"
+  },
+  {
+   "name": "hkchengrex/MMAudio",
+   "url": "https://github.com/hkchengrex/MMAudio",
+   "desc": "مدل صدای ویدیو با دانلود وزن سنگین؛ نصب خودکار ممنوع",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "anhao/ai-pose-gallery-zh",
+   "url": "https://github.com/anhao/ai-pose-gallery-zh",
+   "desc": "گالری پوز و لباس با MCP ریموت ناشناس بدون حساب و کلید؛ اتصال سرور ریموت شخص ثالث به ایجنت ممنوع است و حقوق تصاویر نامشخص است؛ فقط مرور دستی گالری در صورت نیاز",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "OpenBMB/VoxCPM",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "desc": "TTS و کلون صدا با دانلود وزن مدل؛ پشتیبانی فارسی و مجوز و سازوکار رضایت صاحب صدا نامشخص؛ نصب خودکار ممنوع، فقط بررسی مشخصات ریپو",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "ویدیو و محتوا",
+   "status": "rejected"
+  },
+  {
+   "name": "فایل‌های دیزاین برند tivollem",
+   "url": "http://tivollem.com/res/eacune9?src=xc&p=px4321",
+   "desc": "لینک واسط و ردیابی‌دار به‌جای ریپوی اصلی و ریسک تقلید برند؛ از این لینک چیزی دانلود نمی‌شود و فقط ایده‌ی فایل دیزاین‌سیستم نگه داشته شد",
+   "source": "پست‌های X ارسالی کاربر 2026-12-29",
+   "date": "2026-12-29",
+   "category": "طراحی و سایت",
+   "status": "rejected"
+  }
+ ]
+}

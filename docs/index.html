@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدیریت اسکیل‌ها — کتابخانه‌ی اسکیل Muse</title>
+<meta name="description" content="فهرست زنده‌ی اسکیل‌های نصب‌شده، ذخیره‌شده، نامزد و ردشده، دسته‌بندی‌شده بر اساس کارکرد.">
+<style>
+:root{
+  --bg:#17191c; --surface:#1f2226; --surface2:#262a2f; --border:#33383f;
+  --text:#ece7dd; --muted:#a49d90; --accent:#2dd4bf; --accent-dim:#134e4a;
+  --warn:#f0b35e; --bad:#e07a6a; --ok:#5ec98a; --saved:#8ab4e8;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:Tahoma,"Segoe UI",system-ui,sans-serif;line-height:1.9;font-size:15px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 64px}
+header.top{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+  padding:26px 0 18px;border-bottom:1px solid var(--border)}
+h1{margin:0;font-size:clamp(24px,4vw,36px);line-height:1.4;font-weight:800}
+.sub{color:var(--muted);margin:4px 0 0;max-width:640px}
+.repo-link{display:inline-flex;align-items:center;gap:8px;background:var(--surface);
+  border:1px solid var(--border);border-radius:999px;padding:7px 14px;color:var(--text);font-size:13px}
+.repo-link svg{width:16px;height:16px;fill:currentColor}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:20px 0}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px}
+.stat b{display:block;font-size:30px;line-height:1.2;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:13px}
+.stat.installed b{color:var(--ok)} .stat.saved b{color:var(--saved)}
+.stat.candidate b{color:var(--warn)} .stat.rejected b{color:var(--bad)}
+.controls{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(8px);padding:12px 0;z-index:5;border-bottom:1px solid var(--border)}
+.search{display:flex;align-items:center;gap:10px;background:var(--surface);
+  border:1px solid var(--border);border-radius:999px;padding:9px 16px}
+.search svg{width:18px;height:18px;stroke:var(--muted);flex:none}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--text);font:inherit;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--border);background:var(--surface);color:var(--text);
+  border-radius:999px;padding:4px 13px;cursor:pointer;font:inherit;font-size:13px}
+.chip[aria-pressed="true"]{background:var(--accent-dim);border-color:var(--accent);color:#d7fff8}
+.chip .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"] .n{color:var(--accent)}
+select{background:var(--surface);color:var(--text);border:1px solid var(--border);
+  border-radius:999px;padding:5px 12px;font:inherit;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:16px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:16px;line-height:1.6;word-break:break-word}
+.card h3 a{color:var(--text)}
+.card p{margin:0;color:var(--muted);font-size:13.5px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
+.badge{border-radius:999px;padding:1px 10px;border:1px solid var(--border);background:var(--surface2)}
+.badge.installed{color:var(--ok)} .badge.saved{color:var(--saved)}
+.badge.candidate{color:var(--warn)} .badge.rejected{color:var(--bad)}
+.more{display:block;margin:22px auto 0;background:var(--surface);color:var(--text);
+  border:1px solid var(--border);border-radius:999px;padding:9px 26px;cursor:pointer;font:inherit}
+.more:hover{border-color:var(--accent)}
+section.health{margin-top:40px;background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:20px}
+section.health h2{margin:0 0 6px;font-size:20px}
+section.health h3{margin:18px 0 6px;font-size:15px;color:var(--accent)}
+section.health ul{margin:0;padding-inline-start:20px;color:var(--muted);font-size:13.5px}
+.note{color:var(--muted);font-size:12.5px;margin-top:14px}
+.empty{color:var(--muted);text-align:center;padding:48px 0}
+footer{margin-top:44px;border-top:1px solid var(--border);padding-top:16px;color:var(--muted);font-size:12.5px}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.stat b{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>مدیریت اسکیل‌ها</h1>
+      <p class="sub">کتابخانه‌ی اسکیل‌های Muse، دسته‌بندی‌شده بر اساس کارکرد. این صفحه زنده از فهرست مخزن خوانده می‌شود؛ هر اسکیل تازه‌ای که به فهرست اضافه شود، خودکار همین‌جا دیده می‌شود.</p>
+    </div>
+    <a class="repo-link" href="https://github.com/ramin00542/muse-skills" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      مخزن muse-skills در گیت‌هاب
+    </a>
+  </header>
+
+  <div class="stats" id="stats" aria-label="شمارش اسکیل‌ها"></div>
+
+  <div class="controls">
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="q" type="search" placeholder="جستجو در نام، توضیح، دسته یا منبع…" autocomplete="off">
+    </label>
+    <div class="chips" id="statusChips" role="group" aria-label="فیلتر وضعیت"></div>
+    <div class="chips">
+      <select id="catSel" aria-label="فیلتر دسته"></select>
+      <span class="note" id="resultNote" style="margin:0"></span>
+    </div>
+  </div>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>موردی با این جستجو و فیلتر پیدا نشد.</p>
+    <button class="more" id="moreBtn" hidden>نمایش بیشتر</button>
+
+    <section class="health" id="health" hidden>
+      <h2>چکاپ سلامت کتابخانه</h2>
+      <div id="healthBody"></div>
+      <p class="note" id="sourceNote"></p>
+    </section>
+  </main>
+
+  <footer>
+    منبع داده: <a href="https://github.com/ramin00542/muse-skills/blob/main/REGISTRY.md">REGISTRY.md</a> و
+    <a href="https://github.com/ramin00542/muse-skills/blob/main/CATEGORIES.md">CATEGORIES.md</a> در مخزن muse-skills.
+    ذخیره شدن با نصب شدن یکی نیست؛ نصب فقط بعد از بررسی امنیتی کامل انجام می‌شود.
+  </footer>
+</div>
+
+<script>
+"use strict";
+const RAW = "https://raw.githubusercontent.com/ramin00542/muse-skills/main/";
+const STATUS = {
+  installed: "نصب‌شده", saved: "فقط ذخیره‌شده",
+  candidate: "نامزد", rejected: "ردشده"
+};
+const PAGE = 60;
+let items = [], health = null, statusFilter = "all", catFilter = "all", shown = PAGE;
+
+/* ---- parsers mirroring tools/build_site_data.py ---- */
+function parseRegistry(text) {
+  const out = []; let section = null;
+  for (const line of text.split("\n")) {
+    if (line.startsWith("## ")) { section = line.slice(3).trim(); continue; }
+    if (section !== "نامزدها" && section !== "ردشده‌ها") continue;
+    if (!line.startsWith("|")) continue;
+    const cells = line.trim().replace(/^\||\|$/g, "").split("|").map(s => s.trim());
+    if (cells.length < 4 || cells[0] === "مخزن" || /^-+$/.test(cells[0])) continue;
+    let [nameCell, desc, source, date] = cells;
+    const m = nameCell.match(/https?:\/\/\S+/);
+    const url = m ? m[0] : "";
+    let name = url ? nameCell.replace(url, "").replace(/^[\s—-]+|[\s—-]+$/g, "") : nameCell;
+    if (url.startsWith("https://github.com/")) name = url.slice(19);
+    let category = "بدون دسته";
+    const cm = desc.match(/^\[([^\]]+)\]\s*/);
+    if (cm) { category = cm[1]; desc = desc.slice(cm[0].length); }
+    out.push({ name, url, desc, source, date, category,
+               status: section === "نامزدها" ? "candidate" : "rejected" });
+  }
+  return out;
+}
+function parseCategories(text) {
+  const out = [], health = { always: [], overlaps: [], gaps: [] };
+  let category = null, mode = null;
+  for (const line of text.split("\n")) {
+    if (line.startsWith("### ")) {
+      category = line.slice(4).trim().split(/\s+—\s+/)[0]; mode = null; continue;
+    }
+    if (line.startsWith("## ")) {
+      const head = line.slice(3).trim();
+      mode = head.includes("همیشه‌حاضر") ? "always"
+           : head.includes("هم‌پوشانی") ? "overlaps"
+           : head.includes("خلأ") ? "gaps" : null;
+      category = null; continue;
+    }
+    const names = [...line.matchAll(/`([^`]+)`/g)].map(x => x[1]);
+    if (category && line.startsWith("- نصب‌شده:"))
+      names.forEach(name => out.push({ name, category, status: "installed", desc: "", url: "", source: "", date: "" }));
+    else if (category && line.startsWith("- فقط ذخیره‌شده"))
+      names.filter(n => n !== "هیچ‌کدام")
+           .forEach(name => out.push({ name, category, status: "saved", desc: "", url: "", source: "", date: "" }));
+    else if (mode === "always" && line.includes("include_in_prompt"))
+      health.always = names.filter(n => /^[a-z_]+$/.test(n));
+    else if ((mode === "overlaps" || mode === "gaps") && /^(-|\d+\.)\s+/.test(line))
+      health[mode].push(line.replace(/^(-|\d+\.)\s+/, "").trim());
+  }
+  return { items: out, health };
+}
+
+/* ---- data loading: live markdown first, generated snapshot fallback ---- */
+async function loadData() {
+  const bust = "?t=" + Date.now();
+  try {
+    const [reg, cat] = await Promise.all([
+      fetch(RAW + "REGISTRY.md" + bust).then(r => { if (!r.ok) throw 0; return r.text(); }),
+      fetch(RAW + "CATEGORIES.md" + bust).then(r => { if (!r.ok) throw 0; return r.text(); })
+    ]);
+    const parsed = parseCategories(cat);
+    // keep richer descriptions from the snapshot for installed skills
+    try {
+      const snap = await fetch("./data.json" + bust).then(r => r.json());
+      const desc = {};
+      snap.items.forEach(i => { if (i.desc) desc[i.name] = i.desc; });
+      parsed.items.forEach(i => { if (!i.desc && desc[i.name]) i.desc = desc[i.name]; });
+    } catch (e) { /* snapshot optional */ }
+    return { items: parsed.items.concat(parseRegistry(reg)), health: parsed.health,
+             source: "داده‌ی زنده از REGISTRY.md و CATEGORIES.md مخزن خوانده شد؛ اسکیل تازه بدون بازسازی سایت دیده می‌شود." };
+  } catch (e) {
+    const snap = await fetch("./data.json" + bust).then(r => {
+      if (!r.ok) throw new Error("data.json missing"); return r.json();
+    });
+    return { items: snap.items, health: snap.health,
+             source: "داده از نسخه‌ی همگام‌شده‌ی data.json خوانده شد (آخرین همگام‌سازی: " +
+                     new Date(snap.generated_at).toLocaleString("fa-IR") +
+                     "). با هر به‌روزرسانی فهرست، این نسخه هم تازه می‌شود." };
+  }
+}
+
+/* ---- rendering ---- */
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"']/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const faNum = n => n.toLocaleString("fa-IR");
+
+function counts() {
+  const c = { all: items.length };
+  for (const k in STATUS) c[k] = items.filter(i => i.status === k).length;
+  return c;
+}
+function renderStats() {
+  const c = counts();
+  $("stats").innerHTML = Object.keys(STATUS).map(k =>
+    `<div class="stat ${k}"><b>${faNum(c[k])}</b><span>${STATUS[k]}</span></div>`).join("");
+  $("statusChips").innerHTML =
+    [`<button class="chip" data-status="all" aria-pressed="${statusFilter === "all"}">همه <span class="n">${faNum(c.all)}</span></button>`]
+    .concat(Object.keys(STATUS).map(k =>
+      `<button class="chip" data-status="${k}" aria-pressed="${statusFilter === k}">${STATUS[k]} <span class="n">${faNum(c[k])}</span></button>`))
+    .join("");
+  document.querySelectorAll("#statusChips .chip").forEach(b =>
+    b.onclick = () => { statusFilter = b.dataset.status; shown = PAGE; render(); });
+  const cats = [...new Set(items.map(i => i.category))].sort();
+  $("catSel").innerHTML = `<option value="all">همه‌ی دسته‌ها</option>` + cats.map(cat =>
+    `<option value="${esc(cat)}" ${catFilter === cat ? "selected" : ""}>${esc(cat)} (${faNum(items.filter(i => i.category === cat).length)})</option>`).join("");
+}
+function filtered() {
+  const q = $("q").value.trim().toLowerCase();
+  return items.filter(i =>
+    (statusFilter === "all" || i.status === statusFilter) &&
+    (catFilter === "all" || i.category === catFilter) &&
+    (!q || (i.name + " " + i.desc + " " + i.category + " " + i.source).toLowerCase().includes(q)));
+}
+function render() {
+  renderStats();
+  const list = filtered();
+  $("resultNote").textContent = faNum(list.length) + " مورد";
+  $("empty").hidden = list.length > 0;
+  $("grid").innerHTML = list.slice(0, shown).map(i => `
+    <article class="card">
+      <h3>${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener" dir="ltr">${esc(i.name)}</a>`
+                   : `<span dir="ltr">${esc(i.name)}</span>`}</h3>
+      ${i.desc ? `<p>${esc(i.desc)}</p>` : ""}
+      <div class="meta">
+        <span class="badge ${i.status}">${STATUS[i.status]}</span>
+        <span class="badge">${esc(i.category)}</span>
+        ${i.date ? `<span>${esc(i.date)}</span>` : ""}
+        ${i.source ? `<span>${esc(i.source)}</span>` : ""}
+      </div>
+    </article>`).join("");
+  $("moreBtn").hidden = list.length <= shown;
+}
+function renderHealth(source) {
+  if (!health) return;
+  const list = arr => arr && arr.length
+    ? "<ul>" + arr.map(x => `<li>${esc(x)}</li>`).join("") + "</ul>" : "";
+  $("healthBody").innerHTML =
+    (health.always && health.always.length
+      ? `<h3>همیشه‌حاضر در پرامپت (${faNum(health.always.length)})</h3><p class="note" dir="ltr" style="text-align:left">${health.always.map(esc).join(" · ")}</p>` : "") +
+    (health.overlaps && health.overlaps.length ? `<h3>هم‌پوشانی‌ها</h3>${list(health.overlaps)}` : "") +
+    (health.gaps && health.gaps.length ? `<h3>خلأها</h3>${list(health.gaps)}` : "");
+  $("sourceNote").textContent = source;
+  $("health").hidden = false;
+}
+
+$("q").addEventListener("input", () => { shown = PAGE; render(); });
+$("catSel").addEventListener("change", e => { catFilter = e.target.value; shown = PAGE; render(); });
+$("moreBtn").onclick = () => { shown += PAGE; render(); };
+
+loadData().then(d => {
+  items = d.items; health = d.health;
+  render(); renderHealth(d.source);
+}).catch(() => {
+  $("empty").hidden = false;
+  $("empty").textContent = "داده‌ی کتابخانه خوانده نشد؛ فهرست کامل در REGISTRY.md مخزن muse-skills است.";
+});
+</script>
+</body>
+</html>
