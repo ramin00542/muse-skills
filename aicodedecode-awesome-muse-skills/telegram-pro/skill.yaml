@@ -1,0 +1,5 @@
+name: "telegram_pro"
+title: "Telegram Pro"
+description: "Use Telegram professionally for Persian channels, groups and bots: broadcast cadence, group moderation, forwarding-friendly RTL post formatting, bot-token safety and send verification."
+category: "Communication"
+include_in_prompt: false

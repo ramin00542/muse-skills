@@ -1,0 +1,5 @@
+name: "web_design_guidelines"
+title: "Web Design Guidelines"
+description: "Review UI code against web interface guidelines: accessibility, focus states, forms, animation, typography, performance, navigation, touch, theming and Persian RTL layout."
+category: "Work and knowledge"
+include_in_prompt: false

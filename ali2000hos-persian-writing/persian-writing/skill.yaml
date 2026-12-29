@@ -1,0 +1,5 @@
+name: "persian_writing"
+title: "Persian Writing"
+description: "Write, edit, translate and localize natural Persian text and lay out Persian RTL documents correctly: register, ZWNJ orthography, Persian digits and punctuation, social copy, and RTL files and UI."
+category: "Writing"
+include_in_prompt: false

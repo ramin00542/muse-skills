@@ -1,0 +1,5 @@
+name: "go_dependency_audit"
+title: "Go Dependency Audit"
+description: "Audit Go module dependencies: govulncheck, outdated and unused deps, go.mod hygiene, transitive risk and evaluating new third-party packages."
+category: "Work and knowledge"
+include_in_prompt: false

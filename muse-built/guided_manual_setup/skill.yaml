@@ -1,0 +1,8 @@
+name: "guided_manual_setup"
+title: "Guided Manual Setup"
+description: "Guide the user through a web UI setup only they can click, one verified step at a time, when a task needs manual settings, tokens, uploads or dashboard changes."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

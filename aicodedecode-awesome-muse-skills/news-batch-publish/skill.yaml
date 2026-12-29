@@ -1,0 +1,5 @@
+name: "news_batch_publish"
+title: "News Batch Publish"
+description: "Publish a daily Persian news batch cleanly: chronological ordering, per-entry source and date checks, fact sweeps across surfaces, held vs sent vs live-verified states."
+category: "Communication"
+include_in_prompt: false

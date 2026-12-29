@@ -1,0 +1,5 @@
+name: "go_security_audit"
+title: "Go Security Audit"
+description: "Security-review Go applications: input validation, injection, SSRF, path traversal, auth, secrets, crypto, TLS and logging hygiene, with severity-ranked findings."
+category: "Work and knowledge"
+include_in_prompt: false

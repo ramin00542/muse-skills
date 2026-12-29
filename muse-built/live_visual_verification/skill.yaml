@@ -1,0 +1,8 @@
+name: "live_visual_verification"
+title: "Live Visual Verification"
+description: "Verify a website, page or visual artifact by looking at the rendered result on phone and desktop sizes before calling it done, whenever layout, controls, maps, charts or a shared link changed."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

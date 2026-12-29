@@ -14,3 +14,5 @@
 | remotion-dev/skills | https://github.com/remotion-dev/skills | `2d81424` | 2026-12-27 | remotion-best-practices |
 | anthropics/skills | https://github.com/anthropics/skills | `719bc4d77075` | 2026-12-28 | frontend-design |
 | OatruDev/muse-hard-lessons-skills | https://github.com/OatruDev/muse-hard-lessons-skills | `aeaf331deb55dcdf9287ceaf0d826d9f53b79dfe` | 2026-12-28 | کاتالوگ کامل هر ۹ اسکیل و hard-lessons-quality-guard |
+| eduardo-sl/go-agent-skills | https://github.com/eduardo-sl/go-agent-skills | `e25b517` | 2026-12-28 | go_dependency_audit, go_security_audit |
+| ساخته‌ی Muse از تجربه‌ی کار با کاربر | - | `-` | 2026-12-29 | muse-built/guided_manual_setup, muse-built/live_visual_verification |

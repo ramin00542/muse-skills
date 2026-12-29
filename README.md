@@ -6,7 +6,7 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 
 ## [aicodedecode/awesome-muse-skills](aicodedecode-awesome-muse-skills/)
 
-نسخه‌های سازگار و بررسی‌شده‌ی اسکیل‌های نصب‌شده از این مخزن. کاتالوگ کامل هر ۳٬۴۸۵ اسکیل با نام، توضیح و لینک در [CATALOG.md](aicodedecode-awesome-muse-skills/CATALOG.md) است؛ اسکیل‌های نصب‌شده هم در همین پوشه ذخیره شده‌اند. سند فارسی دو باندل تازه‌ی مخزن: [X Growth Stack](aicodedecode-awesome-muse-skills/X-GROWTH-STACK.md) و [Creator Video Stack](aicodedecode-awesome-muse-skills/CREATOR-VIDEO-STACK.md).
+نسخه‌های سازگار و بررسی‌شده‌ی اسکیل‌های این مخزن. کاتالوگ کامل هر ۳٬۴۸۵ اسکیل با نام، توضیح و لینک در [CATALOG.md](aicodedecode-awesome-muse-skills/CATALOG.md) است. از فهرست زیر فقط ۷ اسکیل در محیط Muse نصب‌اند (awesome-muse-skills و github-actions-pro و cloudflare-pro و go-pro و cron-monitoring و threejs-for-the-web و seo-site-auditor) و بقیه فقط در همین مخزن ذخیره شده‌اند و نصب محلی نیستند. سند فارسی دو باندل تازه‌ی مخزن: [X Growth Stack](aicodedecode-awesome-muse-skills/X-GROWTH-STACK.md) و [Creator Video Stack](aicodedecode-awesome-muse-skills/CREATOR-VIDEO-STACK.md).
 
 - [telegram-pro](aicodedecode-awesome-muse-skills/telegram-pro/SKILL.md) — Use Telegram professionally — channels, groups, bots, broadcasts, and secure team communication. Adapted for the user's Persian AI-news group.
 - [social-media-manager](aicodedecode-awesome-muse-skills/social-media-manager/SKILL.md) — Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and performance reporting.
@@ -52,26 +52,47 @@ Custom Muse skills grouped by source repository, one folder per repository and o
 
 ## [ali2000hos/persian-writing](ali2000hos-persian-writing/)
 
-نسخه‌ی متنی و امن؛ اسکریپت‌ها و فونت‌های مخزن اصلی نصب یا ذخیره نشده‌اند.
+نسخه‌ی متنی و امن و فقط ذخیره‌شده در همین مخزن؛ در محیط Muse نصب نیست و اسکریپت‌ها و فونت‌های مخزن اصلی نصب یا ذخیره نشده‌اند.
 
 - [persian-writing](ali2000hos-persian-writing/persian-writing/SKILL.md) — Write, edit, translate and localize natural Persian text, and lay out Persian RTL documents correctly. Use for Persian chat answers, captions, Telegram and Instagram copy, reports, UI strings, subtitles, Word, PDF, slides, spreadsheets, HTML and images with Persian text.
 
 ## [Instagram reels](instagram-reels/)
 
-ساخته‌شده از ریل‌های اینستاگرام؛ مخزن گیت‌هاب ندارد.
+ساخته‌شده از ریل‌های اینستاگرام و فقط ذخیره‌شده در همین مخزن؛ مخزن گیت‌هاب ندارد و در محیط Muse نصب نیست.
 
 - [realistic-game-graphics](instagram-reels/realistic-game-graphics/SKILL.md) — Make a 3D game look realistic step by step with named graphics techniques covering procedural textures, normal and roughness maps, ambient occlusion, HDRI sky and environment lighting, soft shadows, detailed meshes, clear coat paint, reflections, subsurface scattering, particles, volumetric fog and light, motion blur, emissive bloom, ACES tone mapping and colour grading. Use when building or improving a game, especially racing and driving games, or when the user asks to make game graphics more realistic.
 
 ## [X posts](x-posts/)
 
-- [web-design-references](x-posts/web-design-references/SKILL.md) — مرجع‌های طراحی سایت برای خروجی متمایز و حرفه‌ای، ساخته‌شده از پست Ethan در ایکس.
+- [web-design-references](x-posts/web-design-references/SKILL.md) — مرجع‌های طراحی سایت برای خروجی متمایز و حرفه‌ای، ساخته‌شده از پست Ethan در ایکس؛ فقط ذخیره‌شده و نصب محلی نیست.
 
 ## [OatruDev/muse-hard-lessons-skills](oatrudev-muse-hard-lessons-skills/)
 
-۹ اسکیل متنی از خطاهای واقعی ایجنت، با مجوز MIT و بدون اسکریپت. کاتالوگ کامل هر ۹ اسکیل در [CATALOG.md](oatrudev-muse-hard-lessons-skills/CATALOG.md) است و نسخه‌ی شخصی‌سازی‌شده‌ی شش قانون پست Lynn در X با نام [hard-lessons-quality-guard](oatrudev-muse-hard-lessons-skills/hard-lessons-quality-guard/SKILL.md) نصب شده است.
+۹ اسکیل متنی از خطاهای واقعی ایجنت، با مجوز MIT و بدون اسکریپت. کاتالوگ کامل هر ۹ اسکیل در [CATALOG.md](oatrudev-muse-hard-lessons-skills/CATALOG.md) است و نسخه‌ی شخصی‌سازی‌شده‌ی شش قانون پست Lynn در X با نام [hard-lessons-quality-guard](oatrudev-muse-hard-lessons-skills/hard-lessons-quality-guard/SKILL.md) فقط در همین مخزن ذخیره شده و در محیط Muse نصب نیست.
+
+## [eduardo-sl/go-agent-skills](eduardo-sl-go-agent-skills/)
+
+دو اسکیل ممیزی Go نصب‌شده از این مخزن (MIT)؛ ۳۳ اسکیل دیگرش به‌خاطر هم‌پوشانی با go-pro نصب نشدند.
+
+- [go_dependency_audit](eduardo-sl-go-agent-skills/go_dependency_audit/SKILL.md) — ممیزی وابستگی‌های Go و govulncheck برای کالکتور.
+- [go_security_audit](eduardo-sl-go-agent-skills/go_security_audit/SKILL.md) — بازبینی امنیتی کد Go برای کالکتور و داشبورد.
+
+## [muse-built](muse-built/)
+
+دو اسکیل ساخته‌ی Muse از تجربه‌ی کار با رامین؛ منبع بیرونی ندارند و هر دو نصب‌اند و همیشه در پرامپت حاضرند.
+
+- [guided_manual_setup](muse-built/guided_manual_setup/SKILL.md) — راهنمایی گام‌به‌گام در تنظیمات دستی وب.
+- [live_visual_verification](muse-built/live_visual_verification/SKILL.md) — دیدن خروجی واقعی در موبایل و دسکتاپ قبل از گفتن «تمام شد».
+
+## دسته‌بندی بر اساس کارکرد
+
+طبقه‌بندی کامل هر ۴۴ اسکیل نصب‌شده و فقط‌ذخیره‌شده در ۱۱ دسته، با شمارش نامزدهای هر دسته و هم‌پوشانی‌ها و خلأها، در [CATEGORIES.md](CATEGORIES.md) است: توسعه و گیت‌هاب ۲، Cloudflare و زیرساخت ۳، طراحی و سایت ۸، ویدیو و محتوا ۱۱، تحقیق و خواندن وب و X دو، تلگرام و اخبار ۳، فارسی و نوشتن ۴، امنیت و ممیزی ۲، اتوماسیون و زمان‌بندی ۲، سه‌بعدی و Space دو، مدیریت اسکیل و حافظه ۵.
+
+در 2026-12-29 تعداد ۲۸ پست تازه ذخیره شد: ۲۷ پست X ارسالی رامین و پست HelloLillli؛ خلاصه و لینک‌هایشان در [SAVED-LINKS.md](SAVED-LINKS.md) و وضعیت نامزد یا ردشده‌ی مخزن‌ها و ابزارهایشان در [REGISTRY.md](REGISTRY.md) است و از این دسته چیزی نصب نشد.
 
 ## فهرست و نکته‌ها
 
+- [CATEGORIES.md](CATEGORIES.md) — طبقه‌بندی اسکیل‌ها بر اساس کارکرد، با شمارش و هم‌پوشانی و خلأ.
 - [REGISTRY.md](REGISTRY.md) — فهرست همه‌ی مخزن‌های اسکیل پیدا شده با وضعیت نصب‌شده، نامزد یا ردشده.
 - [NOTES.md](NOTES.md) — نکته‌های رامین، قانون امنیتی نصب و تصمیم‌های هر اسکیل.
 - [SAVED-LINKS.md](SAVED-LINKS.md) — لینک پست‌هایی که رامین گفته ذخیره شوند.

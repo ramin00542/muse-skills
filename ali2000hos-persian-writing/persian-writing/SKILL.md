@@ -1,11 +1,10 @@
----
-name: persian-writing
-description: Write, edit, translate and localize natural Persian text, and lay out Persian RTL documents correctly. Use for Persian chat answers, captions, Telegram and Instagram copy, reports, UI strings, subtitles, Word, PDF, slides, spreadsheets, HTML and images with Persian text.
----
-
 # Persian Writing
 
-Source: adapted in text-only form from ali2000hos/persian-writing v2.1.1 (MIT), reviewed 2026-12-27. No scripts, fonts or other files from that repository are installed. Do not run or fetch its scripts unless the user explicitly approves that separate step.
+Adapted for this Muse in text-only form from `ali2000hos/persian-writing` v2.1.1 (MIT, Copyright (c) 2026 persian-writing contributors; saved in `ramin00542/muse-skills` at commit ff12f863, upstream commit 960d70a3, reviewed 2026-12-27, installed 2026-12-29). No scripts, fonts or other files from that repository are installed; the bundled fonts are under SIL OFL 1.1 and are not included. Do not run or fetch its scripts unless the user explicitly approves that separate step after full review.
+
+## When to use
+
+- Use for writing, editing, translating or localizing Persian text and for Persian RTL layout in chat, captions, Telegram/Instagram copy, reports, UI strings, subtitles, documents, slides, spreadsheets, HTML and images. This is the Persian counterpart the installed Chinese-only `lieflat_less_ai_tone` does not cover; do not apply that skill to Persian.
 
 ## Register first
 

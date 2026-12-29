@@ -202,3 +202,50 @@
   - مخزن کاتالوگ: https://github.com/opengamehq/game-ui-database
   - نکته‌ی کاربردی: ۱۵٬۱۱۲ صفحه‌ی رابط کاربری ساخته‌شده با AI در ۱٬۵۷۴ ست کامل (عنوان، منو، HUD، موجودی، نقشه، تنظیمات، نتیجه)، همه ۱۹۲۰×۱۰۸۰ و دسته‌بندی‌شده بر اساس نوع صفحه، سبک، ژانر و پلتفرم؛ رایگان و بدون حساب برای مرور. مجوز سایت: استفاده به‌عنوان مرجع و در محصول مجاز است، فروش خود عکس‌ها یا بسته‌بندی‌شان به‌عنوان پک دارایی ممنوع.
   - هشدار: عکس تخت AI است، کد و کامپوننت ندارد، متن فارسی و راست‌چین ندارد و قاب افقی ۱۶:۹ برای گوشی عمودی باید بازطراحی شود؛ ست‌ها الهام‌گرفته از بازی‌های منتشرشده‌اند، پس ساختار و خوانایی گرفته شود نه هویت و برند آن بازی‌ها. نصب MCP یا CLI سایت بدون بررسی امنیتی و تأیید جداگانه انجام نشود. به بخش منابع اسکیل realistic-game-graphics هم اضافه شد.
+
+## 2026-12-29 — ۲۷ پست X ارسالی کاربر + پست HelloLillli (دسته‌ی سوم ذخیره)
+
+شمارش: ۲۷ پست ورودی کاربر در چهار گروه بررسی شد و پست HelloLillli هم جداگانه ارزیابی شد؛ جمع این بخش ۲۸ مدخل است. هیچ اسکریپت، نصب، اتصال MCP یا دانلود مدلی اجرا نشد؛ همه فقط ذخیره‌اند و هر مورد هنگام استفاده جداگانه بررسی امنیتی می‌شود. وضعیت هر مخزن و ابزار (نامزد یا ردشده برای نصب خودکار) در REGISTRY.md و طبقه‌بندی در CATEGORIES.md است. ادعاهای ستاره و رایگان‌بودن داخل پست‌ها راستی‌آزمایی نشده‌اند.
+
+### گروه ۱
+
+- **@HoodieFade_** — https://x.com/HoodieFade_/status/2137314097234317819 — ۹ ریپوی ساخت بازی FPS با Godot و Blender؛ برای کار فعلی کم‌فایده و دو MCP آن نصب خودکار نمی‌شوند. لینک‌های کلیدی: https://github.com/tugcantopaloglu/godot-mcp ، https://github.com/ahujasid/mcp-for-blender ، https://github.com/chr15m/jsfxr ، https://github.com/bitwes/Gut
+- **@tivollem** — https://x.com/tivollem/status/2137520187469427037 — فایل‌های متنی دیزاین برندهای بزرگ برای تقلید رنگ و تایپوگرافی؛ فقط ایده‌ی فایل دیزاین‌سیستم مفید است و از لینک واسط و ردیابی‌دار پست چیزی گرفته نمی‌شود.
+- **@codecloude** — https://x.com/codecloude/status/2137309771409527047 — معرفی فارسی Agent-Reach؛ تکراری است چون هسته‌ی آن قبلاً نصب شده و بخش‌های کوکی‌دارش فعال نمی‌شوند. لینک: https://github.com/Panniantong/Agent-Reach
+- **@lucass0x** — https://x.com/lucass0x/status/2137330096063029525 — اسکیل موشن‌دیزاین برای حرفه‌ای‌کردن انیمیشن UI؛ سورس گیت‌هاب ندارد و قبل از نصب باید محتوایش کامل خوانده شود. لینک: https://uxdamini-skills.pages.dev
+- **@zhanx888** — https://x.com/zhanx888/status/2137433762744967223 — شش ابزار شامل GPU رایگان Colab و کنترل مرورگر و خواندن X و ویدیو و یادگیری فعال و دیزاین؛ muse-xkit و muse-active-learning قبلاً نصب‌اند و Colab و chrome-devtools-mcp نصب خودکار نمی‌شوند. لینک‌های کلیدی: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ، https://github.com/ChromeDevTools/chrome-devtools-mcp ، https://github.com/googlecolab/google-colab-cli
+- **@ggboy16888** — https://x.com/ggboy16888/status/2137385045941944650 — دو سایت کپی پرامپت ویدیوهای وایرال؛ لینک دومش نامرتبط است و بازسازی ویدیوی آدم واقعی ریسک کپی‌رایت دارد. لینک: https://dxstudio.dev/prompts/?lang=zh
+- **@blurrhaus** — https://x.com/blurrhaus/status/2137522309657424126 — ده سایت مرجع طراحی شامل کامپوننت و فونت و رنگ و آیکون و پس‌زمینه‌ی WebGL؛ فقط مرجع، بدون نصب. لینک‌های کلیدی: https://phosphoricons.com ، https://realtimecolors.com ، https://tweakcn.com ، https://shapeof.ai ، https://unicorn.studio
+
+### گروه ۲
+
+- **@iskunzhenbai** — https://x.com/iskunzhenbai/status/2137301495574106137 — فهرست ۲۰ پلاگین ویدیو و کد و طراحی و مدیریت اسکیل؛ نصب انبوه با یک پرامپت انجام نمی‌شود و کنترل کامپیوتر و موبایل و تعویض چهره و کلون صدای آن ردشده‌اند. لینک‌های کلیدی: https://github.com/ethanplusai/designtaste ، https://github.com/zhenbai123/muse-skill-manager ، https://github.com/doorlessai/explainer-video
+- **@Ethanm876** — https://x.com/Ethanm876/status/2137323970190045286 — هفت سایت مرجع طراحی ضد قالبی‌شدن سایت AI؛ مرجع بصری برای سایت کانفیگ و رادار جهان. لینک‌های کلیدی: https://reactbits.dev ، https://affectui.com ، https://landingfolio.com ، https://cta.gallery
+- **@RealMarvelX** — https://x.com/RealMarvelX/status/2137546506076905903 — پانزده کتابخانه‌ی موشن و انیمیشن وب و سه‌بعدی؛ Three.js همین حالا استفاده می‌شود. لینک‌های کلیدی: https://github.com/motiondivision/motion ، https://github.com/pmndrs/react-spring ، https://github.com/juliangarnier/anime ، https://github.com/motion-canvas/motion-canvas
+- **@okapi_fukugyo** — https://x.com/okapi_fukugyo/status/2137372385020182974 — پانزده ریپوی طراحی و تبلیغ مقاله‌ی پولی خودش؛ مقاله لازم نیست و chrome-devtools-mcp نصب خودکار نمی‌شود. لینک‌های کلیدی: https://github.com/google-labs-code/stitch-skills ، https://github.com/Leonxlnx/taste-skill ، https://github.com/DavidHDev/react-bits ، https://github.com/MengTo/threeui
+- **@Jicv0208** — https://x.com/Jicv0208/status/2137375483415412760 — چهار پروژه‌ی بازی و انیمیشن شخصیت سه‌بعدی؛ مورد Scenario حساب و کلید API می‌خواهد و نصب خودکار نمی‌شود. لینک‌های کلیدی: https://github.com/na-bey/gait-motion ، https://github.com/gokayfem/conceptual-smooth-rigging
+- **@halfxai** — https://x.com/halfxai/status/2137377918750019714 — شش پروژه‌ی کلون صدا و TTS؛ همه به‌خاطر کلون صدا و دانلود مدل سنگین و نامشخص‌بودن فارسی ردشده برای نصب خودکارند. لینک‌ها: https://github.com/debpalash/VoiceStudio ، https://github.com/jamiepine/voicebox ، https://github.com/fishaudio/fish-speech ، https://github.com/resemble-ai/chatterbox ، https://github.com/index-tts/index-tts ، https://github.com/FunAudioLLM/CosyVoice
+- **@cnemalek** — https://x.com/cnemalek/status/2137235651519299835 — ده ریپوی حذف ظاهر قالبی AI از رابط‌ها؛ اولویت بررسی impeccable و no-slop-ui است. لینک‌های کلیدی: https://github.com/pbakaus/impeccable ، https://github.com/LeoStehlik/no-slop-ui ، https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ، https://github.com/anthropics/skills
+
+### گروه ۳
+
+- **@alucardiox** — https://x.com/alucardiox/status/2137607969303048631 — ساخت کاراکتر بازی با ۱۲ ریپو و Blender؛ دستور چسباندن پست در ایجنت اجرا نمی‌شود و MCP بلندر و مدل‌های چهره ردشده‌اند. لینک‌های کلیدی: https://github.com/EL4CTEO/blender-skills ، https://github.com/makehumancommunity/mpfb2 ، https://github.com/azakhary/humanoit
+- **@ignora_xyz** — https://x.com/ignora_xyz/status/2137624815083332086 — ده ریپوی حرفه‌ای سه‌بعدی وب با Three.js و اکوسیستم pmndrs؛ برای اتاق سه‌بعدی مفید است. لینک‌های کلیدی: https://github.com/CloudAI-X/threejs-skills ، https://github.com/pmndrs/drei ، https://github.com/pmndrs/postprocessing ، https://github.com/google/model-viewer
+- **@POLMdeno** — https://x.com/POLMdeno/status/2137499071677919475 — هشت ریپوی طراحی و فرانت‌اند؛ shadcn و Lucide و ECharts برای رادار جهان و داشبورد مفیدند و همه با هم نصب نمی‌شوند. لینک‌ها: https://github.com/shadcn-ui/ui ، https://github.com/lucide-icons/lucide ، https://github.com/apache/echarts ، https://github.com/excalidraw/excalidraw
+- **@GauriTripa94282** — https://x.com/GauriTripa94282/status/2137367438954266915 — فهرست آموزشی پروژه‌ی جانبی که ادعای پنج ریپو دارد ولی چهار تا آمده است؛ public-apis برای ایده‌ی داده‌ی رادار جهان نگه داشته شد. لینک‌ها: https://github.com/public-apis/public-apis ، https://github.com/Shubhamsaboo/awesome-llm-apps
+- **@BeyondTheBoxCN** — https://x.com/BeyondTheBoxCN/status/2137420781609255211 — دوازده اصطلاح گرافیک برای واقعی‌ترشدن بازی سه‌بعدی؛ سه‌تای کم‌هزینه‌اش contact shadows و atmospheric fog و ACES با bloom ملایم است و نصبی ندارد.
+- **@heynafis1** — https://x.com/heynafis1/status/2137553144020341141 — چهارده ریپوی استودیوی بازی با ایجنت؛ بیشترشان مدل سنگین و MCP کنترل محلی‌اند و ردشده‌اند. لینک‌های کلیدی: https://github.com/heygen-com/hyperframes ، https://github.com/hexgrad/kokoro
+- **@insporadesign** — https://x.com/insporadesign/status/2137413260815315258 — نمایش منوهای گلس‌مورفیک؛ فقط الهام طراحی و با احتیاط در خوانایی. لینک: https://inspora.design
+
+### گروه ۴
+
+- **@edosan_ai** — https://x.com/edosan_ai/status/2137156585520779473 — یازده سایت مرجع طراحی برای صفحه‌های شیک‌تر و کمتر قالبی؛ فقط مرجع بصری. لینک‌های کلیدی: https://godly.website ، https://landdding.com ، https://cta.gallery ، https://motionin.design
+- **@nuannuan_share** — https://x.com/nuannuan_share/status/2137364463527563705 — دوازده ریپوی ساخت فیلم از مدل‌سازی سه‌بعدی تا تدوین؛ بیشترشان سنگین و خارج از نیاز فعلی‌اند. لینک‌های کلیدی: https://github.com/PixarAnimationStudios/OpenUSD ، https://github.com/heygen-com/hyperframes
+- **@neropursue** — https://x.com/neropursue/status/2137154031881466361 — هفت کتابخانه و سایت UI ضد قالبی بدون جزئیات قیمت و مجوز و فریم‌ورک؛ هرکدام جدا بررسی می‌شود. لینک‌های کلیدی: https://transitions.dev ، https://www.affectui.com/
+- **@HadiATG666** — https://x.com/HadiATG666/status/2137227533636825244 — گالری پوز و لباس با MCP ریموت ناشناس؛ اتصال آن به ایجنت رد شد و حقوق تصاویرش نامشخص است. لینک گالری: https://ai-pose-gallery.anhao.app/ و ریپو: https://github.com/anhao/ai-pose-gallery-zh
+- **@iskunzhenbai** — https://x.com/iskunzhenbai/status/2137386108329832727 — معرفی VoxCPM برای TTS و کلون صدا؛ پشتیبانی فارسی و مجوزش نامشخص است و نصب خودکار نمی‌شود. لینک: https://github.com/OpenBMB/VoxCPM
+- **@Monetrix1** — https://x.com/Monetrix1/status/2137542937470742951 — چهار ویدیوی طراحی داشبورد UI بدون نام ابزار و لینک؛ فقط الهام بصری داشبورد.
+
+### پست HelloLillli
+
+- **@HelloLillli** — https://x.com/HelloLillli/status/2137455739455385706 — توصیه‌ی مدیریت کتابخانه‌ی اسکیل‌ها ارزیابی شد: نکته‌هایش درباره‌ی تداخل توضیح اسکیل‌ها و هم‌پوشانی و نیاز به چکاپ سلامت درست بود و با فهرست‌برداری و طبقه‌بندی CATEGORIES.md و یادداشت‌های حذف تکراری و وب‌سایت مدیریت اسکیل‌ها اجرا شد؛ نصب کورکورانه‌ی ابزارهای مدیر بیشتر پذیرفته نشد. از ابزارهای نام‌برده در پست، find-skills از قبل نصب بود؛ دو ابزار دیگرش به‌خاطر هشدار امنیتی روی محتوای پست دریافت و نصب نشدند و در این مخزن هم به‌عنوان نامزد ثبت نشده‌اند.
