@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T10:20:29+00:00",
+ "generated_at": "2026-12-30T22:22:36+00:00",
  "counts": {
-  "installed": 27,
+  "installed": 28,
   "saved": 17,
-  "candidate": 195,
+  "candidate": 199,
   "rejected": 35
  },
  "health": {
@@ -110,7 +110,7 @@
    "name": "live_visual_verification",
    "category": "طراحی و سایت",
    "status": "installed",
-   "desc": "Verify a delivered result as the user will actually experience it before calling it done or healthy, by looking at the rendered page on phone and desktop sizes and by judging data output on quality and composition rather than headline counts.",
+   "desc": "Verify a delivered site, app or data result as the user will actually experience it before calling it done, tested or healthy, by exercising the whole rendered surface and its states at phone and desktop sizes and by judging data output on quality and composition rather than headline counts.",
    "url": "",
    "source": "",
    "date": ""
@@ -350,6 +350,15 @@
    "date": ""
   },
   {
+   "name": "rinse_my_skill",
+   "category": "امنیت و ممیزی",
+   "status": "installed",
+   "desc": "Statically scan a third-party agent skill folder for risky instructions (data leak, auto-posting, wallet, spending, scheduling, account connection, concealment, download-and-run) before installing it, with a plain-English report and update comparison.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
    "name": "cron_monitoring",
    "category": "اتوماسیون و زمان‌بندی",
    "status": "installed",
@@ -362,7 +371,7 @@
    "name": "guided_manual_setup",
    "category": "اتوماسیون و زمان‌بندی",
    "status": "installed",
-   "desc": "Do dashboard and account setup yourself through connectors and the signed-in browser first, and guide the user one verified step at a time only for the part truly only they can do, whenever a task needs settings, tokens, uploads, visibility or hosting changes.",
+   "desc": "Do dashboard and account setup yourself through connectors and the signed-in browser first, plan how the user will access any panel or account you create, and guide them one verified step at a time with their exact test or approval list only for the part truly only they can do, whenever a task needs settings, tokens, uploads, visibility or hosting changes.",
    "url": "",
    "source": "",
    "date": ""
@@ -2183,6 +2192,42 @@
    "source": "پست designertom در X",
    "date": "2026-12-30",
    "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "samber/cc-skills-golang",
+   "url": "https://github.com/samber/cc-skills-golang",
+   "desc": "مجموعه‌ی ۴۶ اسکیل Go (MIT) از جمله هم‌زمانی، خطا، ایمنی و lint؛ بیشترشان با go_pro و go_security_audit و go_dependency_audit هم‌پوشانی دارند و نصب نشدند؛ تک‌تک و هنگام نیاز مشخص به موضوعی که اسکیل‌های موجود پوشش نمی‌دهند بررسی شود، نصب‌کننده‌ی npx آن اجرا نمی‌شود",
+   "source": "پست n7wb1l در X",
+   "date": "2026-12-31",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "Jakeschincariol/youtube-agent-skill",
+   "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+   "desc": "مجموعه اسکیل تولید محتوای یوتیوب (ایده، سناریو، سئو، تحلیل)؛ هنگام پروژه‌ی ویدیویی و پس از خواندن کامل و بررسی نیاز به حساب بررسی شود",
+   "source": "پست codecloude در X",
+   "date": "2026-12-31",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "Jakeschincariol/chatgpt-youtube-agent-skill",
+   "url": "https://github.com/Jakeschincariol/chatgpt-youtube-agent-skill",
+   "desc": "نسخه‌ی مرتبط با اسکیل یوتیوب بالا؛ تفاوت و هم‌پوشانی‌اش با youtube-agent-skill هنگام پروژه‌ی ویدیویی مقایسه شود",
+   "source": "پست codecloude در X",
+   "date": "2026-12-31",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "KuangshiAi/SciVisAgentSkills",
+   "url": "https://github.com/KuangshiAi/SciVisAgentSkills",
+   "desc": "اسکیل‌های مصورسازی علمی؛ برای کار فعلی کاربر اولویت ندارد و وابستگی‌های پایتونش قبل از هر نصب بررسی شود",
+   "source": "پست CommunismHaruh1 در X",
+   "date": "2026-12-31",
+   "category": "تحقیق و خواندن وب/X",
    "status": "candidate"
   },
   {

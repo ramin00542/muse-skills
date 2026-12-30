@@ -1,0 +1,5 @@
+name: "rinse_my_skill"
+title: "Rinse My Skill"
+description: "Statically scan a third-party agent skill folder for risky instructions (data leak, auto-posting, wallet, spending, scheduling, account connection, concealment, download-and-run) before installing it, with a plain-English report and update comparison."
+category: "Work and knowledge"
+include_in_prompt: false
