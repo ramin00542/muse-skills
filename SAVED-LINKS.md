@@ -249,3 +249,11 @@
 ### پست HelloLillli
 
 - **@HelloLillli** — https://x.com/HelloLillli/status/2137455739455385706 — توصیه‌ی مدیریت کتابخانه‌ی اسکیل‌ها ارزیابی شد: نکته‌هایش درباره‌ی تداخل توضیح اسکیل‌ها و هم‌پوشانی و نیاز به چکاپ سلامت درست بود و با فهرست‌برداری و طبقه‌بندی CATEGORIES.md و یادداشت‌های حذف تکراری و وب‌سایت مدیریت اسکیل‌ها اجرا شد؛ نصب کورکورانه‌ی ابزارهای مدیر بیشتر پذیرفته نشد. از ابزارهای نام‌برده در پست، find-skills از قبل نصب بود؛ دو ابزار دیگرش به‌خاطر هشدار امنیتی روی محتوای پست دریافت و نصب نشدند و در این مخزن هم به‌عنوان نامزد ثبت نشده‌اند.
+
+## 2026-12-30 — ۹ کتابخانه رابط و انیمیشن وب (maxinspo)
+
+- لینک پست: https://x.com/maxinspo/status/2137854867913818434
+- نویسنده: @maxinspo، ۲۹ دسامبر ۲۰۲۶
+- خلاصه: به‌جای گفتن «پریمیوم‌ترش کن» بدون مرجع، ۹ کتابخانه متن‌باز رابط و انیمیشن وب معرفی شده‌اند: [affectUI](https://github.com/flohoeller/affectui)، [NumberFlow](https://github.com/barvian/number-flow)، [Magic UI](https://github.com/magicuidesign/magicui)، [Liquid Glass React](https://github.com/rdev/liquid-glass-react)، [dnd kit](https://github.com/clauderic/dnd-kit)، [Bézier Easing](https://github.com/gre/bezier-easing)، [Motion](https://github.com/motiondivision/motion)، [React Bits](https://github.com/DavidHDev/react-bits)، [Animate UI](https://github.com/imskyleen/animate-ui)
+- بررسی برای اپ جعبه‌سازی: هر ۹ تا React و وب‌اند و مستقیم در اپ بومی Kotlin و Jetpack Compose قابل استفاده نیستند؛ چیزی نصب نشد. ایده‌های قابل انتقال به Compose: انیمیشن غلتان رقم‌های مبلغ و مانده (NumberFlow)، منحنی‌های easing سفارشی و فنرهای تنظیم‌شده (Bézier Easing و Motion)، ریزتعامل دکمه و نوار پیشرفت (Magic UI و Animate UI) و جابه‌جایی نرم کارت‌ها هنگام کشیدن (dnd kit). شیشه مایع و پس‌زمینه متنی برای اپ کاری کارگاه مناسب نیست و خوانایی را کم می‌کند.
+- وضعیت: فقط ذخیره شد؛ ایده‌ها در بخش ۶ بررسی (UI و راست‌چین) اپ جعبه‌سازی اعمال می‌شوند، بدون کپی کد و دارایی از این مخزن‌ها.
