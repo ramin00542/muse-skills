@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T15:25:44+00:00",
+ "generated_at": "2026-12-30T04:20:44+00:00",
  "counts": {
   "installed": 27,
   "saved": 17,
-  "candidate": 180,
-  "rejected": 33
+  "candidate": 194,
+  "rejected": 35
  },
  "health": {
   "always": [
@@ -110,7 +110,7 @@
    "name": "live_visual_verification",
    "category": "طراحی و سایت",
    "status": "installed",
-   "desc": "Verify a website, page or visual artifact by looking at the rendered result on phone and desktop sizes before calling it done, whenever layout, controls, maps, charts or a shared link changed.",
+   "desc": "Verify a delivered result as the user will actually experience it before calling it done or healthy, by looking at the rendered page on phone and desktop sizes and by judging data output on quality and composition rather than headline counts.",
    "url": "",
    "source": "",
    "date": ""
@@ -362,7 +362,7 @@
    "name": "guided_manual_setup",
    "category": "اتوماسیون و زمان‌بندی",
    "status": "installed",
-   "desc": "Guide the user through a web UI setup only they can click, one verified step at a time, when a task needs manual settings, tokens, uploads or dashboard changes.",
+   "desc": "Do dashboard and account setup yourself through connectors and the signed-in browser first, and guide the user one verified step at a time only for the part truly only they can do, whenever a task needs settings, tokens, uploads, visibility or hosting changes.",
    "url": "",
    "source": "",
    "date": ""
@@ -2051,6 +2051,132 @@
    "status": "candidate"
   },
   {
+   "name": "MuseAiBot/Top-MuseAi-Projects",
+   "url": "https://github.com/MuseAiBot/Top-MuseAi-Projects",
+   "desc": "کاتالوگ پروژه‌های Muse (ادعای پست: ۲۳۷ پروژه)؛ فقط مرجع جستجو، نصب یکجا نمی‌شود",
+   "source": "پست dawei38 در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "garrytan/gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "desc": "در فهرست ابزار و اسکیل Layton_Gott آمده؛ ماهیت، مجوز و هم‌پوشانی با اسکیل‌های موجود قبل از هر نصب بررسی شود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "rtk-ai/rtk",
+   "url": "https://github.com/rtk-ai/rtk",
+   "desc": "در فهرست Layton_Gott آمده؛ ماهیت و نیاز احتمالی به حساب یا اسکریپت قبل از هر نصب بررسی شود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "در فهرست Layton_Gott آمده؛ هم‌پوشانی با حافظه و مدیریت زمینه‌ی داخلی بررسی شود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "jarrodwatts/claude-hud",
+   "url": "https://github.com/jarrodwatts/claude-hud",
+   "desc": "در فهرست Layton_Gott آمده؛ برای کار فعلی کاربر اولویت ندارد و قبل از هر نصب کامل خوانده شود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "KnowifyLab/Understand-Anything",
+   "url": "https://github.com/KnowifyLab/Understand-Anything",
+   "desc": "در فهرست Layton_Gott آمده؛ ماهیت، مجوز و اسکریپت‌هایش قبل از هر نصب بررسی شود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "tirth8205/code-review-graph",
+   "url": "https://github.com/tirth8205/code-review-graph",
+   "desc": "در فهرست Layton_Gott آمده؛ هنگام نیاز به بازبینی کد و پس از بررسی هم‌پوشانی با ابزارهای موجود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "desc": "در فهرست Layton_Gott آمده؛ هنگام نیاز به بازبینی کد، نیاز احتمالی به حساب و کلید بررسی شود",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "بدون دسته",
+   "status": "candidate"
+  },
+  {
+   "name": "pmndrs/react-three-rapier",
+   "url": "https://github.com/pmndrs/react-three-rapier",
+   "desc": "فیزیک برای react-three-fiber؛ فقط اگر اتاق سه‌بعدی به React منتقل شد",
+   "source": "پست likspacex در X",
+   "date": "2026-12-30",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "Alchemist0823/three.quarks",
+   "url": "https://github.com/Alchemist0823/three.quarks",
+   "desc": "سیستم ذره‌ای برای Three.js؛ هنگام کار سه‌بعدی و با احتیاط در عملکرد",
+   "source": "پست likspacex در X",
+   "date": "2026-12-30",
+   "category": "سه‌بعدی و Space",
+   "status": "candidate"
+  },
+  {
+   "name": "cocopon/tweakpane",
+   "url": "https://github.com/cocopon/tweakpane",
+   "desc": "پنل کنترل پارامتر برای نمونه‌های تعاملی؛ مرجع کتابخانه‌ای",
+   "source": "پست likspacex در X",
+   "date": "2026-12-30",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "greensock/GSAP",
+   "url": "https://github.com/greensock/GSAP",
+   "desc": "کتابخانه‌ی انیمیشن وب؛ برای موشن سایت‌ها هنگام نیاز، با توجه به مجوز و حجم باندل",
+   "source": "پست likspacex در X",
+   "date": "2026-12-30",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "ManimCommunity/manim",
+   "url": "https://github.com/ManimCommunity/manim",
+   "desc": "انیمیشن آموزشی با کد؛ برای محتوای فارسی هنگام پروژه‌ی ویدیویی",
+   "source": "پست likspacex در X",
+   "date": "2026-12-30",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "m-bain/whisperX",
+   "url": "https://github.com/m-bain/whisperX",
+   "desc": "رونویسی گفتار با زمان‌بندی؛ دانلود مدل و پشتیبانی فارسی قبل از هر استفاده بررسی شود",
+   "source": "پست likspacex در X",
+   "date": "2026-12-30",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
    "name": "99apps-id/muse-relay-mcp",
    "url": "https://github.com/99apps-id/muse-relay-mcp",
    "desc": "Muse شخصی را از راه MCP و SSH یا Tailscale در معرض ایجنت‌های دیگر می‌گذارد؛ فقط با تصمیم صریح و جداگانه‌ی کاربر",
@@ -2345,6 +2471,24 @@
    "source": "پست‌های X ارسالی کاربر 2026-12-29",
    "date": "2026-12-29",
    "category": "طراحی و سایت",
+   "status": "rejected"
+  },
+  {
+   "name": "github/github-mcp-server",
+   "url": "https://github.com/github/github-mcp-server",
+   "desc": "سرور MCP رسمی گیت‌هاب با توکن و دسترسی به حساب؛ نصب خودکار ممنوع، فقط با تصمیم صریح کاربر",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "توسعه و گیت‌هاب",
+   "status": "rejected"
+  },
+  {
+   "name": "upstash/context7",
+   "url": "https://github.com/upstash/context7",
+   "desc": "سرویس MCP مستندات با نیاز احتمالی به حساب و کلید؛ نصب خودکار ممنوع",
+   "source": "پست Layton_Gott در X",
+   "date": "2026-12-30",
+   "category": "تحقیق و خواندن وب/X",
    "status": "rejected"
   }
  ]
