@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T04:20:44+00:00",
+ "generated_at": "2026-12-30T10:20:29+00:00",
  "counts": {
   "installed": 27,
   "saved": 17,
-  "candidate": 194,
+  "candidate": 195,
   "rejected": 35
  },
  "health": {
@@ -2174,6 +2174,15 @@
    "source": "پست likspacex در X",
    "date": "2026-12-30",
    "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "elayadesign/ai-design-skills",
+   "url": "https://github.com/elayadesign/ai-design-skills",
+   "desc": "دو اسکیل طراحی لندینگ و موشن (landing-page-design و design-to-motion)؛ هم‌پوشانی با frontend_design و web_design_guidelines بررسی شود و فقط هنگام نیاز طراحی",
+   "source": "پست designertom در X",
+   "date": "2026-12-30",
+   "category": "طراحی و سایت",
    "status": "candidate"
   },
   {
