@@ -16,3 +16,5 @@
 | OatruDev/muse-hard-lessons-skills | https://github.com/OatruDev/muse-hard-lessons-skills | `aeaf331deb55dcdf9287ceaf0d826d9f53b79dfe` | 2026-12-28 | کاتالوگ کامل هر ۹ اسکیل و hard-lessons-quality-guard |
 | eduardo-sl/go-agent-skills | https://github.com/eduardo-sl/go-agent-skills | `e25b517` | 2026-12-28 | go_dependency_audit, go_security_audit |
 | ساخته‌ی Muse از تجربه‌ی کار با کاربر | - | `-` | 2026-12-29 | muse-built/guided_manual_setup, muse-built/live_visual_verification |
+
+| پست bray8den در X | https://x.com/bray8den/status/2138424913279025253 | `-` | 2026-12-31 | bilalgursen/liquid-glass, Kyant0/AndroidLiquidGlass, 0kzh/glisse, AndrewPrifer/liquid-dom, sdegenaar/liquid_glass_widgets (نامزد، نصب نشده) |

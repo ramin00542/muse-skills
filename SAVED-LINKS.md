@@ -326,3 +326,13 @@
 - **@Diko6677** — https://x.com/Diko6677/status/2138193845234106688 — فهرست شش پروژه خودتکاملی Muse: find-skills، muse-active-learning، muse-agent-operations-kit، Mem0، memory-curator و Daming-OS. متن پست را کاربر کپی و ارسال کرد، چون خواندن مستقیم پست از بررسی امنیتی سیستم عبور نکرد.
 - بررسی تکراری قبل از ذخیره: find-skills (vercel-labs/skills) و muse-active-learning (shuo4476-ship-it) از قبل نصب‌اند و دوباره ثبت نشدند؛ Chisiki1/muse-agent-operations-kit از 2026-12-27 نامزد بود. سه مورد تازه: Rick-newbit/memory-curator و mem0ai/mem0 نامزد شدند و dylanma8232-art/Daming-OS برای نصب خودکار رد شد.
 - ارزیابی: ادعای «نصب کن تا نسخه نهایی شود» تبلیغاتی است؛ دو مورد اول همین حالا با قواعد سخت‌گیرانه‌تر فعال‌اند و چهار مورد دیگر یا با حافظه داخلی و پاک‌سازی ۲۰۲۶-۱۲-۳۰ هم‌پوشانی دارند، یا کلید و حساب می‌خواهند، یا سیستم بزرگ MCP و هوک‌اند. چیزی نصب نشد.
+
+## 2026-12-31 — پنج ابزار liquid glass سبک آیفون از bray8den
+
+- **@bray8den** — https://x.com/bray8den/status/2138424913279025253 — پنج ابزار و کتابخانه متن‌باز برای ساخت افکت شیشه مایع (liquid glass) سبک آیفون در پلتفرم‌های مختلف؛ ذخیره فقط برای الهام و بررسی آینده است و هیچ‌کدام نصب، اجرا یا کپی نشد.
+- [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — کامپوننت liquid glass برای React.
+- [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) — افکت شیشه‌ای اندروید با blur و refraction؛ نمونه‌های نوار پایین، دکمه و اسلایدر دارد و برای اپ بومی جعبه‌سازی مرتبط‌ترین گزینه این فهرست است.
+- [0kzh/glisse](https://github.com/0kzh/glisse) — کتابخانه liquid glass برای React.
+- [AndrewPrifer/liquid-dom](https://github.com/AndrewPrifer/liquid-dom) — رندر افکت شیشه‌ای روی DOM با WebGPU.
+- [sdegenaar/liquid_glass_widgets](https://github.com/sdegenaar/liquid_glass_widgets) — ویجت‌های liquid glass برای Flutter.
+- کاربرد برای اپ جعبه‌سازی: ناوبری پایینی شیشه‌ای شناور و دکمه و اسلایدر شیشه‌ای ملایم، هم‌جهت با شیشه ملایم و ناوبری شیشه‌ای که قبلاً برای اپ انتخاب شده؛ قبل از هر استفاده واقعی، مخصوصاً AndroidLiquidGlass، مجوز و وابستگی و اثرش روی سرعت و خوانایی روی گوشی واقعی وتینگ شود.
