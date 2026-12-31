@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T10:42:54+00:00",
+ "generated_at": "2026-12-31T16:20:15+00:00",
  "counts": {
   "installed": 28,
   "saved": 17,
-  "candidate": 214,
+  "candidate": 215,
   "rejected": 36
  },
  "health": {
@@ -2363,6 +2363,15 @@
    "source": "پست bray8den در X",
    "date": "2026-12-31",
    "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "Jani-shiv/awesome-muse-skills",
+   "url": "https://github.com/Jani-shiv/awesome-muse-skills",
+   "desc": "کتابخانه‌ی ۴۴ اسکیل متنی Muse (MIT، ساخته‌شده 2026-12-29) برای حوزه‌هایی مثل حافظه، تحقیق، DevOps، SEO و اتوماسیون؛ بیشترشان با اسکیل‌های داخلی و نصب‌شده هم‌پوشانی دارند و کاتالوگ یکجا نصب نمی‌شود؛ فقط تک‌تک و هنگام خلأ مشخص، پس از خواندن کامل بررسی شود",
+   "source": "پست onchainnotes_ در X",
+   "date": "2026-12-31",
+   "category": "مدیریت اسکیل و حافظه",
    "status": "candidate"
   },
   {
