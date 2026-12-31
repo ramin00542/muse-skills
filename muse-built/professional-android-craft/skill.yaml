@@ -1,0 +1,8 @@
+name: "professional_android_craft"
+title: "Professional Android Craft"
+description: "Professional development rules approved by the user: design before code with recorded decisions and migrations, real modular architecture with money logic outside screens, small reversible changes, unit/migration/UI tests with a red build blocking delivery, code review and automatic formatting, rules enforced in the build (file size, module boundaries), error/empty/offline/corrupt-data states from the start, no secrets in code, tested backup, performance on a real phone release build, and living docs updated with the code."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
