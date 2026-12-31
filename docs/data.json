@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T04:20:49+00:00",
+ "generated_at": "2026-12-31T04:47:47+00:00",
  "counts": {
   "installed": 28,
   "saved": 17,
-  "candidate": 200,
+  "candidate": 207,
   "rejected": 35
  },
  "health": {
@@ -438,15 +438,6 @@
    "url": "",
    "source": "",
    "date": ""
-  },
-  {
-   "name": "aicodedecode/awesome-muse-skills",
-   "url": "https://github.com/aicodedecode/awesome-muse-skills",
-   "desc": "کاتالوگ هزاران اسکیل؛ تک‌تک و هنگام نیاز بررسی و نصب می‌شود، نه یکجا؛ بخشی از آن نصب‌شده (۷ اسکیل) و بخشی فقط در گیت‌هاب ذخیره شده است (۱۸ اسکیل)",
-   "source": "پست ai_ba_reza در X",
-   "date": "2026-12-27",
-   "category": "بدون دسته",
-   "status": "candidate"
   },
   {
    "name": "rinke-zk/muse-doctor",
@@ -2237,6 +2228,78 @@
    "source": "پست doodlestein در X",
    "date": "2026-12-31",
    "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "erkamyaman/unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "desc": "اسکیل پیدا و اصلاح ظاهر قالبی AI در رابط؛ با no_slop_ui نصب‌شده هم‌پوشانی دارد و فقط اگر خلأ مشخصی ماند، پس از خواندن کامل بررسی شود",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "uiverse-io/galaxy",
+   "url": "https://github.com/uiverse-io/galaxy",
+   "desc": "گالری دکمه و کلید وب آماده کپی؛ مرجع الهام، کدش بدون بررسی مجوز و کیفیت کپی نمی‌شود",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "nolly-studio/cult-ui",
+   "url": "https://github.com/nolly-studio/cult-ui",
+   "desc": "کامپوننت‌های وب React از جمله Dynamic Island؛ برای اپ بومی فقط ایده، هنگام کار وب بررسی شود",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "ibelick/ui-skills",
+   "url": "https://github.com/ibelick/ui-skills",
+   "desc": "اسکیل‌های ساخت صفحه تمیز؛ هم‌پوشانی با frontend_design و no_slop_ui و web_design_guidelines قبل از نصب بررسی شود",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "jakubkrehel/make-interfaces-feel-better",
+   "url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+   "desc": "جزئیات ریز حس رابط و کلیک؛ هنگام پرداخت نهایی اپ و پس از خواندن کامل بررسی شود",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "davidjerleke/embla-carousel",
+   "url": "https://github.com/davidjerleke/embla-carousel",
+   "desc": "کتابخانه اسلایدر وب؛ برای اپ بومی کاربرد مستقیم ندارد، هنگام سایت لازم شود",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "greensock/gsap-skills",
+   "url": "https://github.com/greensock/gsap-skills",
+   "desc": "اسکیل‌های انیمیشن GSAP برای وب؛ هنگام کار انیمیشن سایت و پس از بررسی مجوز GSAP",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "طراحی و سایت",
+   "status": "candidate"
+  },
+  {
+   "name": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "desc": "ساخت ویدیوی کامل از متن؛ سنگین و احتمال نیاز به حساب و کلید، فقط هنگام پروژه ویدیویی و پس از وتینگ کامل",
+   "source": "پست 0xrivvian در X",
+   "date": "2026-12-31",
+   "category": "ویدیو و محتوا",
    "status": "candidate"
   },
   {

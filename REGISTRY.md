@@ -27,7 +27,7 @@
 | https://github.com/masonmosen/muse-video-prompt-skill | muse_video_prompt | پست DavidChina2027 و AylaHusnah در X | 2026-12-27 |
 | https://github.com/Panniantong/Agent-Reach | agent_reach | پست DavidChina2027 در X | 2026-12-27 |
 | https://github.com/remotion-dev/skills | remotion_best_practices | پست DavidChina2027 و AylaHusnah در X | 2026-12-27 |
-| https://github.com/aicodedecode/awesome-muse-skills | awesome_muse_skills و شش اسکیل منتخب کاتالوگ | پست ai_ba_reza در X | 2026-12-27 |
+| https://github.com/aicodedecode/awesome-muse-skills | awesome_muse_skills و شش اسکیل منتخب کاتالوگ؛ خود کاتالوگ هزاران اسکیل دارد و تک‌تک و هنگام نیاز بررسی و نصب می‌شود، نه یکجا؛ بخشی نصب‌شده و بخشی فقط در گیت‌هاب ذخیره شده است | پست ai_ba_reza در X | 2026-12-27 |
 | https://github.com/cloudflare/skills | cloudflare_wrangler، cloudflare_workers_best_practices، web_perf_audit (زیرمجموعه‌ی رسمی، Apache-2.0، کامیت 632f781؛ بدون MCP و بدون جریان ارسال بازخورد) | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/eduardo-sl/go-agent-skills | go_dependency_audit و go_security_audit (از ۳۵ اسکیل Go، MIT، کامیت e25b517؛ بقیه با go_pro هم‌پوشانی دارند و نصب نشدند) | پست AtharvMixraw در X | 2026-12-28 |
 | https://github.com/0xaasis/rinse-my-skill | rinse_my_skill (اسکنر ایستای امنیت اسکیل، MIT، کامیت c656a86؛ اسکریپت کامل خوانده شد: فقط کتابخانه‌ی استاندارد پایتون، بدون شبکه و اجرای کد اسکیل اسکن‌شده؛ نسخه‌ی سازگارشده فقط گزارش می‌دهد و --clean بدون درخواست صریح کاربر استفاده نمی‌شود؛ امتیاز تمیز جای خواندن کامل را نمی‌گیرد) | پست DadWhoBuilds در X | 2026-12-31 |
@@ -38,7 +38,6 @@
 
 | مخزن | چرا نگه داشته شده | منبع | تاریخ |
 |---|---|---|---|
-| https://github.com/aicodedecode/awesome-muse-skills | کاتالوگ هزاران اسکیل؛ تک‌تک و هنگام نیاز بررسی و نصب می‌شود، نه یکجا؛ بخشی از آن نصب‌شده (۷ اسکیل) و بخشی فقط در گیت‌هاب ذخیره شده است (۱۸ اسکیل) | پست ai_ba_reza در X | 2026-12-27 |
 | https://github.com/rinke-zk/muse-doctor | اولویت بالا: اسکن امنیتی فضای کاری و اسکیل‌ها، MIT، پایتون بدون وابستگی؛ اسکریپتش قبل از هر اجرا کامل خوانده شود | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/OatruDev/muse-hard-lessons-skills | قواعد برگرفته از خطاهای واقعی ایجنت؛ هم‌پوشانی با muse_active_learning بررسی شود؛ کاتالوگ و hard-lessons-quality-guard فقط در گیت‌هاب ذخیره شده‌اند و نصب محلی نیستند | جستجوی X در 2026-12-27 | 2026-12-27 |
 | https://github.com/HUANG-J-J/muse-skill-scout | جستجو و اسکن امنیتی اسکیل در X، فقط گزارش؛ هم‌پوشانی با همین کار زمان‌بندی‌شده بررسی شود | جستجوی X در 2026-12-27 | 2026-12-27 |
@@ -241,6 +240,15 @@
 | https://github.com/Jakeschincariol/chatgpt-youtube-agent-skill | [ویدیو و محتوا] نسخه‌ی مرتبط با اسکیل یوتیوب بالا؛ تفاوت و هم‌پوشانی‌اش با youtube-agent-skill هنگام پروژه‌ی ویدیویی مقایسه شود | پست codecloude در X | 2026-12-31 |
 | https://github.com/KuangshiAi/SciVisAgentSkills | [تحقیق و خواندن وب/X] اسکیل‌های مصورسازی علمی؛ برای کار فعلی کاربر اولویت ندارد و وابستگی‌های پایتونش قبل از هر نصب بررسی شود | پست CommunismHaruh1 در X | 2026-12-31 |
 | https://github.com/Dicklesworthstone/flywheel_tools_assembler | [توسعه و گیت‌هاب] ابزار اسمبلر برای پورت کم‌سطح ابزارهای ایجنت؛ خود مخزن اسکیل نیست و نویسنده از اسکیل ایجنتی آینده برای این روش گفته است؛ فقط وقتی اسکیلش منتشر شد و هنگام نیاز مشخص بررسی شود | پست doodlestein در X | 2026-12-31 |
+
+| https://github.com/erkamyaman/unslop-anything | [طراحی و سایت] اسکیل پیدا و اصلاح ظاهر قالبی AI در رابط؛ با no_slop_ui نصب‌شده هم‌پوشانی دارد و فقط اگر خلأ مشخصی ماند، پس از خواندن کامل بررسی شود | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/uiverse-io/galaxy | [طراحی و سایت] گالری دکمه و کلید وب آماده کپی؛ مرجع الهام، کدش بدون بررسی مجوز و کیفیت کپی نمی‌شود | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/nolly-studio/cult-ui | [طراحی و سایت] کامپوننت‌های وب React از جمله Dynamic Island؛ برای اپ بومی فقط ایده، هنگام کار وب بررسی شود | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/ibelick/ui-skills | [طراحی و سایت] اسکیل‌های ساخت صفحه تمیز؛ هم‌پوشانی با frontend_design و no_slop_ui و web_design_guidelines قبل از نصب بررسی شود | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/jakubkrehel/make-interfaces-feel-better | [طراحی و سایت] جزئیات ریز حس رابط و کلیک؛ هنگام پرداخت نهایی اپ و پس از خواندن کامل بررسی شود | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/davidjerleke/embla-carousel | [طراحی و سایت] کتابخانه اسلایدر وب؛ برای اپ بومی کاربرد مستقیم ندارد، هنگام سایت لازم شود | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/greensock/gsap-skills | [طراحی و سایت] اسکیل‌های انیمیشن GSAP برای وب؛ هنگام کار انیمیشن سایت و پس از بررسی مجوز GSAP | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/OpenMontageInc/OpenMontage | [ویدیو و محتوا] ساخت ویدیوی کامل از متن؛ سنگین و احتمال نیاز به حساب و کلید، فقط هنگام پروژه ویدیویی و پس از وتینگ کامل | پست 0xrivvian در X | 2026-12-31 |
 
 تکراری‌های دسته‌ی 2026-12-29 که دوباره ثبت نشدند: `Jonnyhlkw/muse-xkit` (نصب‌شده (muse_xkit))؛ `shuo4476-ship-it/muse-active-learning` (نصب‌شده (muse_active_learning))؛ `Panniantong/Agent-Reach` (نصب‌شده‌ی هسته‌ای (agent_reach))؛ `masonmosen/muse-video-prompt-skill` (نصب‌شده (muse_video_prompt))؛ `anthropics/skills` (بخشی نصب‌شده (frontend_design) و در نامزدها بود)؛ `nextlevelbuilder/ui-ux-pro-max-skill` (نامزد موجود)؛ `Leonxlnx/taste-skill` (نامزد موجود)؛ `suoha888/muse-swap` (نامزد موجود؛ تعویض چهره است و نصب خودکارش ممنوع می‌ماند)؛ `x-half/voice-clone-tts` (نامزد موجود؛ کلون صداست و نصب خودکارش ممنوع می‌ماند)؛ `lonely-dance-lab/muse-real-person-skill` (نامزد موجود)؛ `zhenbai123/muse-skill-manager` (نامزد موجود). دو مورد در انتظار تصمیم صریح کاربر سر جایشان ماندند: `rinke-zk/muse-doctor` و `RunSpaceSoftware/muse-telegram-relay`؛ هیچ‌کدام نصب خودکار نمی‌شوند.
 
