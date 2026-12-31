@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T22:22:36+00:00",
+ "generated_at": "2026-12-31T04:20:49+00:00",
  "counts": {
   "installed": 28,
   "saved": 17,
-  "candidate": 199,
+  "candidate": 200,
   "rejected": 35
  },
  "health": {
@@ -2228,6 +2228,15 @@
    "source": "پست CommunismHaruh1 در X",
    "date": "2026-12-31",
    "category": "تحقیق و خواندن وب/X",
+   "status": "candidate"
+  },
+  {
+   "name": "Dicklesworthstone/flywheel_tools_assembler",
+   "url": "https://github.com/Dicklesworthstone/flywheel_tools_assembler",
+   "desc": "ابزار اسمبلر برای پورت کم‌سطح ابزارهای ایجنت؛ خود مخزن اسکیل نیست و نویسنده از اسکیل ایجنتی آینده برای این روش گفته است؛ فقط وقتی اسکیلش منتشر شد و هنگام نیاز مشخص بررسی شود",
+   "source": "پست doodlestein در X",
+   "date": "2026-12-31",
+   "category": "توسعه و گیت‌هاب",
    "status": "candidate"
   },
   {
