@@ -1,0 +1,8 @@
+name: "no_heavy_files"
+title: "No Heavy Files"
+description: "Keep every code file small and single-responsibility: split large screens and modules into cards, forms, dialogs and logic files, check size before adding features, plan a split past roughly 500 lines, and report largest file line counts on delivery."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

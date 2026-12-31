@@ -32,6 +32,8 @@
 | https://github.com/eduardo-sl/go-agent-skills | go_dependency_audit و go_security_audit (از ۳۵ اسکیل Go، MIT، کامیت e25b517؛ بقیه با go_pro هم‌پوشانی دارند و نصب نشدند) | پست AtharvMixraw در X | 2026-12-28 |
 | https://github.com/0xaasis/rinse-my-skill | rinse_my_skill (اسکنر ایستای امنیت اسکیل، MIT، کامیت c656a86؛ اسکریپت کامل خوانده شد: فقط کتابخانه‌ی استاندارد پایتون، بدون شبکه و اجرای کد اسکیل اسکن‌شده؛ نسخه‌ی سازگارشده فقط گزارش می‌دهد و --clean بدون درخواست صریح کاربر استفاده نمی‌شود؛ امتیاز تمیز جای خواندن کامل را نمی‌گیرد) | پست DadWhoBuilds در X | 2026-12-31 |
 
+| https://github.com/ramin00542/muse-skills/tree/main/muse-built/no-heavy-files | no_heavy_files (قانون «هر فایل سنگین نباشد»: فایل کد بزرگ ساخته نشود، صفحه و ماژول به فایل‌های کوچک هم‌مسئولیت شکسته شود، پیش از افزودن قابلیت اندازه فایل بررسی شود، بالای حدود ۵۰۰ خط برای شکستن برنامه‌ریزی شود و هنگام تحویل تعداد خط فایل‌های بزرگ گزارش شود؛ متن در muse-built/no-heavy-files) | دستور مستقیم کاربر | 2026-12-31 |
+
 اسکیل‌های منتخب نصب‌شده از کاتالوگ awesome-muse-skills: github_actions_pro، cloudflare_pro، go_pro، cron_monitoring، threejs_for_the_web، seo_site_auditor.
 
 ## نامزدها

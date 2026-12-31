@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T16:20:15+00:00",
+ "generated_at": "2026-12-31T18:04:03+00:00",
  "counts": {
-  "installed": 28,
+  "installed": 29,
   "saved": 17,
   "candidate": 215,
   "rejected": 36
@@ -48,6 +48,15 @@
    "category": "توسعه و گیت‌هاب",
    "status": "installed",
    "desc": "Design, secure, speed up and debug GitHub Actions workflows, including triggers, permissions, caching, matrices, scheduled runs and deployments.",
+   "url": "",
+   "source": "",
+   "date": ""
+  },
+  {
+   "name": "no_heavy_files",
+   "category": "توسعه و گیت‌هاب",
+   "status": "installed",
+   "desc": "Keep every code file small and single-responsibility: split large screens and modules into cards, forms, dialogs and logic files, check size before adding features, plan a split past roughly 500 lines, and report largest file line counts on delivery.",
    "url": "",
    "source": "",
    "date": ""
