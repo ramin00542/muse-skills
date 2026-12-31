@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T04:47:47+00:00",
+ "generated_at": "2026-12-31T04:58:11+00:00",
  "counts": {
   "installed": 28,
   "saved": 17,
-  "candidate": 207,
-  "rejected": 35
+  "candidate": 209,
+  "rejected": 36
  },
  "health": {
   "always": [
@@ -2303,6 +2303,24 @@
    "status": "candidate"
   },
   {
+   "name": "Rick-newbit/memory-curator",
+   "url": "https://github.com/Rick-newbit/memory-curator",
+   "desc": "اسکیل متنی مرتب‌سازی حافظه بلندمدت با برچسب منسوخ و سطل زباله ۷+۷ روزه؛ اسکن rinse تمیز (۱۰۰) ولی با سیستم حافظه و پاک‌سازی ۲۰۲۶-۱۲-۳۰ هم‌پوشانی دارد و مجوزش MIT+NO CLAUDE سفارشی است؛ تأیید کاربر فقط برای حذف نهایی است و به‌روزرسانی را قفل نمی‌کند؛ نصب نشد",
+   "source": "پست Diko6677 در X",
+   "date": "2026-12-31",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "candidate"
+  },
+  {
+   "name": "mem0ai/mem0",
+   "url": "https://github.com/mem0ai/mem0",
+   "desc": "لایه حافظه متن‌باز Apache-2.0؛ نسخه کامل به کلید API مدل و پایگاه برداری یا حساب ابری نیاز دارد و با حافظه داخلی Muse تکراری است؛ نصب نشد، فقط اگر روزی حافظه بیرونی لازم شد",
+   "source": "پست Diko6677 در X",
+   "date": "2026-12-31",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "candidate"
+  },
+  {
    "name": "99apps-id/muse-relay-mcp",
    "url": "https://github.com/99apps-id/muse-relay-mcp",
    "desc": "Muse شخصی را از راه MCP و SSH یا Tailscale در معرض ایجنت‌های دیگر می‌گذارد؛ فقط با تصمیم صریح و جداگانه‌ی کاربر",
@@ -2615,6 +2633,15 @@
    "source": "پست Layton_Gott در X",
    "date": "2026-12-30",
    "category": "تحقیق و خواندن وب/X",
+   "status": "rejected"
+  },
+  {
+   "name": "dylanma8232-art/Daming-OS",
+   "url": "https://github.com/dylanma8232-art/Daming-OS",
+   "desc": "سیستم حافظه محلی ۱۱ مگابایتی با سرور MCP و هوک و گردش‌کار خودکار؛ سطح دسترسی و نگهداری بالا و هم‌پوشانی با حافظه داخلی و muse_active_learning؛ نصب خودکار ممنوع، فقط با تصمیم صریح و وتینگ کامل کد",
+   "source": "پست Diko6677 در X",
+   "date": "2026-12-31",
+   "category": "مدیریت اسکیل و حافظه",
    "status": "rejected"
   }
  ]

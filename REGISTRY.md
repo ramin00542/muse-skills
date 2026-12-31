@@ -249,6 +249,8 @@
 | https://github.com/davidjerleke/embla-carousel | [طراحی و سایت] کتابخانه اسلایدر وب؛ برای اپ بومی کاربرد مستقیم ندارد، هنگام سایت لازم شود | پست 0xrivvian در X | 2026-12-31 |
 | https://github.com/greensock/gsap-skills | [طراحی و سایت] اسکیل‌های انیمیشن GSAP برای وب؛ هنگام کار انیمیشن سایت و پس از بررسی مجوز GSAP | پست 0xrivvian در X | 2026-12-31 |
 | https://github.com/OpenMontageInc/OpenMontage | [ویدیو و محتوا] ساخت ویدیوی کامل از متن؛ سنگین و احتمال نیاز به حساب و کلید، فقط هنگام پروژه ویدیویی و پس از وتینگ کامل | پست 0xrivvian در X | 2026-12-31 |
+| https://github.com/Rick-newbit/memory-curator | [مدیریت اسکیل و حافظه] اسکیل متنی مرتب‌سازی حافظه بلندمدت با برچسب منسوخ و سطل زباله ۷+۷ روزه؛ اسکن rinse تمیز (۱۰۰) ولی با سیستم حافظه و پاک‌سازی ۲۰۲۶-۱۲-۳۰ هم‌پوشانی دارد و مجوزش MIT+NO CLAUDE سفارشی است؛ تأیید کاربر فقط برای حذف نهایی است و به‌روزرسانی را قفل نمی‌کند؛ نصب نشد | پست Diko6677 در X | 2026-12-31 |
+| https://github.com/mem0ai/mem0 | [مدیریت اسکیل و حافظه] لایه حافظه متن‌باز Apache-2.0؛ نسخه کامل به کلید API مدل و پایگاه برداری یا حساب ابری نیاز دارد و با حافظه داخلی Muse تکراری است؛ نصب نشد، فقط اگر روزی حافظه بیرونی لازم شد | پست Diko6677 در X | 2026-12-31 |
 
 تکراری‌های دسته‌ی 2026-12-29 که دوباره ثبت نشدند: `Jonnyhlkw/muse-xkit` (نصب‌شده (muse_xkit))؛ `shuo4476-ship-it/muse-active-learning` (نصب‌شده (muse_active_learning))؛ `Panniantong/Agent-Reach` (نصب‌شده‌ی هسته‌ای (agent_reach))؛ `masonmosen/muse-video-prompt-skill` (نصب‌شده (muse_video_prompt))؛ `anthropics/skills` (بخشی نصب‌شده (frontend_design) و در نامزدها بود)؛ `nextlevelbuilder/ui-ux-pro-max-skill` (نامزد موجود)؛ `Leonxlnx/taste-skill` (نامزد موجود)؛ `suoha888/muse-swap` (نامزد موجود؛ تعویض چهره است و نصب خودکارش ممنوع می‌ماند)؛ `x-half/voice-clone-tts` (نامزد موجود؛ کلون صداست و نصب خودکارش ممنوع می‌ماند)؛ `lonely-dance-lab/muse-real-person-skill` (نامزد موجود)؛ `zhenbai123/muse-skill-manager` (نامزد موجود). دو مورد در انتظار تصمیم صریح کاربر سر جایشان ماندند: `rinke-zk/muse-doctor` و `RunSpaceSoftware/muse-telegram-relay`؛ هیچ‌کدام نصب خودکار نمی‌شوند.
 
@@ -293,6 +295,8 @@
 
 | https://github.com/github/github-mcp-server | [توسعه و گیت‌هاب] سرور MCP رسمی گیت‌هاب با توکن و دسترسی به حساب؛ نصب خودکار ممنوع، فقط با تصمیم صریح کاربر | پست Layton_Gott در X | 2026-12-30 |
 | https://github.com/upstash/context7 | [تحقیق و خواندن وب/X] سرویس MCP مستندات با نیاز احتمالی به حساب و کلید؛ نصب خودکار ممنوع | پست Layton_Gott در X | 2026-12-30 |
+
+| https://github.com/dylanma8232-art/Daming-OS | [مدیریت اسکیل و حافظه] سیستم حافظه محلی ۱۱ مگابایتی با سرور MCP و هوک و گردش‌کار خودکار؛ سطح دسترسی و نگهداری بالا و هم‌پوشانی با حافظه داخلی و muse_active_learning؛ نصب خودکار ممنوع، فقط با تصمیم صریح و وتینگ کامل کد | پست Diko6677 در X | 2026-12-31 |
 
 ## گزارش جستجوها
 

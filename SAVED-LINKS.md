@@ -320,3 +320,9 @@
 
 - **@0xrivvian** — https://x.com/0xrivvian/status/2138388638618755304 — فهرست ۲۰ مخزن برای حذف ظاهر قالبی AI: Impeccable، Taste Skill، Unslop Anything، shadcn/ui، Uiverse Galaxy، Cult UI، UI Skills، Make Interfaces Feel Better، Lucide، Embla Carousel، NumberFlow، Motion، GSAP Skills، React Bits، Motion Design Skill، Three.js Skills، Claude Code Game Studios، HyperFrames، OpenMontage و Remotion Skills. عدد ستاره‌های پست تبلیغاتی است و راستی‌آزمایی نشد.
 - بررسی تکراری قبل از ذخیره: ۱۲ مخزن از ۲۰ مخزن از قبل در REGISTRY.md بودند (از جمله Impeccable ردشده، Taste Skill و shadcn/ui و Lucide نامزد، و remotion-dev/skills نصب‌شده) و دوباره ثبت نشدند؛ ۸ مخزن تازه به‌عنوان نامزد ثبت شدند: erkamyaman/unslop-anything، uiverse-io/galaxy، nolly-studio/cult-ui، ibelick/ui-skills، jakubkrehel/make-interfaces-feel-better، davidjerleke/embla-carousel، greensock/gsap-skills و OpenMontageInc/OpenMontage. چیزی نصب نشد، چون اسکیل‌های ضدقالبی‌اش با no_slop_ui و frontend_design نصب‌شده هم‌پوشانی دارند و بقیه کتابخانه وب‌اند.
+
+## 2026-12-31 — شش اسکیل خودتکاملی از Diko6677
+
+- **@Diko6677** — https://x.com/Diko6677/status/2138193845234106688 — فهرست شش پروژه خودتکاملی Muse: find-skills، muse-active-learning، muse-agent-operations-kit، Mem0، memory-curator و Daming-OS. متن پست را کاربر کپی و ارسال کرد، چون خواندن مستقیم پست از بررسی امنیتی سیستم عبور نکرد.
+- بررسی تکراری قبل از ذخیره: find-skills (vercel-labs/skills) و muse-active-learning (shuo4476-ship-it) از قبل نصب‌اند و دوباره ثبت نشدند؛ Chisiki1/muse-agent-operations-kit از 2026-12-27 نامزد بود. سه مورد تازه: Rick-newbit/memory-curator و mem0ai/mem0 نامزد شدند و dylanma8232-art/Daming-OS برای نصب خودکار رد شد.
+- ارزیابی: ادعای «نصب کن تا نسخه نهایی شود» تبلیغاتی است؛ دو مورد اول همین حالا با قواعد سخت‌گیرانه‌تر فعال‌اند و چهار مورد دیگر یا با حافظه داخلی و پاک‌سازی ۲۰۲۶-۱۲-۳۰ هم‌پوشانی دارند، یا کلید و حساب می‌خواهند، یا سیستم بزرگ MCP و هوک‌اند. چیزی نصب نشد.
