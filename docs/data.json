@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31T18:07:24+00:00",
+ "generated_at": "2027-01-01T16:21:28+00:00",
  "counts": {
   "installed": 30,
   "saved": 17,
-  "candidate": 215,
+  "candidate": 221,
   "rejected": 36
  },
  "health": {
@@ -2390,6 +2390,60 @@
    "source": "پست onchainnotes_ در X",
    "date": "2026-12-31",
    "category": "مدیریت اسکیل و حافظه",
+   "status": "candidate"
+  },
+  {
+   "name": "nyosegawa/muse-talk",
+   "url": "https://github.com/nyosegawa/muse-talk",
+   "desc": "در فهرست ۸ اسکیل ویدیویی Muse آمده است؛ هنگام پروژه‌ی ویدیویی و پس از خواندن کامل SKILL.md و اسکریپت‌ها و بررسی هم‌پوشانی با muse_video_prompt بررسی شود؛ نصب نشد",
+   "source": "پست denispodd_17 در X",
+   "date": "2027-01-01",
+   "category": "ویدیو و محتوا",
+   "status": "candidate"
+  },
+  {
+   "name": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "desc": "پلاگین‌های رسمی Anthropic برای کار دانشی (فروش، حقوقی، مالی)؛ برای کار فعلی کاربر اولویت ندارد و کاتالوگ یکجا نصب نمی‌شود؛ فقط تک‌تک و هنگام نیاز مشخص، پس از خواندن کامل بررسی شود",
+   "source": "پست yurshevv در X",
+   "date": "2027-01-01",
+   "category": "مدیریت اسکیل و حافظه",
+   "status": "candidate"
+  },
+  {
+   "name": "NVIDIA/skills",
+   "url": "https://github.com/NVIDIA/skills",
+   "desc": "کاتالوگ رسمی اسکیل‌های NVIDIA (ادعای پست: بیش از ۵۰۰ اسکیل از مخزن‌های محصول NVIDIA)؛ کاتالوگ یکجا نصب نمی‌شود و بیشترش به GPU و محصول‌های NVIDIA مربوط است؛ فقط تک‌تک و هنگام نیاز مشخص بررسی شود",
+   "source": "پست yurshevv در X",
+   "date": "2027-01-01",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "microsoft/skills",
+   "url": "https://github.com/microsoft/skills",
+   "desc": "کاتالوگ رسمی اسکیل‌های Microsoft برای Azure (ادعای پست: ۱۷۵ اسکیل و قالب AGENTS.md)؛ کاربر روی Azure نیست و کاتالوگ یکجا نصب نمی‌شود؛ فقط هنگام نیاز مشخص به Azure بررسی شود",
+   "source": "پست yurshevv در X",
+   "date": "2027-01-01",
+   "category": "توسعه و گیت‌هاب",
+   "status": "candidate"
+  },
+  {
+   "name": "awslabs/cli-agent-orchestrator",
+   "url": "https://github.com/awslabs/cli-agent-orchestrator",
+   "desc": "ابزار رسمی AWS برای اجرای هم‌زمان چند ایجنت خط فرمان (Claude Code و Codex و Kiro) زیر یک ایجنت رئیس؛ خود مخزن اسکیل نیست و اجرای ایجنت‌های دیگر سطح دسترسی بالایی می‌خواهد؛ نصب خودکار ممنوع، فقط با تصمیم صریح کاربر و پس از خواندن کامل کد",
+   "source": "پست yurshevv در X",
+   "date": "2027-01-01",
+   "category": "اتوماسیون و زمان‌بندی",
+   "status": "candidate"
+  },
+  {
+   "name": "komako-workshop/stringers",
+   "url": "https://github.com/komako-workshop/stringers",
+   "desc": "اسکیل و گالری سبک‌های UI موبایل Stringers با DESIGN.md عددی؛ فقط مرجع طراحی و نامزد وتینگ، نصب نشده و دستور نصب آماده سایت اجرا نشد؛ برای اپ جعبه‌سازی ایده DESIGN.md خودمان مفید است",
+   "source": "پست komako2026 در X",
+   "date": "2027-01-01",
+   "category": "بدون دسته",
    "status": "candidate"
   },
   {
