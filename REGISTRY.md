@@ -264,6 +264,8 @@
 
 تکراری‌های دسته‌ی 2026-12-29 که دوباره ثبت نشدند: `Jonnyhlkw/muse-xkit` (نصب‌شده (muse_xkit))؛ `shuo4476-ship-it/muse-active-learning` (نصب‌شده (muse_active_learning))؛ `Panniantong/Agent-Reach` (نصب‌شده‌ی هسته‌ای (agent_reach))؛ `masonmosen/muse-video-prompt-skill` (نصب‌شده (muse_video_prompt))؛ `anthropics/skills` (بخشی نصب‌شده (frontend_design) و در نامزدها بود)؛ `nextlevelbuilder/ui-ux-pro-max-skill` (نامزد موجود)؛ `Leonxlnx/taste-skill` (نامزد موجود)؛ `suoha888/muse-swap` (نامزد موجود؛ تعویض چهره است و نصب خودکارش ممنوع می‌ماند)؛ `x-half/voice-clone-tts` (نامزد موجود؛ کلون صداست و نصب خودکارش ممنوع می‌ماند)؛ `lonely-dance-lab/muse-real-person-skill` (نامزد موجود)؛ `zhenbai123/muse-skill-manager` (نامزد موجود). دو مورد در انتظار تصمیم صریح کاربر سر جایشان ماندند: `rinke-zk/muse-doctor` و `RunSpaceSoftware/muse-telegram-relay`؛ هیچ‌کدام نصب خودکار نمی‌شوند.
 
+| https://github.com/komako-workshop/stringers | اسکیل و گالری سبک‌های UI موبایل Stringers با DESIGN.md عددی؛ فقط مرجع طراحی و نامزد وتینگ، نصب نشده و دستور نصب آماده سایت اجرا نشد؛ برای اپ جعبه‌سازی ایده DESIGN.md خودمان مفید است | پست komako2026 در X | 2027-01-01 |
+
 ## ردشده‌ها
 
 | مخزن | دلیل رد نصب خودکار | منبع | تاریخ |
